@@ -16,12 +16,14 @@ if (!isset($input["hash"]["email"])) {
     exit;
 }
 
+
+
 $email = $input["hash"]["email"];
 //$dateRecord = ["month" => date("m"), "year" => date("Y")];
 
 // Generate JWT
 $payload = ["hash" => $input["hash"]];
-$jwt = JWT::encode($payload, $SECRET_KEY, "HS256");
+$jwt = JWT::encode($payload, $SECRET_KEY);
 
 // Check if the cookie exists
 if (isset($_COOKIE['record'])) {
@@ -29,12 +31,14 @@ if (isset($_COOKIE['record'])) {
         $decoded = JWT::decode($_COOKIE['record'], new Key($SECRET_KEY, 'HS256'));
         $decodedArray = json_decode(json_encode($decoded), true); // Convert object to array
 
+        /*
 
         if ($decodedArray['hash']['email'] !== $email) {
             http_response_code(401);
             echo json_encode(["error" => "Mismatch between two emails"]);
             exit;
         }
+        */
     } catch (Exception $e) {
         http_response_code(401);
         echo json_encode(["error" => "Invalid token"]);
@@ -43,7 +47,7 @@ if (isset($_COOKIE['record'])) {
 }
 
 // Set HTTP-only cookie for 30 days
-setcookie("record", $jwt, time() + (45 * 24 * 60 * 60), "/", "", true, false);
+setcookie("record", $jwt, time() + (24 * 60 * 60), "/", "", true, false);
 
 echo json_encode(["message" => "Token generated successfully"]);
 ?>

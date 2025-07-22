@@ -1,7 +1,6 @@
 import React from 'react';
 import {Fragment} from "react";
 import {encryptStorage} from "./utils/storage";
-import {hashValue} from "./utils/hash";
 import Cookies from "js-cookie";
 
 
@@ -9,43 +8,31 @@ class Timer extends React.Component {
     constructor(props) {
         super(props);
         this.state = {
-            timer: 0,
-            hours: 0,
-            minutes: 0,
+            hours : 0,
+            minutes: 3,
             seconds: 0,
-            intervalId: null,
-        };
+            timer: 180,
+            colorBackground: null,
+            isPaused: false
+        }
     }
 
     componentDidMount() {
         this.initialState();
-        window.addEventListener('beforeunload', this.addTimer)
+        window.addEventListener('beforeunload', () => {
+        if(!encryptStorage.getItem('userdata')) {
+            encryptStorage.setItem('userdata', this.props.user, false)
+        }})
     }
 
-    addTimer = async () => {
-        const pokemonHash = await encryptStorage.getItem('pokemonRec', false);
-
-
-        await encryptStorage.setItem("timer", this.state.timer);
-
-        await hashValue(JSON.stringify({ timer: this.state.timer, pokemon: pokemonHash }))
-            .then((hash) => localStorage.setItem('hs', hash));
-
-
-        if (this.props.isReset) {
-            localStorage.removeItem('hs');
-            encryptStorage.removeItem('timer')
+    componentWillUnmount() {
+        if(!encryptStorage.getItem('userdata')) {
+            encryptStorage.setItem('userdata', this.props.user, false)
         }
     }
-
-    async componentWillUnmount() {
-        await this.addTimer()
-        window.removeEventListener('beforeunload', this.addTimer)
-    }
-
     initialState = () => {
 
-        const initialTimer = parseInt(encryptStorage.getItem("timer", false)) || 0;
+        const initialTimer = 180;
         const hours = Math.floor(initialTimer / 3600);
         const minutes = Math.floor(initialTimer / 60) % 60;
         const seconds = initialTimer % 60;
@@ -62,8 +49,8 @@ class Timer extends React.Component {
 
     }
 
-    incrementTimer = () => {
-        const newTimerValue = this.state.timer + 1;
+    decrementTimer = async () => {
+        const newTimerValue = this.state.timer - 1;
         const hours = Math.floor(newTimerValue / 3600);
         const minutes = Math.floor(newTimerValue / 60) % 60;
         const seconds = newTimerValue % 60;
@@ -79,13 +66,27 @@ class Timer extends React.Component {
         // Update parent component's timer (if needed)
         this.props.setTimerApp(newTimerValue);
 
+        if(newTimerValue <= 0) {
+            await this.props.sendForm();
+            this.resetTimer();
+        }
+
+        else if(newTimerValue === 60) {
+            this.setState({colorBackground : {background : "lightyellow"}})
+        }
+
+        else if(newTimerValue <= 15) {
+                this.setState({colorBackground: {animation: "flicker 2s ease-in-out 7",
+                    animationPlayState: "running"}})
+            }
+
     };
 
     startTimer = () => {
         if (!this.state.intervalId) {
                 this.props.handleTimer(false);
-                this.props.updateForm(true, false);
-                const intervalId = setInterval(this.incrementTimer, 1000);
+                this.props.updateForm(true);
+                const intervalId = setInterval(this.decrementTimer, 1000);
                 this.setState({intervalId});
         }
     };
@@ -96,32 +97,39 @@ class Timer extends React.Component {
             this.setState({ intervalId: null });
         }
         this.props.handleTimer(true);
-        this.props.updateForm(false, false);
+        this.props.updateForm(false);
+        this.setState({colorBackground : {animationPlayState : "paused"}})
     };
 
     resetTimer = () => {
-        this.setState({ timer: 0, hours: 0, minutes: 0, seconds: 0 });
-        encryptStorage.removeItem('dataRecord');
+        this.setState({ timer: 180, hours: 0, minutes: 3, seconds: 0, colorBackground : null });
+        encryptStorage.removeMultipleItems(['pokemonRec','timer','userdata']);
         Cookies.remove("record", {path : "/"})
         this.stopTimer();
-        this.props.setTimerApp(0);
+        this.props.setTimerApp(180);
     };
 
     render() {
-        const { hours, minutes, seconds } = this.state;
+        const { hours, minutes, seconds, colorBackground, isPaused } = this.state;
 
         if (this.props.mode === 1) {
             return (
-                <Fragment>
+                <span className="containerTimer">
+
                     <div
-                        className="timerHTML">
+                        className="timerHTML"
+                        style={colorBackground}
+                    >
                         <p>
                         {hours.toString().padStart(2, "0")}:
                         {minutes.toString().padStart(2, "0")}:
                         {seconds.toString().padStart(2, "0")}
                         </p>
                     </div>
-                </Fragment>
+                    <button type="button" id='timerOptions' onClick={() => this.setState( {isPaused : !isPaused}, () => isPaused ? this.startTimer() : this.stopTimer())}>
+                        <span> {isPaused ? String.fromCodePoint(0x23F5) : String.fromCodePoint(0x23F8)} </span>
+                    </button>
+                </span>
             );
         }
         else { return (<></>)}

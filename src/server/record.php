@@ -27,23 +27,14 @@ function readMyFile($path) {
     return file_exists($path) ? json_decode(file_get_contents($path), true) : [];
 }
 
+$map_lang = ['en', 'fr', 'de'];
+
 /**
  * Write JSON file safely
  */
 function writeMyFile($path, $data): void
 {
     file_put_contents($path, json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), LOCK_EX);
-}
-
-function determineTimer($old_data, $new_data) {
-    $new_nbPok = $new_data['nbPok'];
-    $old_nbPok = $old_data['nbPok'];
-
-    if ($old_nbPok === $new_nbPok) {
-        return min($old_data['timer'], $new_data['timer']);
-    }
-
-    return ($old_nbPok < $new_nbPok) ? $new_data['timer'] : $old_data['timer'];
 }
 
 $method = $_SERVER['REQUEST_METHOD'];
@@ -79,9 +70,9 @@ try {
     switch ($method) {
         case 'PATCH':
 
-            $patchData = json_decode(file_get_contents("php://input"), true);
+            $patch_data = json_decode(file_get_contents("php://input"), true);
 
-            if (!isset($patchData['nickname'])) {
+            if (!isset($patch_data['nickname'])) {
                 http_response_code(400);
                 echo json_encode(["error" => "Missing required fields"]);
                 exit;
@@ -103,20 +94,20 @@ try {
 
             $old_data = $data_record[$nb_row];
             $new_data = $decodedArray['hash'];
+            $str_lang = $new_data['langKey'];
 
-            $updated_data = [
-                "nickname" => $patchData['nickname'],
+            $user_data = [
+                "nickname" => $patch_data['nickname'],
                 "email" => $new_data['email'],
-                "lang" => $new_data['langId'],
+                "lang" => $new_data['langKey'],
                 "nbPok" => max(
                     $old_data['nbPok'],
                     $new_data['nbPok']
                 ),
-                "timer" => determineTimer($old_data, $new_data),
                 "date" => date('Y-m-d H:i:s'),
             ];
 
-            $data_record[$nb_row] = $updated_data;
+            $data_record[$nb_row] = $user_data;
             writeMyFile($path, $data_record);
 
             echo json_encode(["message" => "User record updated"]);
@@ -124,24 +115,25 @@ try {
 
         case 'POST':
 
-            $postData = json_decode(file_get_contents("php://input"), true);
+            $post_data = json_decode(file_get_contents("php://input"), true);
 
-            if (!isset($postData['nickname'], $postData['email'])) {
+            if (!isset($post_data['nickname'], $post_data['email'])) {
                 http_response_code(400);
                 echo json_encode(["error" => "Missing required fields"]);
                 exit;
             }
 
-            $new_data = [
-                "nickname" => $postData['nickname'],
-                "email" => $decodedArray['hash']['email'],
-                "lang" => $decodedArray['hash']['langId'],
-                "nbPok" => $decodedArray['hash']['nbPok'],
-                "timer" => $decodedArray['hash']['timer'],
+            $new_data = $decodedArray['hash'];
+
+            $user_data = [
+                "nickname" => $post_data['nickname'],
+                "email" => $new_data['email'],
+                "lang" => $new_data['langKey'],
+                "nbPok" => $new_data['nbPok'],
                 "date" => date('Y-m-d H:i:s')
             ];
 
-            $data_record[] = $new_data;
+            $data_record[] = $user_data;
             writeMyFile($path, $data_record);
 
             echo json_encode(["message" => "User record added"]);
@@ -160,3 +152,5 @@ try {
     http_response_code(401);
     echo json_encode(["error" => "Invalid token signature"]);
 }
+
+?>

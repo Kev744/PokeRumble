@@ -1,7 +1,8 @@
 import React, {useEffect, useImperativeHandle, useRef} from "react";
 import ReactDOM from "react-dom";
+import "./App.css"
 
-const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, children }, ref) => {
+const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, className, children }, ref) => {
 
     const dialogRef = useRef(null);
 
@@ -16,7 +17,7 @@ const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, 
         const observer = new MutationObserver(() => {
             if (dialogRef.current && !document.body.contains(dialogRef.current)) {
                 dialogRef.current.close();
-                document.getElementById("root").appendChild(dialogRef.current);
+                document.body.appendChild(dialogRef.current);
                 dialogRef.current.showModal();
             }
         });
@@ -54,7 +55,7 @@ const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, 
 
     return ReactDOM.createPortal(
 
-            <dialog ref={dialogRef}>
+            <dialog className={className} ref={dialogRef}>
                 {children}
              </dialog>,
         document.getElementById("root")
