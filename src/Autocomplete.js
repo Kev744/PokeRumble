@@ -1,24 +1,24 @@
 import React, { Component, Fragment } from "react";
 
-
 class Autocomplete extends Component {
     constructor(props) {
         super(props);
         this.state = {
             activeSuggestion: 0,
             filteredSuggestions: [],
-            showSuggestions: false,
-            rowStyle: {"background": "gray","color": "#fff"}
+            showSuggestions: false
         };
     }
 
-
     onChange = e => {
-        const {suggestions} = this.props;
+        const {suggestions, showSuggestion} = this.props;
         const userInput = e.target.value;
 
         this.props.disableInput ? this.props.onNameChange("") : this.props.onNameChange(userInput)
 
+        if (!showSuggestion) {
+            return;
+        }
 
         const filteredSuggestions = suggestions.filter(
             suggestion =>
@@ -71,7 +71,6 @@ class Autocomplete extends Component {
             this.setState({activeSuggestion: activeSuggestion < filteredSuggestions.length - 1 ? activeSuggestion + 1 : 0});
         }
 
-
         else if (e.key === "ArrowUp") {
             this.setState({activeSuggestion: activeSuggestion > 0 ? activeSuggestion - 1 : filteredSuggestions.length - 1})
         }
@@ -87,13 +86,9 @@ class Autocomplete extends Component {
             state: {
                 activeSuggestion,
                 filteredSuggestions,
-                showSuggestions,
-                rowStyle
+                showSuggestions
             }
         } = this;
-
-
-
 
         let suggestionsListComponent;
 
@@ -101,28 +96,15 @@ class Autocomplete extends Component {
             if (filteredSuggestions.length) {
                 suggestionsListComponent = (
                     <ul className="suggestions" onMouseOver={onMouseOver} onMouseLeave={onMouseLeave}>
-                        {filteredSuggestions.map((suggestion, index) => {
-                            let className;
-
-                            // Flag the active suggestion with a class
-                            if (index === activeSuggestion) {
-                                className = "suggestion-active";
-                                return (
-                                    <li style={rowStyle}
-                                        className={className} key={suggestion} onClick={onClick}>
-                                        {suggestion}
-                                    </li>
-                                );
-                            }
-                            return (
-
-
-                                <li key={suggestion} onClick={onClick}>
-                                    {suggestion}
-                                </li>
-
-                            );
-                        })}
+                        {filteredSuggestions.map((suggestion, index) => (
+                            <li
+                                key={suggestion}
+                                className={index === activeSuggestion ? "suggestion-active" : undefined}
+                                onClick={onClick}
+                            >
+                                {suggestion}
+                            </li>
+                        ))}
                     </ul>
                 );
             } else {
@@ -144,7 +126,6 @@ class Autocomplete extends Component {
                     disabled={this.props.disableInput}
                     onChange={onChange}
                     onKeyDown={onKeyDown}
-                    onPaste={(e) => this.context.mode === 1 ? e.preventDefault() : e}
                     value={this.props.name}
                 />
                 </label>

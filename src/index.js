@@ -1,23 +1,23 @@
-import React, { Fragment, useEffect, useState } from 'react';
+import React, { lazy, Suspense, useEffect, useState } from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import logo from "./data/LogoPokemon.png";
+import japanFlag from "./language_image/jp.svg";
 import Pokedex from "./Pokedex";
 import GenerationProgress from "./GenerationProgress";
 import {getLocalizedString} from "./utils/TranslationData"
 import {Link, Routes, Route, BrowserRouter, useLocation, useParams, Navigate} from "react-router-dom";
 import Cookies from "js-cookie"
-import About from "./about";
-import Record from "./Record";
-import MissionDay from "./MissionDay";
 import {Helmet} from "react-helmet";
+const About = lazy(() => import("./about"));
+const MissionDay = lazy(() => import("./MissionDay"));
 
 class Index extends React.Component {
     constructor(props) {
         super(props);
         this.state = {
-            mode: 0,
+            langId : 'en',
             isOpenedMenu: false,
         };
     }
@@ -25,20 +25,13 @@ class Index extends React.Component {
     changeLanguage = (e) => {
         const clickedElement = e.target.closest("li");
         if (clickedElement) {
-            const lang = parseInt(clickedElement.getAttribute("value"));
-            const MapLang = ["fr", "en", "de"];
+            const lang = clickedElement.getAttribute("value");
             Cookies.set("langId", lang, { expires: 30 });
-            const langName = MapLang[lang] || "en";
             this.setState({
                 langId: lang,
-                langName,
             });
             this.props.setLangActive(true);
         }
-    };
-
-    changeMode = (mode) => {
-        this.setState({ mode });
     };
 
     toggleMenu = () => {
@@ -48,27 +41,24 @@ class Index extends React.Component {
     };
 
     componentDidMount() {
-        const MapLang = ["fr", "en", "de"];
-        const lang = this.props.lang || MapLang[this.state.langId] || Cookies.get('langName') || "en";
-        const langId = MapLang.indexOf(lang);
+        const langId = this.props.lang || this.state.langId || Cookies.get('langId');
 
-        Cookies.set("langName", lang, { expires: 30 });
+        Cookies.set("langName", langId, { expires: 30 });
 
         this.setState({
-            langId,
-            langName: lang,
+            langId
         });
 
     }
 
     render() {
-        const { langId, langName, mode, isOpenedMenu } = this.state;
+        const { langId, isOpenedMenu } = this.state;
         const { langActive, location } = this.props;
         const routes = ['/', '/pokedex', '/pokedex-by-generation', '/leaderboard', '/daily-mission', '/about'];
 
         const navTemplates = routes.map((route, index) =>
 
-            <Link key={route} to={`/${langName}${route}`}>
+            <Link key={route} to={`/${langId}${route}`}>
                 {getLocalizedString(langId, 'routesDescription')[index]}
             </Link>
         )
@@ -82,14 +72,17 @@ class Index extends React.Component {
                 {navTemplates}
                 <div className="containerLang">
                     <ul className="langPanel" onClick={this.changeLanguage}>
-                        <li value="0">
+                        <li value="fr">
                             <img src={require("./language_image/fr.png") ?? null} alt="FR" />
                         </li>
-                        <li value="1">
+                        <li value="en">
                             <img src={require("./language_image/uk.png") ?? null} alt="UK" />
                         </li>
-                        <li value="2">
+                        <li value="de">
                             <img src={require("./language_image/ge.png") ?? null} alt="DE" />
+                        </li>
+                        <li value="ja">
+                            <img src={japanFlag} alt="日本語" title="日本語" />
                         </li>
                     </ul>
                 </div>
@@ -98,23 +91,21 @@ class Index extends React.Component {
 
         const displayByScreen =
             window.innerWidth < 1000 ? (
-                <Fragment>
-                    <div
-                        className="menu"
-                        onClick={this.toggleMenu}
-                        style={isOpenedMenu ? {display: 'inline-block'} : { border: "1px solid brown" }}
-                    >
-                        <p>
-                            Menu{" "}
-                            {isOpenedMenu
-                                ? String.fromCodePoint(0x25bc)
-                                : String.fromCodePoint(0x25b6)}
-                        </p>
+                <div
+                    className="menu"
+                    onClick={this.toggleMenu}
+                    style={isOpenedMenu ? {display: 'inline-block'} : { border: "1px solid brown" }}
+                >
+                    <p>
+                        Menu{" "}
+                        {isOpenedMenu
+                            ? String.fromCodePoint(0x25bc)
+                            : String.fromCodePoint(0x25b6)}
+                    </p>
 
-                        {isOpenedMenu && navigationBar}
+                    {isOpenedMenu && navigationBar}
 
-                    </div>
-                </Fragment>
+                </div>
             ) : (
                 navigationBar
             );
@@ -124,37 +115,43 @@ class Index extends React.Component {
                 {displayByScreen}
                 {langActive && (
                     <Navigate
-                        to={`/${langName}${location}`}
+                        to={`/${langId}${location}`}
                         replace
                         state={{ langActive: false }}
                     />
                 )}
                 <Helmet>
-                    <html lang={langName}/>
+                    <html lang={langId}/>
                 </Helmet>
                 <Routes>
                     <Route
                         path="/:stats?"
-                        element={<App lang={langId} changeMode={this.changeMode}  />}
+                        element={<App lang={langId} />}
                     />
 
                     <Route
                         path="/pokedex"
-                        element={<Pokedex lang={langId} mode={mode} />}
+                        element={<Pokedex lang={langId} />}
                     />
                     <Route
                         path="/pokedex-by-generation"
-                        element={<GenerationProgress lang={langId} mode={mode} />}
+                        element={<GenerationProgress lang={langId} />}
                     />
-                    <Route path="/leaderboard" element={<Record lang={langId}/>} />
+
                     <Route
-                        path="/daily-mission/:id?"
-                        element={<MissionDay lang={langId} />}
+                        path="/daily-mission/:id?" element={
+                        <Suspense fallback={<div>Waiting the server response for daily mission page</div>}>
+                            <MissionDay lang={langId} />
+                        </Suspense>}
                     />
-                    <Route path="/about" element={<About lang={langId} />} />
+                    <Route path="/about" element={
+                        <Suspense fallback={<div>Waiting the server response for about page</div>}>
+                            <About lang={langId === 'ja' ? 'en' : langId} />
+                        </Suspense>
+                    }/>
                 </Routes>
                 <footer id="credits">
-                    {getLocalizedString(this.state.langId, 'footer')}
+                    {getLocalizedString(langId, 'footer')}
                 </footer>
             </div>
         );

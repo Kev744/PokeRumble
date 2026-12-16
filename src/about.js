@@ -1,30 +1,18 @@
-import React, {useEffect, useState} from 'react';
+import React, {useEffect} from 'react';
 
 const About = (props) => {
 
-    const [XWidget, setXWidget] = useState(true)
-
     useEffect(() => {
-        let script;
-        if(XWidget) {
-            script = document.createElement('script')
+        const script = document.createElement('script')
+        script.src = "//platform.twitter.com/widgets.js"
+        script.async = true
+        script.defer = true
+        document.body.appendChild(script)
 
-            script.src = "//platform.twitter.com/widgets.js"
-            script.async = true
-            script.defer = true
-            script.onload = () => setXWidget(true)
-            document.body.appendChild(script)
+        return () => script.remove()
+    }, [props.lang]);
 
-        }
-
-        return () => {
-            if (script) {
-                script.remove()
-            }
-        }
-    }, [XWidget, props.lang]);
-
-    if(props.lang === 0) {
+    if(props.lang === "fr") {
         return (
             <div className='informations'>
                 <div className="about">
@@ -34,7 +22,8 @@ const About = (props) => {
                     <p>J’ai de nombreux souvenirs avec les jeux Pokémon sur Nintendo DS, j’ai collectionné une multitude de cartes et j’ai passé de nombreuses heures à jouer à Pokémon GO, Pokémon Unite & Pokemon TCG Pocket.</p>
                     <p>Ce site est ma manière de rassembler une communauté de fans qui peuvent se challenger et partager leurs connaissances sur les Pokémon.</p>
                     <p>Pour garantir une expérience agréable et fluide, j’ai décidé que ce site restera toujours sans publicités.</p>
-                    <p>Actuellement, il s’agit de la toute première version du site. Je serais ravi de recevoir vos suggestions—que ce soit des recommandations, des retours, des demandes de fonctionnalités ou pour signaler des problèmes. Votre soutien aidera à améliorer cette plateforme.</p>
+                    <p>Actuellement, il s’agit de la deuxième version du site.</p>
+                    <strong>Cette version est plus fluide, a une meilleure gestion de l'ordre d'affichage des Pokémon dans l'ordre du Pokédex, contient le choix de l'autocomplétion et de s'entraîner avec une génération précise </strong>
                     <p>Si vous avez des idées ou si vous rencontrez des problèmes, n’hésitez pas à cliquer sur le bouton ci-dessous pour m’envoyer un email. J’ai hâte de vous lire !</p>
                     <p> <em> Afin de me contacter, envoyez-moi un mail à travers ce bouton : </em> <button style={{padding : '10px', borderRadius: '15px', background: 'turquoise'}} onClick={() => window.location = 'mailto:kavinesteves@gmail.com'}>Contactez-moi</button> </p>
                     <div>
@@ -63,7 +52,7 @@ const About = (props) => {
         )
     }
 
-    else if(props.lang === 1) {
+    else if(props.lang === "en") {
         return (
             <div className='informations'>
                 <div className='about'>
@@ -73,7 +62,8 @@ const About = (props) => {
                     <p>I’ve cherished countless memories with Pokémon games on the Nintendo DS, collected an array of trading cards, and spent many hours playing Pokémon GO, Pokémon Unite & Pokemon TCG Pocket.</p>
                     <p>This website is my way of bringing together a community of fans who can challenge themselves, guess many Pokémon as possible and apply their knowledge about Pokémon.</p>
                     <p>To ensure a seamless and enjoyable experience, I’ve decided this website will remain free of ads.</p>
-                    <p>Currently, this is the very first version of the site. I’d greatly appreciate your input—whether it’s recommendations, feedback, feature requests, or reporting issues. Your support will help make this platform even better.</p>
+                    <p>Currently, this is the second version of the site.</p>
+                    <strong>This version is smoother, has better management of the display order of Pokémon in the Pokédex order, contains the choice of autocompletion and training with a specific generation</strong>
                     <p>If you have suggestions or encounter any problems, feel free to click the button below to send me an email. I’d love to hear from you!</p>
                     <p> <em> To contact me, send me a mail through this button : </em>
                         <button style={{padding : '10px', borderRadius: '15px', background: 'turquoise'}} onClick={() => window.location = 'mailto:kavinesteves@gmail.com'}>Contact Me</button>
@@ -102,7 +92,7 @@ const About = (props) => {
         )
     }
 
-    else if (props.lang === 2) {
+    else if (props.lang === "de") {
         return (
         <div className='informations'>
             <div className='about'>
@@ -111,7 +101,8 @@ const About = (props) => {
                 <p>Ich habe viele schöne Erinnerungen an Pokémon-Spiele auf der Nintendo DS, habe unzählige Karten gesammelt und viel Zeit mit Pokémon GO, Pokémon Unite & & Pokemon TCG Pocket verbracht.</p>
                 <p>Diese Website habe ich ins Leben gerufen, um eine großartige Community zusammenzubringen, die ihr Wissen über Pokémon testen und erweitern kann.</p>
                 <p>Um sicherzustellen, dass ihr eine angenehme und ungestörte Erfahrung habt, habe ich entschieden, dass diese Website immer frei von Werbeanzeigen bleiben wird.</p>
-                <p>Dies ist die erste Version der Website, und ich freue mich über jede Art von Vorschlägen—sei es Feedback, Ideen für neue Funktionen oder auch Meldungen zu Problemen. Eure Unterstützung hilft, die Plattform zu verbessern.</p>
+                <p>Dies ist die zweite Version der Website.</p>
+                <strong>Diese Version ist flüssiger, verfügt über eine bessere Verwaltung der Anzeigereihenfolge der Pokémon in der Pokédex-Reihenfolge und enthält die Möglichkeit zur automatischen Vervollständigung und zum Training mit einer bestimmten Generation.</strong>
                 <p>Wenn ihr Ideen habt oder auf Probleme stoßt, klickt bitte unten, um mir eine E-Mail zu schicken. Ich freue mich darauf, von euch zu hören!</p>
                 <p> <em> Um mich zu kontaktieren, senden Sie mir eine E-Mail über diesen Button: </em>
                     <button style={{padding : '10px', borderRadius: '15px', background: 'turquoise'}} onClick={() => window.location = 'mailto:kavinesteves@gmail.com'}>Kontaktieren Sie mich</button>

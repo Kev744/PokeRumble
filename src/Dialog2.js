@@ -1,16 +1,13 @@
 import React, {useEffect, useImperativeHandle, useRef} from "react";
 import ReactDOM from "react-dom";
-import "./App.css"
 
-const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, className, children }, ref) => {
+const Dialog2 = React.forwardRef(({ children }, ref) => {
 
     const dialogRef = useRef(null);
 
-
     useImperativeHandle(ref, () => ({
         openDialog: openHandler,
-        closeDialog: closeHandler,
-        setStatusTimerOnForm : setStatusTimerOnForm
+        closeDialog: closeHandler
     }));
 
     useEffect(() => {
@@ -27,8 +24,6 @@ const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, 
         return () => observer.disconnect();
     }, []);
 
-
-
     const openHandler = () => {
         if (dialogRef.current?.showModal) {
             dialogRef.current.showModal();  // Opens the dialog as a modal
@@ -43,21 +38,8 @@ const Dialog2 = React.forwardRef(({ resetTimer, clearProgression, restartTimer, 
         }
     };
 
-    const setStatusTimerOnForm = (status) => {
-        if (status) {
-            resetTimer();
-            clearProgression();
-        } else {
-            restartTimer();
-        }
-        dialogRef.current.close();
-    };
-
     return ReactDOM.createPortal(
-
-            <dialog className={className} ref={dialogRef}>
-                {children}
-             </dialog>,
+        <dialog ref={dialogRef}>{children}</dialog>,
         document.getElementById("root")
     );
 });

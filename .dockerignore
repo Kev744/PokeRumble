@@ -1,0 +1,10 @@
+node_modules/
+.idea
+.git-ignore
+.htaccess
+frontend/
+backendphp/
+build/
+nginx/
+server/
+compose.yaml

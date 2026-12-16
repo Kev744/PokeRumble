@@ -18,7 +18,8 @@ function GenerationProgress(props) {
     const filteredJSON =  Const.pokedexbyLang(props) || [];
 
     const objectInit = Object.fromEntries(Array.from({ length: 9 }, (_, i) => [i + 1, 0]));
-    const generationCountObject = filteredJSON.map(x => x['gen']).reduce((acc, elem) => (
+    const generationCountObject = filteredJSON.map(x => x['gen'])
+        .reduce((acc, elem) => (
         acc[elem] += 1, acc
     ), objectInit);
 
@@ -73,7 +74,7 @@ function GenerationProgress(props) {
 
     const changeTemplateLang = (lang) => {
 
-        if(lang === 0) {
+        if(lang === 'fr') {
             return (
                 <div className={"reduceCont"} style={{ position: 'relative' }}>
                     <div className="boxGen">
@@ -103,7 +104,7 @@ function GenerationProgress(props) {
             );
         }
 
-        else if(lang === 1) {
+        else if(lang === 'en' || lang === 'ja') {
             return (
                 <div className="reduceCont" style={{ position: 'relative' }}>
                     <div className="boxGen">
@@ -134,7 +135,7 @@ function GenerationProgress(props) {
             );
         }
 
-        else if(lang === 2) {
+        else if(lang === 'de') {
 
             return (
                 <div className={"reduceCont"} style={{ position: 'relative' }}>
@@ -169,7 +170,7 @@ function GenerationProgress(props) {
     }
 
     return (
-        changeTemplateLang(parseInt(props.lang))
+        changeTemplateLang(props.lang)
     )
 }
 

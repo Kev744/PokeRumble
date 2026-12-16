@@ -8,27 +8,12 @@ use Firebase\JWT\Key;
 $SECRET_KEY = "NoTimeToBeHackedPlease74540285";
 $path = __DIR__ . "/record.json";
 
-
-/**
-function getTotalPokemonByLang($langId, $listPokemon): int
-{
-    $langIdParsed = (int)$langId;
-    $langName = ($langIdParsed === 0) ? "french_name" : (($langIdParsed === 1) ? "english_name" : "german_name");
-
-    return count(array_filter($listPokemon, function ($x) use ($langName) {
-        return array_key_exists($langName, $x);
-    }));
-}
-*/
 /**
  * Read JSON file safely
  */
 function readMyFile($path) {
     return file_exists($path) ? json_decode(file_get_contents($path), true) : [];
 }
-
-$map_lang = ['en', 'fr', 'de'];
-
 /**
  * Write JSON file safely
  */
@@ -39,9 +24,6 @@ function writeMyFile($path, $data): void
 
 $method = $_SERVER['REQUEST_METHOD'];
 $data_record = readMyFile($path);
-
-
-
 
 try {
 
@@ -59,14 +41,6 @@ try {
     $decoded = JWT::decode($_COOKIE['record'], new Key($SECRET_KEY, 'HS256'));
     $decodedArray = json_decode(json_encode($decoded), true); // Convert object to array
 
-    // 🔥 Fixed: Correct date comparison logic
-    /**
-    if ($decodedArray['dateRecord']['month'] !== date('m') || $decodedArray['dateRecord']['year'] !== date('Y')) {
-        http_response_code(401);
-        echo json_encode(["error" => "Unauthorized: Mismatch between dates"]);
-        exit;
-    }
-    */
     switch ($method) {
         case 'PATCH':
 
@@ -94,7 +68,6 @@ try {
 
             $old_data = $data_record[$nb_row];
             $new_data = $decodedArray['hash'];
-            $str_lang = $new_data['langKey'];
 
             $user_data = [
                 "nickname" => $patch_data['nickname'],

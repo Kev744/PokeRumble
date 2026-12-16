@@ -24,10 +24,7 @@
     position: relative;
 }
 
-
-
 .questDay .input-button-wrapper {
-    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: left;
@@ -40,7 +37,6 @@
 
 .questDay .autocomplete-container {
     flex-grow: 1;
-    position: relative;
     display: flex;
     flex-direction: column;
     width: 75%;
@@ -52,27 +48,6 @@
     border-radius: 15px;
     font-size: 1rem;
     box-sizing: border-box;
-}
-
-.questDay .autocomplete-container .suggestions li {
-    padding: 3px;
-    cursor: pointer;
-}
-
-.questDay .autocomplete-container .suggestions {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    z-index: 1000;
-    width: 100%;
-    background-color: white;
-    border: 2px solid #ffcc00;
-    border-radius: 10px;
-    list-style-type: none;
-    padding: 3px;
-    box-sizing: border-box;
-    max-height: 140px;
-    text-align: left;
 }
 
 #missionButton {
@@ -117,28 +92,21 @@
     margin: 0;
 }
 
-#leftDaily {
+#leftDaily, #rightDaily {
     position: absolute;
     top: 0;
-    left: 0;
     min-width: 75px;
     width: 10vmax;
     height: 100%;
     cursor: pointer;
+}
+
+#leftDaily {
+    left: 0;
 }
 
 #rightDaily {
-    position: absolute;
-    top: 0;
     right: 0;
-    min-width: 75px;
-    width: 10vmax;
-    height: 100%;
-    cursor: pointer;
-}
-
-#rightDaily:hover path.arrow {
-    filter: drop-shadow(-5px 10px 5px blue);
 }
 
 #leftDaily path {
@@ -147,7 +115,8 @@
     transform: rotate(-180deg);
 }
 
-#leftDaily:hover path.arrow {
+#leftDaily:hover path.arrow,
+#rightDaily:hover path.arrow {
     filter: drop-shadow(-5px 10px 5px blue);
 }
 
@@ -156,29 +125,11 @@
 }
 
 @media (max-width: 768px) {
-
     .questDay {
         width: 95%;
-        min-height: 500px;
     }
 
-    #rightDaily {
-        position: absolute;
-        top: 0;
-        right: 0;
-        min-width: 75px;
+    #leftDaily, #rightDaily {
         width: 15vmax;
-        height: 100%;
     }
-
-    #leftDaily {
-        position: absolute;
-        top: 0;
-        left: 0;
-        min-width: 75px;
-        width: 15vmax;
-        height: 100%;
-    }
-
 }
-

@@ -10,13 +10,11 @@ const ShareSocialMedia = ({lang, nbPokemonUser, nbPokemon, contentKey}) => {
 
     const websiteUrl = "www.pokerumble.com"
 
-    const langName = lang === 0 ? "fr" : lang === 1 ? "en" : "de";
-
     return (
         <div className='social-media'>
             <p> <strong> {getLocalizedString(lang, "sharing")} </strong> </p>
 
-            <SocialIcon href={`https://www.facebook.com/sharer/sharer.php?u=${websiteUrl}/${langName}/${nbPokemonUser}`} network="facebook" style={{margin : '10px'}}/>
+            <SocialIcon href={`https://www.facebook.com/sharer/sharer.php?u=${websiteUrl}/${lang}/${nbPokemonUser}`} network="facebook" style={{margin : '10px'}}/>
             <SocialIcon href={`https://twitter.com/intent/tweet?text=${getLocalizedString(lang, contentKey, {pokemonNbUser : nbPokemonUser, pokemonNb : nbPokemon})}&url=${websiteUrl}`} network="x" style={{margin : '5px'}}/>
             <SocialIcon href={`https://api.whatsapp.com/send?text=${getLocalizedString(lang, contentKey, {pokemonNbUser : nbPokemonUser, pokemonNb : nbPokemon})} → www.pokerumble.com`} network="whatsapp" style={{margin : '10px'}}/>
 

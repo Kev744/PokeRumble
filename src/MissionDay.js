@@ -8,7 +8,7 @@ import ShareSocialMedia from "./ShareSocialMedia";
 
 const MissionDay = (props) => {
 
-    const langKey = props.lang === 0 ? "french_name" : props.lang === 1 ? "english_name" : "german_name";
+    const userLang = props.lang
 
     const { id } = useParams()
 
@@ -37,7 +37,7 @@ const MissionDay = (props) => {
                 return { payload : action.payload, pokemon : action.payload.next(), index : 0, progression : Array.from({length : action.length})}
             }
             case 'changePokemon' : {
-                const result = checkAnswer(inputPokemon, state.pokemon.value[langKey], state.index, state.progression)
+                const result = checkAnswer(inputPokemon, state.pokemon.value['names'][userLang], state.index, state.progression)
                 const actualPokemon = state.payload.next()
                 return {...state, pokemon : actualPokemon, index : state.index + 1, progression: result}
             }
@@ -158,7 +158,7 @@ const MissionDay = (props) => {
         </div>
         <div className="input-button-wrapper">
             <div className='autocomplete-container'>
-                <Autocomplete suggestions={Pokemon.map(x => x[langKey])} name={inputPokemon}
+                <Autocomplete name={inputPokemon}
                               onNameChange={setInputPokemon}/>
             </div>
             <button id='missionButton' onClick={() => {
