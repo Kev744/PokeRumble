@@ -8,4 +8,4 @@ This project is a React web quiz hosted on OVH for the players to find Pokémon 
 - If you need some informations on Pokémon, only use [Poképédia](https://www.pokepedia.fr/)
 - Always clean up useless files, variables, styles and configs
 - Don't use for now tests, linter. You can only reformat the code by yourself without using any framework.
-- TSX-only
+- JSX-only

@@ -1,13 +1,29 @@
 import React, { Component, Fragment } from "react";
+import { getLocalizedString } from "./utils/TranslationData";
 
 class Autocomplete extends Component {
     constructor(props) {
         super(props);
+        this.input = React.createRef();
         this.state = {
             activeSuggestion: 0,
             filteredSuggestions: [],
             showSuggestions: false
         };
+    }
+
+    getSnapshotBeforeUpdate(prevProps) {
+        return !prevProps.disableInput && this.props.disableInput && document.activeElement === this.input.current;
+    }
+
+    componentDidUpdate(prevProps, prevState, wasFocused) {
+        if (wasFocused) this.restoreFocus = true;
+        if (prevProps.disableInput && !this.props.disableInput) {
+            if (this.restoreFocus && document.activeElement === document.body) {
+                this.input.current.focus();
+            }
+            this.restoreFocus = false;
+        }
     }
 
     onChange = e => {
@@ -56,17 +72,15 @@ class Autocomplete extends Component {
     }
 
     onKeyDown = e => {
-        const {activeSuggestion, filteredSuggestions} = this.state;
+        if (this.props.disableInput || e.nativeEvent.isComposing || e.keyCode === 229) return;
+        const {activeSuggestion, filteredSuggestions, showSuggestions} = this.state;
+        if (!this.props.showSuggestion || !showSuggestions) return;
 
         if (e.key === "Enter") {
-            if(filteredSuggestions[activeSuggestion] in window) {
-                this.props.disableInput ? this.props.onNameChange("") : this.props.onNameChange(this.props.name)
-            }
-            else {
-                this.props.disableInput ? this.props.onNameChange("") : this.props.onNameChange(filteredSuggestions[activeSuggestion])
-                this.setState({showSuggestions : false})
-            }
-
+            const suggestion = filteredSuggestions[activeSuggestion];
+            const exact = filteredSuggestions.some(name => name.toLowerCase() === this.props.name.toLowerCase());
+            if (suggestion && !exact) this.props.onNameChange(suggestion);
+            this.setState({showSuggestions: false});
         } else if (e.key === "ArrowDown") {
             this.setState({activeSuggestion: activeSuggestion < filteredSuggestions.length - 1 ? activeSuggestion + 1 : 0});
         }
@@ -92,7 +106,7 @@ class Autocomplete extends Component {
 
         let suggestionsListComponent;
 
-        if (showSuggestions && this.props.name) {
+        if (!this.props.disableInput && this.props.showSuggestion && showSuggestions && this.props.name) {
             if (filteredSuggestions.length) {
                 suggestionsListComponent = (
                     <ul className="suggestions" onMouseOver={onMouseOver} onMouseLeave={onMouseLeave}>
@@ -110,7 +124,7 @@ class Autocomplete extends Component {
             } else {
                 suggestionsListComponent = (
                     <div className="no-suggestions">
-                        <em>No Pokemon available.</em>
+                        <em>{getLocalizedString(this.props.lang, "noSuggestions")}</em>
                     </div>
                 );
             }
@@ -120,8 +134,10 @@ class Autocomplete extends Component {
             <Fragment>
                 <label>
                 <input
+                    ref={this.input}
                     type="text"
-                    title="Type here the Pokemon name on the picture"
+                    title={getLocalizedString(this.props.lang, "inputName")}
+                    aria-label={getLocalizedString(this.props.lang, "inputName")}
                     name="inputPokemonName"
                     disabled={this.props.disableInput}
                     onChange={onChange}

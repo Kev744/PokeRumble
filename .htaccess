@@ -4,3 +4,12 @@
 <LimitExcept GET POST PUT OPTIONS DELETE PATCH HEAD>
     Require all denied
 </LimitExcept>
+
+DirectoryIndex disabled
+DirectoryIndex index.php
+
+RewriteEngine On
+RewriteRule ^index\.html$ index.php [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]

@@ -1,7 +1,7 @@
 import React, {useEffect, useImperativeHandle, useRef} from "react";
 import ReactDOM from "react-dom";
 
-const Dialog2 = React.forwardRef(({ children }, ref) => {
+const Dialog2 = React.forwardRef(({ children, ...props }, ref) => {
 
     const dialogRef = useRef(null);
 
@@ -39,7 +39,7 @@ const Dialog2 = React.forwardRef(({ children }, ref) => {
     };
 
     return ReactDOM.createPortal(
-        <dialog ref={dialogRef}>{children}</dialog>,
+        <dialog ref={dialogRef} {...props}>{children}</dialog>,
         document.getElementById("root")
     );
 });

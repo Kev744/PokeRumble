@@ -1,0 +1,159 @@
+{
+  "app": {
+    "path": "/",
+    "game": true,
+    "enabled": true,
+    "en": {
+      "title": "Pokémon Image Quiz - Guess the Pokémon!",
+      "description": "Guess Pokémon names, primary types and generations from pictures. Play this fan-made quiz in English, French, German or Japanese."
+    },
+    "fr": {
+      "title": "Quiz Pokémon en Image - Devinez le Pokémon !",
+      "description": "Devine le nom, le type principal et la génération des Pokémon à partir d’images. Joue en français, en anglais, en allemand ou en japonais."
+    },
+    "de": {
+      "title": "Pokémon Bilder-Quiz – Errate das Pokémon!",
+      "description": "Errate anhand von Bildern den Namen, den ersten Typ und die Generation der Pokémon. Spiele auf Deutsch, Englisch, Französisch oder Japanisch."
+    },
+    "ja": {
+      "title": "ポケモンの画像クイズ！このポケモンはだれ？",
+      "description": "画像を見てポケモンの名前を当てよう！全国図鑑の順番でも、好きな世代を選んでも遊べます。"
+    }
+  },
+  "typeQuiz": {
+    "path": "/guess-the-type",
+    "game": true,
+    "enabled": true,
+    "en": {
+      "title": "Guess the Type",
+      "description": "Choose the primary type of each Pokémon from three options."
+    },
+    "fr": {
+      "title": "Devine le type",
+      "description": "Trouve le type principal de chaque Pokémon parmi trois propositions."
+    },
+    "de": {
+      "title": "Typ erraten",
+      "description": "Wähle für jedes Pokémon aus drei Möglichkeiten den ersten Typ aus."
+    },
+    "ja": {
+      "title": "タイプを当てる",
+      "description": "3つの選択肢からポケモンの最初のタイプを当てよう。"
+    }
+  },
+  "generationQuiz": {
+    "path": "/guess-the-generation",
+    "game": true,
+    "enabled": true,
+    "en": {
+      "title": "Guess the Generation",
+      "description": "Choose the generation in which each Pokémon first appeared."
+    },
+    "fr": {
+      "title": "Devine la génération",
+      "description": "Trouve la génération dans laquelle chaque Pokémon est apparu pour la première fois."
+    },
+    "de": {
+      "title": "Generation erraten",
+      "description": "Errate, in welcher Generation jedes Pokémon zum ersten Mal aufgetaucht ist."
+    },
+    "ja": {
+      "title": "世代を当てる",
+      "description": "それぞれのポケモンが初めて登場した世代を当てよう。"
+    }
+  },
+  "pokedex": {
+    "path": "/pokedex",
+    "en": {
+      "title": "My Pokédex",
+      "description": "All the Pokémon you’ve found are listed here with names and images."
+    },
+    "fr": {
+      "title": "Mon Pokédex",
+      "description": "Tous les Pokémon que vous avez trouvés sont affichés ici avec leur nom et leur image."
+    },
+    "de": {
+      "title": "Mein Pokédex",
+      "description": "Alle deine gefundenen Pokémon werden hier mit Namen und Bildern angezeigt."
+    },
+    "ja": {
+      "title": "マイ図鑑",
+      "description": "見つけたポケモンの名前と画像を一覧で確認できます。"
+    }
+  },
+  "progression": {
+    "path": "/pokedex-by-generation",
+    "en": {
+      "title": "Progress - My Pokédex by Generation",
+      "description": "Track your Pokédex progress sorted by official Pokémon generations."
+    },
+    "fr": {
+      "title": "Progression - Mon Pokédex par génération",
+      "description": "Suivez votre progression Pokédex classée par génération officielle."
+    },
+    "de": {
+      "title": "Mein Pokédex nach Generationen",
+      "description": "Verfolge deinen Pokédex-Fortschritt nach offizieller Pokémon-Generation sortiert."
+    },
+    "ja": {
+      "title": "世代別の図鑑の進行状況",
+      "description": "世代ごとに図鑑の完成度を確認できます。"
+    }
+  },
+  "dailyMission": {
+    "path": "/daily-mission",
+    "en": {
+      "title": "Daily Mission",
+      "description": "Guess one Pokémon from each of the nine generations every day. The mission resets around 00:10 GMT."
+    },
+    "fr": {
+      "title": "Mission du jour",
+      "description": "Devine un Pokémon de chaque génération. La mission est renouvelée chaque jour vers 0 h 10 GMT."
+    },
+    "de": {
+      "title": "Tägliche Mission",
+      "description": "Errate jeden Tag ein Pokémon aus jeder der neun Generationen. Wird gegen 00:10 Uhr (GMT) zurückgesetzt."
+    },
+    "ja": {
+      "title": "デイリーミッション",
+      "description": "毎日、各世代から1匹ずつ、合計9匹のポケモンを当てよう。"
+    }
+  },
+  "about": {
+    "path": "/about",
+    "en": {
+      "title": "About, Contact & Data Policy",
+      "description": "About the creator, the idea behind the Pokémon quiz, contact details (Twitter & Mail), privacy policy."
+    },
+    "fr": {
+      "title": "À propos, Contact & Politique de données",
+      "description": "À propos du créateur, de l'idée du quiz Pokémon, des moyens de contact (Twitter & Mail), de la politique de confidentialité."
+    },
+    "de": {
+      "title": "Über mich, Kontakt und Datenschutz",
+      "description": "Über den Ersteller, die Idee hinter dem Pokémon-Quiz, Kontaktmöglichkeiten (Twitter & Mail), Datenschutzrichtlinien."
+    },
+    "ja": {
+      "title": "このサイトについて・お問い合わせ・プライバシー",
+      "description": "クイズの作者、制作のきっかけ、連絡先、プライバシーポリシーを紹介します。"
+    }
+  },
+  "stats": {
+    "en": {
+      "title": "I found {pokemonNbUser} Pokémon out of {pokemonCount}! Can you beat my score?",
+      "description": "A Pokémon quiz website where you guess Pokémon names from images, with additional features inspired by the Pokémon world."
+    },
+    "fr": {
+      "title": "J’ai trouvé {pokemonNbUser} Pokémon sur {pokemonCount} ! Peux-tu battre mon score ?",
+      "description": "Devine le nom de chaque Pokémon et découvre les autres mini-jeux."
+    },
+    "de": {
+      "title": "Ich habe {pokemonNbUser} von {pokemonCount} Pokémon gefunden! Denkst du, du kannst mich schlagen?",
+      "description": "Eine Pokémon-Quiz-Website, auf der du Pokémon-Namen anhand von Bildern errätst, mit zusätzlichen Funktionen aus der Welt der Pokémon."
+    },
+    "ja": {
+      "title": "{pokemonCount}匹中{pokemonNbUser}匹のポケモンを見つけたよ！この記録を超えられるかな？",
+      "description": "画像を見てポケモンの名前を当てるクイズや、タイプと世代を当てるミニゲームで遊ぼう。"
+    }
+  }
+}

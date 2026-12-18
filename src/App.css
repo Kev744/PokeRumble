@@ -5,6 +5,11 @@ html, body, #root {
   padding: 0;
 }
 
+.generation-remaining {
+  color: #1a2e5e;
+  text-align: center;
+}
+
 .containerForm {
   display: flex;
   justify-content: center;
@@ -55,10 +60,40 @@ html, body, #root {
   height: 106px;
 }
 
-.borderImg img {
+.quiz-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  position: relative;
+}
+
+.quiz-image img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+
+.quiz-image-status {
+  position: absolute;
+  width: 106px;
+  font-size: 0.875rem;
+  font-weight: bold;
+  text-align: center;
+  color: #242424;
+}
+
+.quiz-image-status button {
+  display: block;
+  margin: 6px auto 0;
+  padding: 5px 8px;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#queryPokemon:disabled, #missionButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
 }
 
 .input-button-wrapper {
@@ -78,9 +113,7 @@ html, body, #root {
 .autocomplete-container input {
   position: relative;
   height: 50%;
-  width: auto;
   font-size: 1.5em;
-  padding: 10px;
   margin-bottom: 2px;
   border: 2px solid #ffcc00;
   border-radius: 25px;
@@ -120,32 +153,31 @@ html, body, #root {
 }
 
 .autocomplete-container .no-suggestions {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
   text-align: center;
 }
 
-.autocomplete-container .no-suggestions em{
+.autocomplete-container .no-suggestions em {
   font-style: normal; /* Avoid italic for better readability */
   font-weight: bold; /* Make it stand out */
   color: #333; /* Neutral text color for good contrast */
   background: #ffcc00; /* Bright yellow to match the Pokémon theme */
   border-radius: 10px; /* Rounded edges */
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
-  text-align: center; /* Center align the text */
   display: inline-block; /* Keeps the styling compact */
   width: calc(100% - 10px);
   animation: fadeIn 0.5s ease-in-out; /* Subtle fade-in effect */
   box-sizing: border-box;
 }
 
-#left {
+#left, #right {
   position: absolute;
   z-index: 1;
-  left: 15%;
   bottom: 17%;
   width: 20%;
+}
+
+#left {
+  left: 15%;
 }
 
 #left path {
@@ -155,11 +187,7 @@ html, body, #root {
 }
 
 #right {
-  position: absolute;
-  z-index: 1;
   right: 15%;
-  bottom: 17%;
-  width: 20%;
   cursor: pointer;
 }
 
@@ -191,7 +219,7 @@ html, body, #root {
   z-index: 2;
 }
 
-#queryPokemon:hover {
+#queryPokemon:enabled:hover {
   transform: scale(1.1);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
 }
@@ -214,37 +242,6 @@ html, body, #root {
   color: #3b4cca; /* Pokémon blue color */
   font-size: 1.4rem;
   font-family: Calibri, sans-serif;
-}
-
-.selectionMode button {
-  margin: 12px;
-  padding: 12px 25px; /* Adds slightly larger buttons */
-  font-size: 1.1rem;
-  font-family: "Comic Sans MS", 'Comic Neue', sans-serif; /* Playful and fun font */
-  color: white;
-  background: linear-gradient(to bottom, #ff0000, #cc0000); /* Pokémon red gradient */
-  border: 3px solid #3b4cca; /* Pokémon blue border for contrast */
-  border-radius: 12px; /* Rounded button corners */
-  cursor: pointer;
-  transition: transform 0.2s ease-in-out;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Slight button shadow */
-}
-
-.selectionMode button:hover {
-  background-color: black; /* Bright Pokémon yellow hover */
-  transform: scale(1.1); /* Adds playful zoom effect */
-  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* Stronger hover shadow */
-}
-
-.selectionMode em {
-  border: 2px dashed #ff0000; /* Pokémon red dashed border */
-  background-color: #ffffff; /* White background */
-  color: #3b4cca; /* Pokémon blue text */
-  padding: 8px 12px;
-  border-radius: 8px; /* Slightly rounded edges */
-  font-style: normal; /* Removes italic style */
-  font-weight: bold;
-  text-shadow: 1px 1px 2px #000; /* Enhances readability */
 }
 
 .selectionMode p, .selectionMode b {
@@ -327,19 +324,6 @@ html, body, #root {
   display: inline-flex;
   flex-grow: 1;
   align-items: baseline;
-}
-
-.dialog-header {
-  font-weight: bold;
-  color: #3b4cca;
-  margin-bottom: 15px;
-}
-
-.dialog-buttons {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 10px;
 }
 
 @keyframes fadeIn {

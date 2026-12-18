@@ -3,12 +3,19 @@ import React from 'react';
 const Arrow = (props) => {
 
     const id = props.id
+    if (props.display === "none") return null;
 
 
     return (
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="85 65 200 200" preserveAspectRatio="xMidYMid meet" width="100%" height="50%" id={id} onClick={props.onClick}
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="85 65 200 200" preserveAspectRatio="xMidYMid meet" width="100%" height="50%" id={id} role="button" aria-label={props.text} tabIndex={0} onClick={props.onClick}
+             onKeyDown={event => {
+                 if (event.key === "Enter" || event.key === " ") {
+                     event.preventDefault();
+                     props.onClick();
+                 }
+             }}
              >
-            <g display={props.display} cursor={props.display === 'none' ? 'progress' : 'pointer'}>
+            <g cursor="pointer">
             <path
                 d="M200,100 c-50,-25 -200,75 50,75"
                 stroke="black"
@@ -30,8 +37,8 @@ const Arrow = (props) => {
                 strokeLinejoin="round"
             />
 
-            <text x="110"  y="255"
-                  style={{fontFamily: 'Arial'}}>
+            <text x="185" textAnchor="middle" y="255"
+                  style={{fontFamily: 'Arial', fontSize: Math.min(42, 290 / props.text.length)}}>
                 {props.text}
             </text>
             </g>

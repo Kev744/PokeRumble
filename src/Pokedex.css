@@ -1,5 +1,6 @@
 .pokedex {
     display: grid;
+    flex-grow: 1;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     margin-top: 10vh;
 }
@@ -8,7 +9,6 @@
 #container {
     text-align: center;
     font-weight: bold;
-    font-kerning: auto;
     font-family: 'Bahnschrift', fantasy;
 }
 

@@ -1,13 +1,14 @@
 import React from 'react';
 import './Pokedex.css'
+import { getLocalizedString } from "./utils/TranslationData";
 import Const from './utils/Const'
 
 function Pokedex(props) {
 
     const pokedex = Const.pokedexbyLang(props)
 
-    if (!pokedex)
-        return (<em> No Pokemon registered !</em>)
+    if (!pokedex.length)
+        return (<em>{getLocalizedString(props.lang, "emptyPokedex")}</em>)
 
     return (
         <div className="pokedex">

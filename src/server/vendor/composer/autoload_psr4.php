@@ -7,5 +7,4 @@ $baseDir = dirname($vendorDir);
 
 return array(
     'YourNamespace\\' => array($baseDir . '/server'),
-    'Firebase\\JWT\\' => array($vendorDir . '/firebase/php-jwt/src'),
 );

@@ -2,6 +2,7 @@
   {
     "id": 1,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Bulbizarre",
       "en": "Bulbasaur",
@@ -12,6 +13,7 @@
   {
     "id": 2,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Herbizarre",
       "en": "Ivysaur",
@@ -22,6 +24,7 @@
   {
     "id": 3,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Florizarre",
       "en": "Venusaur",
@@ -32,6 +35,7 @@
   {
     "id": 4,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Salamèche",
       "en": "Charmander",
@@ -42,6 +46,7 @@
   {
     "id": 5,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Reptincel",
       "en": "Charmeleon",
@@ -52,6 +57,7 @@
   {
     "id": 6,
     "gen": 1,
+    "types": ["Fire", "Flying"],
     "names": {
       "fr": "Dracaufeu",
       "en": "Charizard",
@@ -62,6 +68,7 @@
   {
     "id": 7,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Carapuce",
       "en": "Squirtle",
@@ -72,6 +79,7 @@
   {
     "id": 8,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Carabaffe",
       "en": "Wartortle",
@@ -82,6 +90,7 @@
   {
     "id": 9,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Tortank",
       "en": "Blastoise",
@@ -92,6 +101,7 @@
   {
     "id": 10,
     "gen": 1,
+    "types": ["Bug"],
     "names": {
       "fr": "Chenipan",
       "en": "Caterpie",
@@ -102,6 +112,7 @@
   {
     "id": 11,
     "gen": 1,
+    "types": ["Bug"],
     "names": {
       "fr": "Chrysacier",
       "en": "Metapod",
@@ -112,6 +123,7 @@
   {
     "id": 12,
     "gen": 1,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Papilusion",
       "en": "Butterfree",
@@ -122,6 +134,7 @@
   {
     "id": 13,
     "gen": 1,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Aspicot",
       "en": "Weedle",
@@ -132,6 +145,7 @@
   {
     "id": 14,
     "gen": 1,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Coconfort",
       "en": "Kakuna",
@@ -142,6 +156,7 @@
   {
     "id": 15,
     "gen": 1,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Dardargnan",
       "en": "Beedrill",
@@ -152,6 +167,7 @@
   {
     "id": 16,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Roucool",
       "en": "Pidgey",
@@ -162,6 +178,7 @@
   {
     "id": 17,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Roucoups",
       "en": "Pidgeotto",
@@ -172,6 +189,7 @@
   {
     "id": 18,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Roucarnage",
       "en": "Pidgeot",
@@ -182,6 +200,7 @@
   {
     "id": 19,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Rattata",
       "en": "Rattata",
@@ -192,6 +211,7 @@
   {
     "id": 20,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Rattatac",
       "en": "Raticate",
@@ -202,6 +222,7 @@
   {
     "id": 21,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Piafabec",
       "en": "Spearow",
@@ -212,6 +233,7 @@
   {
     "id": 22,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Rapasdepic",
       "en": "Fearow",
@@ -222,6 +244,7 @@
   {
     "id": 23,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Abo",
       "en": "Ekans",
@@ -232,6 +255,7 @@
   {
     "id": 24,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Arbok",
       "en": "Arbok",
@@ -242,6 +266,7 @@
   {
     "id": 25,
     "gen": 1,
+    "types": ["Electric"],
     "names": {
       "fr": "Pikachu",
       "en": "Pikachu",
@@ -252,6 +277,7 @@
   {
     "id": 26,
     "gen": 1,
+    "types": ["Electric"],
     "names": {
       "fr": "Raichu",
       "en": "Raichu",
@@ -262,6 +288,7 @@
   {
     "id": 27,
     "gen": 1,
+    "types": ["Ground"],
     "names": {
       "fr": "Sabelette",
       "en": "Sandshrew",
@@ -272,6 +299,7 @@
   {
     "id": 28,
     "gen": 1,
+    "types": ["Ground"],
     "names": {
       "fr": "Sablaireau",
       "en": "Sandslash",
@@ -282,6 +310,7 @@
   {
     "id": 29,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Nidoran♀",
       "en": "Nidoran♀",
@@ -292,6 +321,7 @@
   {
     "id": 30,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Nidorina",
       "en": "Nidorina",
@@ -302,6 +332,7 @@
   {
     "id": 31,
     "gen": 1,
+    "types": ["Poison", "Ground"],
     "names": {
       "fr": "Nidoqueen",
       "en": "Nidoqueen",
@@ -312,6 +343,7 @@
   {
     "id": 32,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Nidoran♂",
       "en": "Nidoran♂",
@@ -322,6 +354,7 @@
   {
     "id": 33,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Nidorino",
       "en": "Nidorino",
@@ -332,6 +365,7 @@
   {
     "id": 34,
     "gen": 1,
+    "types": ["Poison", "Ground"],
     "names": {
       "fr": "Nidoking",
       "en": "Nidoking",
@@ -342,6 +376,7 @@
   {
     "id": 35,
     "gen": 1,
+    "types": ["Fairy"],
     "names": {
       "fr": "Mélofée",
       "en": "Clefairy",
@@ -352,6 +387,7 @@
   {
     "id": 36,
     "gen": 1,
+    "types": ["Fairy"],
     "names": {
       "fr": "Mélodelfe",
       "en": "Clefable",
@@ -362,6 +398,7 @@
   {
     "id": 37,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Goupix",
       "en": "Vulpix",
@@ -372,6 +409,7 @@
   {
     "id": 38,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Feunard",
       "en": "Ninetales",
@@ -382,6 +420,7 @@
   {
     "id": 39,
     "gen": 1,
+    "types": ["Normal", "Fairy"],
     "names": {
       "fr": "Rondoudou",
       "en": "Jigglypuff",
@@ -392,6 +431,7 @@
   {
     "id": 40,
     "gen": 1,
+    "types": ["Normal", "Fairy"],
     "names": {
       "fr": "Grodoudou",
       "en": "Wigglytuff",
@@ -402,6 +442,7 @@
   {
     "id": 41,
     "gen": 1,
+    "types": ["Poison", "Flying"],
     "names": {
       "fr": "Nosferapti",
       "en": "Zubat",
@@ -412,6 +453,7 @@
   {
     "id": 42,
     "gen": 1,
+    "types": ["Poison", "Flying"],
     "names": {
       "fr": "Nosferalto",
       "en": "Golbat",
@@ -422,6 +464,7 @@
   {
     "id": 43,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Mystherbe",
       "en": "Oddish",
@@ -432,6 +475,7 @@
   {
     "id": 44,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Ortide",
       "en": "Gloom",
@@ -442,6 +486,7 @@
   {
     "id": 45,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Rafflesia",
       "en": "Vileplume",
@@ -452,6 +497,7 @@
   {
     "id": 46,
     "gen": 1,
+    "types": ["Bug", "Grass"],
     "names": {
       "fr": "Paras",
       "en": "Paras",
@@ -462,6 +508,7 @@
   {
     "id": 47,
     "gen": 1,
+    "types": ["Bug", "Grass"],
     "names": {
       "fr": "Parasect",
       "en": "Parasect",
@@ -472,6 +519,7 @@
   {
     "id": 48,
     "gen": 1,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Mimitoss",
       "en": "Venonat",
@@ -482,6 +530,7 @@
   {
     "id": 49,
     "gen": 1,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Aéromite",
       "en": "Venomoth",
@@ -492,6 +541,7 @@
   {
     "id": 50,
     "gen": 1,
+    "types": ["Ground"],
     "names": {
       "fr": "Taupiqueur",
       "en": "Diglett",
@@ -502,6 +552,7 @@
   {
     "id": 51,
     "gen": 1,
+    "types": ["Ground"],
     "names": {
       "fr": "Triopikeur",
       "en": "Dugtrio",
@@ -512,6 +563,7 @@
   {
     "id": 52,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Miaouss",
       "en": "Meowth",
@@ -522,6 +574,7 @@
   {
     "id": 53,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Persian",
       "en": "Persian",
@@ -532,6 +585,7 @@
   {
     "id": 54,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Psykokwak",
       "en": "Psyduck",
@@ -542,6 +596,7 @@
   {
     "id": 55,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Akwakwak",
       "en": "Golduck",
@@ -552,6 +607,7 @@
   {
     "id": 56,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Férosinge",
       "en": "Mankey",
@@ -562,6 +618,7 @@
   {
     "id": 57,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Colossinge",
       "en": "Primeape",
@@ -572,6 +629,7 @@
   {
     "id": 58,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Caninos",
       "en": "Growlithe",
@@ -582,6 +640,7 @@
   {
     "id": 59,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Arcanin",
       "en": "Arcanine",
@@ -592,6 +651,7 @@
   {
     "id": 60,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Ptitard",
       "en": "Poliwag",
@@ -602,6 +662,7 @@
   {
     "id": 61,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Têtarte",
       "en": "Poliwhirl",
@@ -612,6 +673,7 @@
   {
     "id": 62,
     "gen": 1,
+    "types": ["Water", "Fighting"],
     "names": {
       "fr": "Tartard",
       "en": "Poliwrath",
@@ -622,6 +684,7 @@
   {
     "id": 63,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Abra",
       "en": "Abra",
@@ -632,6 +695,7 @@
   {
     "id": 64,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Kadabra",
       "en": "Kadabra",
@@ -642,6 +706,7 @@
   {
     "id": 65,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Alakazam",
       "en": "Alakazam",
@@ -652,6 +717,7 @@
   {
     "id": 66,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Machoc",
       "en": "Machop",
@@ -662,6 +728,7 @@
   {
     "id": 67,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Machopeur",
       "en": "Machoke",
@@ -672,6 +739,7 @@
   {
     "id": 68,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Mackogneur",
       "en": "Machamp",
@@ -682,6 +750,7 @@
   {
     "id": 69,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Chétiflor",
       "en": "Bellsprout",
@@ -692,6 +761,7 @@
   {
     "id": 70,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Boustiflor",
       "en": "Weepinbell",
@@ -702,6 +772,7 @@
   {
     "id": 71,
     "gen": 1,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Empiflor",
       "en": "Victreebel",
@@ -712,6 +783,7 @@
   {
     "id": 72,
     "gen": 1,
+    "types": ["Water", "Poison"],
     "names": {
       "fr": "Tentacool",
       "en": "Tentacool",
@@ -722,6 +794,7 @@
   {
     "id": 73,
     "gen": 1,
+    "types": ["Water", "Poison"],
     "names": {
       "fr": "Tentacruel",
       "en": "Tentacruel",
@@ -732,6 +805,7 @@
   {
     "id": 74,
     "gen": 1,
+    "types": ["Rock", "Ground"],
     "names": {
       "fr": "Racaillou",
       "en": "Geodude",
@@ -742,6 +816,7 @@
   {
     "id": 75,
     "gen": 1,
+    "types": ["Rock", "Ground"],
     "names": {
       "fr": "Gravalanch",
       "en": "Graveler",
@@ -752,6 +827,7 @@
   {
     "id": 76,
     "gen": 1,
+    "types": ["Rock", "Ground"],
     "names": {
       "fr": "Grolem",
       "en": "Golem",
@@ -762,6 +838,7 @@
   {
     "id": 77,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Ponyta",
       "en": "Ponyta",
@@ -772,6 +849,7 @@
   {
     "id": 78,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Galopa",
       "en": "Rapidash",
@@ -782,6 +860,7 @@
   {
     "id": 79,
     "gen": 1,
+    "types": ["Water", "Psychic"],
     "names": {
       "fr": "Ramoloss",
       "en": "Slowpoke",
@@ -792,6 +871,7 @@
   {
     "id": 80,
     "gen": 1,
+    "types": ["Water", "Psychic"],
     "names": {
       "fr": "Flagadoss",
       "en": "Slowbro",
@@ -802,6 +882,7 @@
   {
     "id": 81,
     "gen": 1,
+    "types": ["Electric", "Steel"],
     "names": {
       "fr": "Magnéti",
       "en": "Magnemite",
@@ -812,6 +893,7 @@
   {
     "id": 82,
     "gen": 1,
+    "types": ["Electric", "Steel"],
     "names": {
       "fr": "Magnéton",
       "en": "Magneton",
@@ -822,6 +904,7 @@
   {
     "id": 83,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Canarticho",
       "en": "Farfetch'd",
@@ -832,6 +915,7 @@
   {
     "id": 84,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Doduo",
       "en": "Doduo",
@@ -842,6 +926,7 @@
   {
     "id": 85,
     "gen": 1,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Dodrio",
       "en": "Dodrio",
@@ -852,6 +937,7 @@
   {
     "id": 86,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Otaria",
       "en": "Seel",
@@ -862,6 +948,7 @@
   {
     "id": 87,
     "gen": 1,
+    "types": ["Water", "Ice"],
     "names": {
       "fr": "Lamantine",
       "en": "Dewgong",
@@ -872,6 +959,7 @@
   {
     "id": 88,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Tadmorv",
       "en": "Grimer",
@@ -882,6 +970,7 @@
   {
     "id": 89,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Grotadmorv",
       "en": "Muk",
@@ -892,6 +981,7 @@
   {
     "id": 90,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Kokiyas",
       "en": "Shellder",
@@ -902,6 +992,7 @@
   {
     "id": 91,
     "gen": 1,
+    "types": ["Water", "Ice"],
     "names": {
       "fr": "Crustabri",
       "en": "Cloyster",
@@ -912,6 +1003,7 @@
   {
     "id": 92,
     "gen": 1,
+    "types": ["Ghost", "Poison"],
     "names": {
       "fr": "Fantominus",
       "en": "Gastly",
@@ -922,6 +1014,7 @@
   {
     "id": 93,
     "gen": 1,
+    "types": ["Ghost", "Poison"],
     "names": {
       "fr": "Spectrum",
       "en": "Haunter",
@@ -932,6 +1025,7 @@
   {
     "id": 94,
     "gen": 1,
+    "types": ["Ghost", "Poison"],
     "names": {
       "fr": "Ectoplasma",
       "en": "Gengar",
@@ -942,6 +1036,7 @@
   {
     "id": 95,
     "gen": 1,
+    "types": ["Rock", "Ground"],
     "names": {
       "fr": "Onix",
       "en": "Onix",
@@ -952,6 +1047,7 @@
   {
     "id": 96,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Soporifik",
       "en": "Drowzee",
@@ -962,6 +1058,7 @@
   {
     "id": 97,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Hypnomade",
       "en": "Hypno",
@@ -972,6 +1069,7 @@
   {
     "id": 98,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Krabby",
       "en": "Krabby",
@@ -982,6 +1080,7 @@
   {
     "id": 99,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Krabboss",
       "en": "Kingler",
@@ -992,6 +1091,7 @@
   {
     "id": 100,
     "gen": 1,
+    "types": ["Electric"],
     "names": {
       "fr": "Voltorbe",
       "en": "Voltorb",
@@ -1002,6 +1102,7 @@
   {
     "id": 101,
     "gen": 1,
+    "types": ["Electric"],
     "names": {
       "fr": "Électrode",
       "en": "Electrode",
@@ -1012,6 +1113,7 @@
   {
     "id": 102,
     "gen": 1,
+    "types": ["Grass", "Psychic"],
     "names": {
       "fr": "Noeunoeuf",
       "en": "Exeggcute",
@@ -1022,6 +1124,7 @@
   {
     "id": 103,
     "gen": 1,
+    "types": ["Grass", "Psychic"],
     "names": {
       "fr": "Noadkoko",
       "en": "Exeggutor",
@@ -1032,6 +1135,7 @@
   {
     "id": 104,
     "gen": 1,
+    "types": ["Ground"],
     "names": {
       "fr": "Osselait",
       "en": "Cubone",
@@ -1042,6 +1146,7 @@
   {
     "id": 105,
     "gen": 1,
+    "types": ["Ground"],
     "names": {
       "fr": "Ossatueur",
       "en": "Marowak",
@@ -1052,6 +1157,7 @@
   {
     "id": 106,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Kicklee",
       "en": "Hitmonlee",
@@ -1062,6 +1168,7 @@
   {
     "id": 107,
     "gen": 1,
+    "types": ["Fighting"],
     "names": {
       "fr": "Tygnon",
       "en": "Hitmonchan",
@@ -1072,6 +1179,7 @@
   {
     "id": 108,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Excelangue",
       "en": "Lickitung",
@@ -1082,6 +1190,7 @@
   {
     "id": 109,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Smogo",
       "en": "Koffing",
@@ -1092,6 +1201,7 @@
   {
     "id": 110,
     "gen": 1,
+    "types": ["Poison"],
     "names": {
       "fr": "Smogogo",
       "en": "Weezing",
@@ -1102,6 +1212,7 @@
   {
     "id": 111,
     "gen": 1,
+    "types": ["Ground", "Rock"],
     "names": {
       "fr": "Rhinocorne",
       "en": "Rhyhorn",
@@ -1112,6 +1223,7 @@
   {
     "id": 112,
     "gen": 1,
+    "types": ["Ground", "Rock"],
     "names": {
       "fr": "Rhinoféros",
       "en": "Rhydon",
@@ -1122,6 +1234,7 @@
   {
     "id": 113,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Leveinard",
       "en": "Chansey",
@@ -1132,6 +1245,7 @@
   {
     "id": 114,
     "gen": 1,
+    "types": ["Grass"],
     "names": {
       "fr": "Saquedeneu",
       "en": "Tangela",
@@ -1142,6 +1256,7 @@
   {
     "id": 115,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Kangourex",
       "en": "Kangaskhan",
@@ -1152,6 +1267,7 @@
   {
     "id": 116,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Hypotrempe",
       "en": "Horsea",
@@ -1162,6 +1278,7 @@
   {
     "id": 117,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Hypocéan",
       "en": "Seadra",
@@ -1172,6 +1289,7 @@
   {
     "id": 118,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Poissirène",
       "en": "Goldeen",
@@ -1182,6 +1300,7 @@
   {
     "id": 119,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Poissoroy",
       "en": "Seaking",
@@ -1192,6 +1311,7 @@
   {
     "id": 120,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Stari",
       "en": "Staryu",
@@ -1202,6 +1322,7 @@
   {
     "id": 121,
     "gen": 1,
+    "types": ["Water", "Psychic"],
     "names": {
       "fr": "Staross",
       "en": "Starmie",
@@ -1212,6 +1333,7 @@
   {
     "id": 122,
     "gen": 1,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "M. Mime",
       "en": "Mr. Mime",
@@ -1222,6 +1344,7 @@
   {
     "id": 123,
     "gen": 1,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Insécateur",
       "en": "Scyther",
@@ -1232,6 +1355,7 @@
   {
     "id": 124,
     "gen": 1,
+    "types": ["Ice", "Psychic"],
     "names": {
       "fr": "Lippoutou",
       "en": "Jynx",
@@ -1242,6 +1366,7 @@
   {
     "id": 125,
     "gen": 1,
+    "types": ["Electric"],
     "names": {
       "fr": "Élektek",
       "en": "Electabuzz",
@@ -1252,6 +1377,7 @@
   {
     "id": 126,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Magmar",
       "en": "Magmar",
@@ -1262,6 +1388,7 @@
   {
     "id": 127,
     "gen": 1,
+    "types": ["Bug"],
     "names": {
       "fr": "Scarabrute",
       "en": "Pinsir",
@@ -1272,6 +1399,7 @@
   {
     "id": 128,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Tauros",
       "en": "Tauros",
@@ -1282,6 +1410,7 @@
   {
     "id": 129,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Magicarpe",
       "en": "Magikarp",
@@ -1292,6 +1421,7 @@
   {
     "id": 130,
     "gen": 1,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Léviator",
       "en": "Gyarados",
@@ -1302,6 +1432,7 @@
   {
     "id": 131,
     "gen": 1,
+    "types": ["Water", "Ice"],
     "names": {
       "fr": "Lokhlass",
       "en": "Lapras",
@@ -1312,6 +1443,7 @@
   {
     "id": 132,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Métamorph",
       "en": "Ditto",
@@ -1322,6 +1454,7 @@
   {
     "id": 133,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Évoli",
       "en": "Eevee",
@@ -1332,6 +1465,7 @@
   {
     "id": 134,
     "gen": 1,
+    "types": ["Water"],
     "names": {
       "fr": "Aquali",
       "en": "Vaporeon",
@@ -1342,6 +1476,7 @@
   {
     "id": 135,
     "gen": 1,
+    "types": ["Electric"],
     "names": {
       "fr": "Voltali",
       "en": "Jolteon",
@@ -1352,6 +1487,7 @@
   {
     "id": 136,
     "gen": 1,
+    "types": ["Fire"],
     "names": {
       "fr": "Pyroli",
       "en": "Flareon",
@@ -1362,6 +1498,7 @@
   {
     "id": 137,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Porygon",
       "en": "Porygon",
@@ -1372,6 +1509,7 @@
   {
     "id": 138,
     "gen": 1,
+    "types": ["Rock", "Water"],
     "names": {
       "fr": "Amonita",
       "en": "Omanyte",
@@ -1382,6 +1520,7 @@
   {
     "id": 139,
     "gen": 1,
+    "types": ["Rock", "Water"],
     "names": {
       "fr": "Amonistar",
       "en": "Omastar",
@@ -1392,6 +1531,7 @@
   {
     "id": 140,
     "gen": 1,
+    "types": ["Rock", "Water"],
     "names": {
       "fr": "Kabuto",
       "en": "Kabuto",
@@ -1402,6 +1542,7 @@
   {
     "id": 141,
     "gen": 1,
+    "types": ["Rock", "Water"],
     "names": {
       "fr": "Kabutops",
       "en": "Kabutops",
@@ -1412,6 +1553,7 @@
   {
     "id": 142,
     "gen": 1,
+    "types": ["Rock", "Flying"],
     "names": {
       "fr": "Ptéra",
       "en": "Aerodactyl",
@@ -1422,6 +1564,7 @@
   {
     "id": 143,
     "gen": 1,
+    "types": ["Normal"],
     "names": {
       "fr": "Ronflex",
       "en": "Snorlax",
@@ -1432,6 +1575,7 @@
   {
     "id": 144,
     "gen": 1,
+    "types": ["Ice", "Flying"],
     "names": {
       "fr": "Artikodin",
       "en": "Articuno",
@@ -1442,6 +1586,7 @@
   {
     "id": 145,
     "gen": 1,
+    "types": ["Electric", "Flying"],
     "names": {
       "fr": "Électhor",
       "en": "Zapdos",
@@ -1452,6 +1597,7 @@
   {
     "id": 146,
     "gen": 1,
+    "types": ["Fire", "Flying"],
     "names": {
       "fr": "Sulfura",
       "en": "Moltres",
@@ -1462,6 +1608,7 @@
   {
     "id": 147,
     "gen": 1,
+    "types": ["Dragon"],
     "names": {
       "fr": "Minidraco",
       "en": "Dratini",
@@ -1472,6 +1619,7 @@
   {
     "id": 148,
     "gen": 1,
+    "types": ["Dragon"],
     "names": {
       "fr": "Draco",
       "en": "Dragonair",
@@ -1482,6 +1630,7 @@
   {
     "id": 149,
     "gen": 1,
+    "types": ["Dragon", "Flying"],
     "names": {
       "fr": "Dracolosse",
       "en": "Dragonite",
@@ -1492,6 +1641,7 @@
   {
     "id": 150,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Mewtwo",
       "en": "Mewtwo",
@@ -1502,6 +1652,7 @@
   {
     "id": 151,
     "gen": 1,
+    "types": ["Psychic"],
     "names": {
       "fr": "Mew",
       "en": "Mew",
@@ -1512,6 +1663,7 @@
   {
     "id": 152,
     "gen": 2,
+    "types": ["Grass"],
     "names": {
       "fr": "Germignon",
       "en": "Chikorita",
@@ -1522,6 +1674,7 @@
   {
     "id": 153,
     "gen": 2,
+    "types": ["Grass"],
     "names": {
       "fr": "Macronium",
       "en": "Bayleef",
@@ -1532,6 +1685,7 @@
   {
     "id": 154,
     "gen": 2,
+    "types": ["Grass"],
     "names": {
       "fr": "Méganium",
       "en": "Meganium",
@@ -1542,6 +1696,7 @@
   {
     "id": 155,
     "gen": 2,
+    "types": ["Fire"],
     "names": {
       "fr": "Héricendre",
       "en": "Cyndaquil",
@@ -1552,6 +1707,7 @@
   {
     "id": 156,
     "gen": 2,
+    "types": ["Fire"],
     "names": {
       "fr": "Feurisson",
       "en": "Quilava",
@@ -1562,6 +1718,7 @@
   {
     "id": 157,
     "gen": 2,
+    "types": ["Fire"],
     "names": {
       "fr": "Typhlosion",
       "en": "Typhlosion",
@@ -1572,6 +1729,7 @@
   {
     "id": 158,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Kaiminus",
       "en": "Totodile",
@@ -1582,6 +1740,7 @@
   {
     "id": 159,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Crocrodil",
       "en": "Croconaw",
@@ -1592,6 +1751,7 @@
   {
     "id": 160,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Aligatueur",
       "en": "Feraligatr",
@@ -1602,6 +1762,7 @@
   {
     "id": 161,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Fouinette",
       "en": "Sentret",
@@ -1612,6 +1773,7 @@
   {
     "id": 162,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Fouinar",
       "en": "Furret",
@@ -1622,6 +1784,7 @@
   {
     "id": 163,
     "gen": 2,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Hoothoot",
       "en": "Hoothoot",
@@ -1632,6 +1795,7 @@
   {
     "id": 164,
     "gen": 2,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Noarfang",
       "en": "Noctowl",
@@ -1642,6 +1806,7 @@
   {
     "id": 165,
     "gen": 2,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Coxy",
       "en": "Ledyba",
@@ -1652,6 +1817,7 @@
   {
     "id": 166,
     "gen": 2,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Coxyclaque",
       "en": "Ledian",
@@ -1662,6 +1828,7 @@
   {
     "id": 167,
     "gen": 2,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Mimigal",
       "en": "Spinarak",
@@ -1672,6 +1839,7 @@
   {
     "id": 168,
     "gen": 2,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Migalos",
       "en": "Ariados",
@@ -1682,6 +1850,7 @@
   {
     "id": 169,
     "gen": 2,
+    "types": ["Poison", "Flying"],
     "names": {
       "fr": "Nostenfer",
       "en": "Crobat",
@@ -1692,6 +1861,7 @@
   {
     "id": 170,
     "gen": 2,
+    "types": ["Water", "Electric"],
     "names": {
       "fr": "Loupio",
       "en": "Chinchou",
@@ -1702,6 +1872,7 @@
   {
     "id": 171,
     "gen": 2,
+    "types": ["Water", "Electric"],
     "names": {
       "fr": "Lanturn",
       "en": "Lanturn",
@@ -1712,6 +1883,7 @@
   {
     "id": 172,
     "gen": 2,
+    "types": ["Electric"],
     "names": {
       "fr": "Pichu",
       "en": "Pichu",
@@ -1722,6 +1894,7 @@
   {
     "id": 173,
     "gen": 2,
+    "types": ["Fairy"],
     "names": {
       "fr": "Mélo",
       "en": "Cleffa",
@@ -1732,6 +1905,7 @@
   {
     "id": 174,
     "gen": 2,
+    "types": ["Normal", "Fairy"],
     "names": {
       "fr": "Toudoudou",
       "en": "Igglybuff",
@@ -1742,6 +1916,7 @@
   {
     "id": 175,
     "gen": 2,
+    "types": ["Fairy"],
     "names": {
       "fr": "Togepi",
       "en": "Togepi",
@@ -1752,6 +1927,7 @@
   {
     "id": 176,
     "gen": 2,
+    "types": ["Fairy", "Flying"],
     "names": {
       "fr": "Togetic",
       "en": "Togetic",
@@ -1762,6 +1938,7 @@
   {
     "id": 177,
     "gen": 2,
+    "types": ["Psychic", "Flying"],
     "names": {
       "fr": "Natu",
       "en": "Natu",
@@ -1772,6 +1949,7 @@
   {
     "id": 178,
     "gen": 2,
+    "types": ["Psychic", "Flying"],
     "names": {
       "fr": "Xatu",
       "en": "Xatu",
@@ -1782,6 +1960,7 @@
   {
     "id": 179,
     "gen": 2,
+    "types": ["Electric"],
     "names": {
       "fr": "Wattouat",
       "en": "Mareep",
@@ -1792,6 +1971,7 @@
   {
     "id": 180,
     "gen": 2,
+    "types": ["Electric"],
     "names": {
       "fr": "Lainergie",
       "en": "Flaaffy",
@@ -1802,6 +1982,7 @@
   {
     "id": 181,
     "gen": 2,
+    "types": ["Electric"],
     "names": {
       "fr": "Pharamp",
       "en": "Ampharos",
@@ -1812,6 +1993,7 @@
   {
     "id": 182,
     "gen": 2,
+    "types": ["Grass"],
     "names": {
       "fr": "Joliflor",
       "en": "Bellossom",
@@ -1822,6 +2004,7 @@
   {
     "id": 183,
     "gen": 2,
+    "types": ["Water", "Fairy"],
     "names": {
       "fr": "Marill",
       "en": "Marill",
@@ -1832,6 +2015,7 @@
   {
     "id": 184,
     "gen": 2,
+    "types": ["Water", "Fairy"],
     "names": {
       "fr": "Azumarill",
       "en": "Azumarill",
@@ -1842,6 +2026,7 @@
   {
     "id": 185,
     "gen": 2,
+    "types": ["Rock"],
     "names": {
       "fr": "Simularbre",
       "en": "Sudowoodo",
@@ -1852,6 +2037,7 @@
   {
     "id": 186,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Tarpaud",
       "en": "Politoed",
@@ -1862,6 +2048,7 @@
   {
     "id": 187,
     "gen": 2,
+    "types": ["Grass", "Flying"],
     "names": {
       "fr": "Granivol",
       "en": "Hoppip",
@@ -1872,6 +2059,7 @@
   {
     "id": 188,
     "gen": 2,
+    "types": ["Grass", "Flying"],
     "names": {
       "fr": "Floravol",
       "en": "Skiploom",
@@ -1882,6 +2070,7 @@
   {
     "id": 189,
     "gen": 2,
+    "types": ["Grass", "Flying"],
     "names": {
       "fr": "Cotovol",
       "en": "Jumpluff",
@@ -1892,6 +2081,7 @@
   {
     "id": 190,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Capumain",
       "en": "Aipom",
@@ -1902,6 +2092,7 @@
   {
     "id": 191,
     "gen": 2,
+    "types": ["Grass"],
     "names": {
       "fr": "Tournegrin",
       "en": "Sunkern",
@@ -1912,6 +2103,7 @@
   {
     "id": 192,
     "gen": 2,
+    "types": ["Grass"],
     "names": {
       "fr": "Héliatronc",
       "en": "Sunflora",
@@ -1922,6 +2114,7 @@
   {
     "id": 193,
     "gen": 2,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Yanma",
       "en": "Yanma",
@@ -1932,6 +2125,7 @@
   {
     "id": 194,
     "gen": 2,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Axoloto",
       "en": "Wooper",
@@ -1942,6 +2136,7 @@
   {
     "id": 195,
     "gen": 2,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Maraiste",
       "en": "Quagsire",
@@ -1952,6 +2147,7 @@
   {
     "id": 196,
     "gen": 2,
+    "types": ["Psychic"],
     "names": {
       "fr": "Mentali",
       "en": "Espeon",
@@ -1962,6 +2158,7 @@
   {
     "id": 197,
     "gen": 2,
+    "types": ["Dark"],
     "names": {
       "fr": "Noctali",
       "en": "Umbreon",
@@ -1972,6 +2169,7 @@
   {
     "id": 198,
     "gen": 2,
+    "types": ["Dark", "Flying"],
     "names": {
       "fr": "Cornèbre",
       "en": "Murkrow",
@@ -1982,6 +2180,7 @@
   {
     "id": 199,
     "gen": 2,
+    "types": ["Water", "Psychic"],
     "names": {
       "fr": "Roigada",
       "en": "Slowking",
@@ -1992,6 +2191,7 @@
   {
     "id": 200,
     "gen": 2,
+    "types": ["Ghost"],
     "names": {
       "fr": "Feuforêve",
       "en": "Misdreavus",
@@ -2002,6 +2202,7 @@
   {
     "id": 201,
     "gen": 2,
+    "types": ["Psychic"],
     "names": {
       "fr": "Zarbi",
       "en": "Unown",
@@ -2012,6 +2213,7 @@
   {
     "id": 202,
     "gen": 2,
+    "types": ["Psychic"],
     "names": {
       "fr": "Qulbutoké",
       "en": "Wobbuffet",
@@ -2022,6 +2224,7 @@
   {
     "id": 203,
     "gen": 2,
+    "types": ["Normal", "Psychic"],
     "names": {
       "fr": "Girafarig",
       "en": "Girafarig",
@@ -2032,6 +2235,7 @@
   {
     "id": 204,
     "gen": 2,
+    "types": ["Bug"],
     "names": {
       "fr": "Pomdepik",
       "en": "Pineco",
@@ -2042,6 +2246,7 @@
   {
     "id": 205,
     "gen": 2,
+    "types": ["Bug", "Steel"],
     "names": {
       "fr": "Foretress",
       "en": "Forretress",
@@ -2052,6 +2257,7 @@
   {
     "id": 206,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Insolourdo",
       "en": "Dunsparce",
@@ -2062,6 +2268,7 @@
   {
     "id": 207,
     "gen": 2,
+    "types": ["Ground", "Flying"],
     "names": {
       "fr": "Scorplane",
       "en": "Gligar",
@@ -2072,6 +2279,7 @@
   {
     "id": 208,
     "gen": 2,
+    "types": ["Steel", "Ground"],
     "names": {
       "fr": "Steelix",
       "en": "Steelix",
@@ -2082,6 +2290,7 @@
   {
     "id": 209,
     "gen": 2,
+    "types": ["Fairy"],
     "names": {
       "fr": "Snubbull",
       "en": "Snubbull",
@@ -2092,6 +2301,7 @@
   {
     "id": 210,
     "gen": 2,
+    "types": ["Fairy"],
     "names": {
       "fr": "Granbull",
       "en": "Granbull",
@@ -2102,6 +2312,7 @@
   {
     "id": 211,
     "gen": 2,
+    "types": ["Water", "Poison"],
     "names": {
       "fr": "Qwilfish",
       "en": "Qwilfish",
@@ -2112,6 +2323,7 @@
   {
     "id": 212,
     "gen": 2,
+    "types": ["Bug", "Steel"],
     "names": {
       "fr": "Cizayox",
       "en": "Scizor",
@@ -2122,6 +2334,7 @@
   {
     "id": 213,
     "gen": 2,
+    "types": ["Bug", "Rock"],
     "names": {
       "fr": "Caratroc",
       "en": "Shuckle",
@@ -2132,6 +2345,7 @@
   {
     "id": 214,
     "gen": 2,
+    "types": ["Bug", "Fighting"],
     "names": {
       "fr": "Scarhino",
       "en": "Heracross",
@@ -2142,6 +2356,7 @@
   {
     "id": 215,
     "gen": 2,
+    "types": ["Dark", "Ice"],
     "names": {
       "fr": "Farfuret",
       "en": "Sneasel",
@@ -2152,6 +2367,7 @@
   {
     "id": 216,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Teddiursa",
       "en": "Teddiursa",
@@ -2162,6 +2378,7 @@
   {
     "id": 217,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Ursaring",
       "en": "Ursaring",
@@ -2172,6 +2389,7 @@
   {
     "id": 218,
     "gen": 2,
+    "types": ["Fire"],
     "names": {
       "fr": "Limagma",
       "en": "Slugma",
@@ -2182,6 +2400,7 @@
   {
     "id": 219,
     "gen": 2,
+    "types": ["Fire", "Rock"],
     "names": {
       "fr": "Volcaropod",
       "en": "Magcargo",
@@ -2192,6 +2411,7 @@
   {
     "id": 220,
     "gen": 2,
+    "types": ["Ice", "Ground"],
     "names": {
       "fr": "Marcacrin",
       "en": "Swinub",
@@ -2202,6 +2422,7 @@
   {
     "id": 221,
     "gen": 2,
+    "types": ["Ice", "Ground"],
     "names": {
       "fr": "Cochignon",
       "en": "Piloswine",
@@ -2212,6 +2433,7 @@
   {
     "id": 222,
     "gen": 2,
+    "types": ["Water", "Rock"],
     "names": {
       "fr": "Corayon",
       "en": "Corsola",
@@ -2222,6 +2444,7 @@
   {
     "id": 223,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Rémoraid",
       "en": "Remoraid",
@@ -2232,6 +2455,7 @@
   {
     "id": 224,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Octillery",
       "en": "Octillery",
@@ -2242,6 +2466,7 @@
   {
     "id": 225,
     "gen": 2,
+    "types": ["Ice", "Flying"],
     "names": {
       "fr": "Cadoizo",
       "en": "Delibird",
@@ -2252,6 +2477,7 @@
   {
     "id": 226,
     "gen": 2,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Démanta",
       "en": "Mantine",
@@ -2262,6 +2488,7 @@
   {
     "id": 227,
     "gen": 2,
+    "types": ["Steel", "Flying"],
     "names": {
       "fr": "Airmure",
       "en": "Skarmory",
@@ -2272,6 +2499,7 @@
   {
     "id": 228,
     "gen": 2,
+    "types": ["Dark", "Fire"],
     "names": {
       "fr": "Malosse",
       "en": "Houndour",
@@ -2282,6 +2510,7 @@
   {
     "id": 229,
     "gen": 2,
+    "types": ["Dark", "Fire"],
     "names": {
       "fr": "Démolosse",
       "en": "Houndoom",
@@ -2292,6 +2521,7 @@
   {
     "id": 230,
     "gen": 2,
+    "types": ["Water", "Dragon"],
     "names": {
       "fr": "Hyporoi",
       "en": "Kingdra",
@@ -2302,6 +2532,7 @@
   {
     "id": 231,
     "gen": 2,
+    "types": ["Ground"],
     "names": {
       "fr": "Phanpy",
       "en": "Phanpy",
@@ -2312,6 +2543,7 @@
   {
     "id": 232,
     "gen": 2,
+    "types": ["Ground"],
     "names": {
       "fr": "Donphan",
       "en": "Donphan",
@@ -2322,6 +2554,7 @@
   {
     "id": 233,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Porygon2",
       "en": "Porygon2",
@@ -2332,6 +2565,7 @@
   {
     "id": 234,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Cerfrousse",
       "en": "Stantler",
@@ -2342,6 +2576,7 @@
   {
     "id": 235,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Queulorior",
       "en": "Smeargle",
@@ -2352,6 +2587,7 @@
   {
     "id": 236,
     "gen": 2,
+    "types": ["Fighting"],
     "names": {
       "fr": "Debugant",
       "en": "Tyrogue",
@@ -2362,6 +2598,7 @@
   {
     "id": 237,
     "gen": 2,
+    "types": ["Fighting"],
     "names": {
       "fr": "Kapoera",
       "en": "Hitmontop",
@@ -2372,6 +2609,7 @@
   {
     "id": 238,
     "gen": 2,
+    "types": ["Ice", "Psychic"],
     "names": {
       "fr": "Lippouti",
       "en": "Smoochum",
@@ -2382,6 +2620,7 @@
   {
     "id": 239,
     "gen": 2,
+    "types": ["Electric"],
     "names": {
       "fr": "Élekid",
       "en": "Elekid",
@@ -2392,6 +2631,7 @@
   {
     "id": 240,
     "gen": 2,
+    "types": ["Fire"],
     "names": {
       "fr": "Magby",
       "en": "Magby",
@@ -2402,6 +2642,7 @@
   {
     "id": 241,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Écrémeuh",
       "en": "Miltank",
@@ -2412,6 +2653,7 @@
   {
     "id": 242,
     "gen": 2,
+    "types": ["Normal"],
     "names": {
       "fr": "Leuphorie",
       "en": "Blissey",
@@ -2422,6 +2664,7 @@
   {
     "id": 243,
     "gen": 2,
+    "types": ["Electric"],
     "names": {
       "fr": "Raikou",
       "en": "Raikou",
@@ -2432,6 +2675,7 @@
   {
     "id": 244,
     "gen": 2,
+    "types": ["Fire"],
     "names": {
       "fr": "Entei",
       "en": "Entei",
@@ -2442,6 +2686,7 @@
   {
     "id": 245,
     "gen": 2,
+    "types": ["Water"],
     "names": {
       "fr": "Suicune",
       "en": "Suicune",
@@ -2452,6 +2697,7 @@
   {
     "id": 246,
     "gen": 2,
+    "types": ["Rock", "Ground"],
     "names": {
       "fr": "Embrylex",
       "en": "Larvitar",
@@ -2462,6 +2708,7 @@
   {
     "id": 247,
     "gen": 2,
+    "types": ["Rock", "Ground"],
     "names": {
       "fr": "Ymphect",
       "en": "Pupitar",
@@ -2472,6 +2719,7 @@
   {
     "id": 248,
     "gen": 2,
+    "types": ["Rock", "Dark"],
     "names": {
       "fr": "Tyranocif",
       "en": "Tyranitar",
@@ -2482,6 +2730,7 @@
   {
     "id": 249,
     "gen": 2,
+    "types": ["Psychic", "Flying"],
     "names": {
       "fr": "Lugia",
       "en": "Lugia",
@@ -2492,6 +2741,7 @@
   {
     "id": 250,
     "gen": 2,
+    "types": ["Fire", "Flying"],
     "names": {
       "fr": "Ho-Oh",
       "en": "Ho-Oh",
@@ -2502,6 +2752,7 @@
   {
     "id": 251,
     "gen": 2,
+    "types": ["Psychic", "Grass"],
     "names": {
       "fr": "Celebi",
       "en": "Celebi",
@@ -2512,6 +2763,7 @@
   {
     "id": 252,
     "gen": 3,
+    "types": ["Grass"],
     "names": {
       "fr": "Arcko",
       "en": "Treecko",
@@ -2522,6 +2774,7 @@
   {
     "id": 253,
     "gen": 3,
+    "types": ["Grass"],
     "names": {
       "fr": "Massko",
       "en": "Grovyle",
@@ -2532,6 +2785,7 @@
   {
     "id": 254,
     "gen": 3,
+    "types": ["Grass"],
     "names": {
       "fr": "Jungko",
       "en": "Sceptile",
@@ -2542,6 +2796,7 @@
   {
     "id": 255,
     "gen": 3,
+    "types": ["Fire"],
     "names": {
       "fr": "Poussifeu",
       "en": "Torchic",
@@ -2552,6 +2807,7 @@
   {
     "id": 256,
     "gen": 3,
+    "types": ["Fire", "Fighting"],
     "names": {
       "fr": "Galifeu",
       "en": "Combusken",
@@ -2562,6 +2818,7 @@
   {
     "id": 257,
     "gen": 3,
+    "types": ["Fire", "Fighting"],
     "names": {
       "fr": "Braségali",
       "en": "Blaziken",
@@ -2572,6 +2829,7 @@
   {
     "id": 258,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Gobou",
       "en": "Mudkip",
@@ -2582,6 +2840,7 @@
   {
     "id": 259,
     "gen": 3,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Flobio",
       "en": "Marshtomp",
@@ -2592,6 +2851,7 @@
   {
     "id": 260,
     "gen": 3,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Laggron",
       "en": "Swampert",
@@ -2602,6 +2862,7 @@
   {
     "id": 261,
     "gen": 3,
+    "types": ["Dark"],
     "names": {
       "fr": "Medhyèna",
       "en": "Poochyena",
@@ -2612,6 +2873,7 @@
   {
     "id": 262,
     "gen": 3,
+    "types": ["Dark"],
     "names": {
       "fr": "Grahyèna",
       "en": "Mightyena",
@@ -2622,6 +2884,7 @@
   {
     "id": 263,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Zigzaton",
       "en": "Zigzagoon",
@@ -2632,6 +2895,7 @@
   {
     "id": 264,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Linéon",
       "en": "Linoone",
@@ -2642,6 +2906,7 @@
   {
     "id": 265,
     "gen": 3,
+    "types": ["Bug"],
     "names": {
       "fr": "Chenipotte",
       "en": "Wurmple",
@@ -2652,6 +2917,7 @@
   {
     "id": 266,
     "gen": 3,
+    "types": ["Bug"],
     "names": {
       "fr": "Armulys",
       "en": "Silcoon",
@@ -2662,6 +2928,7 @@
   {
     "id": 267,
     "gen": 3,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Charmillon",
       "en": "Beautifly",
@@ -2672,6 +2939,7 @@
   {
     "id": 268,
     "gen": 3,
+    "types": ["Bug"],
     "names": {
       "fr": "Blindalys",
       "en": "Cascoon",
@@ -2682,6 +2950,7 @@
   {
     "id": 269,
     "gen": 3,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Papinox",
       "en": "Dustox",
@@ -2692,6 +2961,7 @@
   {
     "id": 270,
     "gen": 3,
+    "types": ["Water", "Grass"],
     "names": {
       "fr": "Nénupiot",
       "en": "Lotad",
@@ -2702,6 +2972,7 @@
   {
     "id": 271,
     "gen": 3,
+    "types": ["Water", "Grass"],
     "names": {
       "fr": "Lombre",
       "en": "Lombre",
@@ -2712,6 +2983,7 @@
   {
     "id": 272,
     "gen": 3,
+    "types": ["Water", "Grass"],
     "names": {
       "fr": "Ludicolo",
       "en": "Ludicolo",
@@ -2722,6 +2994,7 @@
   {
     "id": 273,
     "gen": 3,
+    "types": ["Grass"],
     "names": {
       "fr": "Grainipiot",
       "en": "Seedot",
@@ -2732,6 +3005,7 @@
   {
     "id": 274,
     "gen": 3,
+    "types": ["Grass", "Dark"],
     "names": {
       "fr": "Pifeuil",
       "en": "Nuzleaf",
@@ -2742,6 +3016,7 @@
   {
     "id": 275,
     "gen": 3,
+    "types": ["Grass", "Dark"],
     "names": {
       "fr": "Tengalice",
       "en": "Shiftry",
@@ -2752,6 +3027,7 @@
   {
     "id": 276,
     "gen": 3,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Nirondelle",
       "en": "Taillow",
@@ -2762,6 +3038,7 @@
   {
     "id": 277,
     "gen": 3,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Hélédelle",
       "en": "Swellow",
@@ -2772,6 +3049,7 @@
   {
     "id": 278,
     "gen": 3,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Goélise",
       "en": "Wingull",
@@ -2782,6 +3060,7 @@
   {
     "id": 279,
     "gen": 3,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Bekipan",
       "en": "Pelipper",
@@ -2792,6 +3071,7 @@
   {
     "id": 280,
     "gen": 3,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "Tarsal",
       "en": "Ralts",
@@ -2802,6 +3082,7 @@
   {
     "id": 281,
     "gen": 3,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "Kirlia",
       "en": "Kirlia",
@@ -2812,6 +3093,7 @@
   {
     "id": 282,
     "gen": 3,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "Gardevoir",
       "en": "Gardevoir",
@@ -2822,6 +3104,7 @@
   {
     "id": 283,
     "gen": 3,
+    "types": ["Bug", "Water"],
     "names": {
       "fr": "Arakdo",
       "en": "Surskit",
@@ -2832,6 +3115,7 @@
   {
     "id": 284,
     "gen": 3,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Maskadra",
       "en": "Masquerain",
@@ -2842,6 +3126,7 @@
   {
     "id": 285,
     "gen": 3,
+    "types": ["Grass"],
     "names": {
       "fr": "Balignon",
       "en": "Shroomish",
@@ -2852,6 +3137,7 @@
   {
     "id": 286,
     "gen": 3,
+    "types": ["Grass", "Fighting"],
     "names": {
       "fr": "Chapignon",
       "en": "Breloom",
@@ -2862,6 +3148,7 @@
   {
     "id": 287,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Parecool",
       "en": "Slakoth",
@@ -2872,6 +3159,7 @@
   {
     "id": 288,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Vigoroth",
       "en": "Vigoroth",
@@ -2882,6 +3170,7 @@
   {
     "id": 289,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Monaflèmit",
       "en": "Slaking",
@@ -2892,6 +3181,7 @@
   {
     "id": 290,
     "gen": 3,
+    "types": ["Bug", "Ground"],
     "names": {
       "fr": "Ningale",
       "en": "Nincada",
@@ -2902,6 +3192,7 @@
   {
     "id": 291,
     "gen": 3,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Ninjask",
       "en": "Ninjask",
@@ -2912,6 +3203,7 @@
   {
     "id": 292,
     "gen": 3,
+    "types": ["Bug", "Ghost"],
     "names": {
       "fr": "Munja",
       "en": "Shedinja",
@@ -2922,6 +3214,7 @@
   {
     "id": 293,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Chuchmur",
       "en": "Whismur",
@@ -2932,6 +3225,7 @@
   {
     "id": 294,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Ramboum",
       "en": "Loudred",
@@ -2942,6 +3236,7 @@
   {
     "id": 295,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Brouhabam",
       "en": "Exploud",
@@ -2952,6 +3247,7 @@
   {
     "id": 296,
     "gen": 3,
+    "types": ["Fighting"],
     "names": {
       "fr": "Makuhita",
       "en": "Makuhita",
@@ -2962,6 +3258,7 @@
   {
     "id": 297,
     "gen": 3,
+    "types": ["Fighting"],
     "names": {
       "fr": "Hariyama",
       "en": "Hariyama",
@@ -2972,6 +3269,7 @@
   {
     "id": 298,
     "gen": 3,
+    "types": ["Normal", "Fairy"],
     "names": {
       "fr": "Azurill",
       "en": "Azurill",
@@ -2982,6 +3280,7 @@
   {
     "id": 299,
     "gen": 3,
+    "types": ["Rock"],
     "names": {
       "fr": "Tarinor",
       "en": "Nosepass",
@@ -2992,6 +3291,7 @@
   {
     "id": 300,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Skitty",
       "en": "Skitty",
@@ -3002,6 +3302,7 @@
   {
     "id": 301,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Delcatty",
       "en": "Delcatty",
@@ -3012,6 +3313,7 @@
   {
     "id": 302,
     "gen": 3,
+    "types": ["Dark", "Ghost"],
     "names": {
       "fr": "Ténéfix",
       "en": "Sableye",
@@ -3022,6 +3324,7 @@
   {
     "id": 303,
     "gen": 3,
+    "types": ["Steel", "Fairy"],
     "names": {
       "fr": "Mysdibule",
       "en": "Mawile",
@@ -3032,6 +3335,7 @@
   {
     "id": 304,
     "gen": 3,
+    "types": ["Steel", "Rock"],
     "names": {
       "fr": "Galekid",
       "en": "Aron",
@@ -3042,6 +3346,7 @@
   {
     "id": 305,
     "gen": 3,
+    "types": ["Steel", "Rock"],
     "names": {
       "fr": "Galegon",
       "en": "Lairon",
@@ -3052,6 +3357,7 @@
   {
     "id": 306,
     "gen": 3,
+    "types": ["Steel", "Rock"],
     "names": {
       "fr": "Galeking",
       "en": "Aggron",
@@ -3062,6 +3368,7 @@
   {
     "id": 307,
     "gen": 3,
+    "types": ["Fighting", "Psychic"],
     "names": {
       "fr": "Méditikka",
       "en": "Meditite",
@@ -3072,6 +3379,7 @@
   {
     "id": 308,
     "gen": 3,
+    "types": ["Fighting", "Psychic"],
     "names": {
       "fr": "Charmina",
       "en": "Medicham",
@@ -3082,6 +3390,7 @@
   {
     "id": 309,
     "gen": 3,
+    "types": ["Electric"],
     "names": {
       "fr": "Dynavolt",
       "en": "Electrike",
@@ -3092,6 +3401,7 @@
   {
     "id": 310,
     "gen": 3,
+    "types": ["Electric"],
     "names": {
       "fr": "Élecsprint",
       "en": "Manectric",
@@ -3102,6 +3412,7 @@
   {
     "id": 311,
     "gen": 3,
+    "types": ["Electric"],
     "names": {
       "fr": "Posipi",
       "en": "Plusle",
@@ -3112,6 +3423,7 @@
   {
     "id": 312,
     "gen": 3,
+    "types": ["Electric"],
     "names": {
       "fr": "Négapi",
       "en": "Minun",
@@ -3122,6 +3434,7 @@
   {
     "id": 313,
     "gen": 3,
+    "types": ["Bug"],
     "names": {
       "fr": "Muciole",
       "en": "Volbeat",
@@ -3132,6 +3445,7 @@
   {
     "id": 314,
     "gen": 3,
+    "types": ["Bug"],
     "names": {
       "fr": "Lumivole",
       "en": "Illumise",
@@ -3142,6 +3456,7 @@
   {
     "id": 315,
     "gen": 3,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Rosélia",
       "en": "Roselia",
@@ -3152,6 +3467,7 @@
   {
     "id": 316,
     "gen": 3,
+    "types": ["Poison"],
     "names": {
       "fr": "Gloupti",
       "en": "Gulpin",
@@ -3162,6 +3478,7 @@
   {
     "id": 317,
     "gen": 3,
+    "types": ["Poison"],
     "names": {
       "fr": "Avaltout",
       "en": "Swalot",
@@ -3172,6 +3489,7 @@
   {
     "id": 318,
     "gen": 3,
+    "types": ["Water", "Dark"],
     "names": {
       "fr": "Carvanha",
       "en": "Carvanha",
@@ -3182,6 +3500,7 @@
   {
     "id": 319,
     "gen": 3,
+    "types": ["Water", "Dark"],
     "names": {
       "fr": "Sharpedo",
       "en": "Sharpedo",
@@ -3192,6 +3511,7 @@
   {
     "id": 320,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Wailmer",
       "en": "Wailmer",
@@ -3202,6 +3522,7 @@
   {
     "id": 321,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Wailord",
       "en": "Wailord",
@@ -3212,6 +3533,7 @@
   {
     "id": 322,
     "gen": 3,
+    "types": ["Fire", "Ground"],
     "names": {
       "fr": "Chamallot",
       "en": "Numel",
@@ -3222,6 +3544,7 @@
   {
     "id": 323,
     "gen": 3,
+    "types": ["Fire", "Ground"],
     "names": {
       "fr": "Camérupt",
       "en": "Camerupt",
@@ -3232,6 +3555,7 @@
   {
     "id": 324,
     "gen": 3,
+    "types": ["Fire"],
     "names": {
       "fr": "Chartor",
       "en": "Torkoal",
@@ -3242,6 +3566,7 @@
   {
     "id": 325,
     "gen": 3,
+    "types": ["Psychic"],
     "names": {
       "fr": "Spoink",
       "en": "Spoink",
@@ -3252,6 +3577,7 @@
   {
     "id": 326,
     "gen": 3,
+    "types": ["Psychic"],
     "names": {
       "fr": "Groret",
       "en": "Grumpig",
@@ -3262,6 +3588,7 @@
   {
     "id": 327,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Spinda",
       "en": "Spinda",
@@ -3272,6 +3599,7 @@
   {
     "id": 328,
     "gen": 3,
+    "types": ["Ground"],
     "names": {
       "fr": "Kraknoix",
       "en": "Trapinch",
@@ -3282,6 +3610,7 @@
   {
     "id": 329,
     "gen": 3,
+    "types": ["Ground", "Dragon"],
     "names": {
       "fr": "Vibraninf",
       "en": "Vibrava",
@@ -3292,6 +3621,7 @@
   {
     "id": 330,
     "gen": 3,
+    "types": ["Ground", "Dragon"],
     "names": {
       "fr": "Libégon",
       "en": "Flygon",
@@ -3302,6 +3632,7 @@
   {
     "id": 331,
     "gen": 3,
+    "types": ["Grass"],
     "names": {
       "fr": "Cacnea",
       "en": "Cacnea",
@@ -3312,6 +3643,7 @@
   {
     "id": 332,
     "gen": 3,
+    "types": ["Grass", "Dark"],
     "names": {
       "fr": "Cacturne",
       "en": "Cacturne",
@@ -3322,6 +3654,7 @@
   {
     "id": 333,
     "gen": 3,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Tylton",
       "en": "Swablu",
@@ -3332,6 +3665,7 @@
   {
     "id": 334,
     "gen": 3,
+    "types": ["Dragon", "Flying"],
     "names": {
       "fr": "Altaria",
       "en": "Altaria",
@@ -3342,6 +3676,7 @@
   {
     "id": 335,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Mangriff",
       "en": "Zangoose",
@@ -3352,6 +3687,7 @@
   {
     "id": 336,
     "gen": 3,
+    "types": ["Poison"],
     "names": {
       "fr": "Séviper",
       "en": "Seviper",
@@ -3362,6 +3698,7 @@
   {
     "id": 337,
     "gen": 3,
+    "types": ["Rock", "Psychic"],
     "names": {
       "fr": "Séléroc",
       "en": "Lunatone",
@@ -3372,6 +3709,7 @@
   {
     "id": 338,
     "gen": 3,
+    "types": ["Rock", "Psychic"],
     "names": {
       "fr": "Solaroc",
       "en": "Solrock",
@@ -3382,6 +3720,7 @@
   {
     "id": 339,
     "gen": 3,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Barloche",
       "en": "Barboach",
@@ -3392,6 +3731,7 @@
   {
     "id": 340,
     "gen": 3,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Barbicha",
       "en": "Whiscash",
@@ -3402,6 +3742,7 @@
   {
     "id": 341,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Écrapince",
       "en": "Corphish",
@@ -3412,6 +3753,7 @@
   {
     "id": 342,
     "gen": 3,
+    "types": ["Water", "Dark"],
     "names": {
       "fr": "Colhomard",
       "en": "Crawdaunt",
@@ -3422,6 +3764,7 @@
   {
     "id": 343,
     "gen": 3,
+    "types": ["Ground", "Psychic"],
     "names": {
       "fr": "Balbuto",
       "en": "Baltoy",
@@ -3432,6 +3775,7 @@
   {
     "id": 344,
     "gen": 3,
+    "types": ["Ground", "Psychic"],
     "names": {
       "fr": "Kaorine",
       "en": "Claydol",
@@ -3442,6 +3786,7 @@
   {
     "id": 345,
     "gen": 3,
+    "types": ["Rock", "Grass"],
     "names": {
       "fr": "Lilia",
       "en": "Lileep",
@@ -3452,6 +3797,7 @@
   {
     "id": 346,
     "gen": 3,
+    "types": ["Rock", "Grass"],
     "names": {
       "fr": "Vacilys",
       "en": "Cradily",
@@ -3462,6 +3808,7 @@
   {
     "id": 347,
     "gen": 3,
+    "types": ["Rock", "Bug"],
     "names": {
       "fr": "Anorith",
       "en": "Anorith",
@@ -3472,6 +3819,7 @@
   {
     "id": 348,
     "gen": 3,
+    "types": ["Rock", "Bug"],
     "names": {
       "fr": "Armaldo",
       "en": "Armaldo",
@@ -3482,6 +3830,7 @@
   {
     "id": 349,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Barpau",
       "en": "Feebas",
@@ -3492,6 +3841,7 @@
   {
     "id": 350,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Milobellus",
       "en": "Milotic",
@@ -3502,6 +3852,7 @@
   {
     "id": 351,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Morphéo",
       "en": "Castform",
@@ -3512,6 +3863,7 @@
   {
     "id": 352,
     "gen": 3,
+    "types": ["Normal"],
     "names": {
       "fr": "Kecleon",
       "en": "Kecleon",
@@ -3522,6 +3874,7 @@
   {
     "id": 353,
     "gen": 3,
+    "types": ["Ghost"],
     "names": {
       "fr": "Polichombr",
       "en": "Shuppet",
@@ -3532,6 +3885,7 @@
   {
     "id": 354,
     "gen": 3,
+    "types": ["Ghost"],
     "names": {
       "fr": "Branette",
       "en": "Banette",
@@ -3542,6 +3896,7 @@
   {
     "id": 355,
     "gen": 3,
+    "types": ["Ghost"],
     "names": {
       "fr": "Skelénox",
       "en": "Duskull",
@@ -3552,6 +3907,7 @@
   {
     "id": 356,
     "gen": 3,
+    "types": ["Ghost"],
     "names": {
       "fr": "Téraclope",
       "en": "Dusclops",
@@ -3562,6 +3918,7 @@
   {
     "id": 357,
     "gen": 3,
+    "types": ["Grass", "Flying"],
     "names": {
       "fr": "Tropius",
       "en": "Tropius",
@@ -3572,6 +3929,7 @@
   {
     "id": 358,
     "gen": 3,
+    "types": ["Psychic"],
     "names": {
       "fr": "Éoko",
       "en": "Chimecho",
@@ -3582,6 +3940,7 @@
   {
     "id": 359,
     "gen": 3,
+    "types": ["Dark"],
     "names": {
       "fr": "Absol",
       "en": "Absol",
@@ -3592,6 +3951,7 @@
   {
     "id": 360,
     "gen": 3,
+    "types": ["Psychic"],
     "names": {
       "fr": "Okéoké",
       "en": "Wynaut",
@@ -3602,6 +3962,7 @@
   {
     "id": 361,
     "gen": 3,
+    "types": ["Ice"],
     "names": {
       "fr": "Stalgamin",
       "en": "Snorunt",
@@ -3612,6 +3973,7 @@
   {
     "id": 362,
     "gen": 3,
+    "types": ["Ice"],
     "names": {
       "fr": "Oniglali",
       "en": "Glalie",
@@ -3622,6 +3984,7 @@
   {
     "id": 363,
     "gen": 3,
+    "types": ["Ice", "Water"],
     "names": {
       "fr": "Obalie",
       "en": "Spheal",
@@ -3632,6 +3995,7 @@
   {
     "id": 364,
     "gen": 3,
+    "types": ["Ice", "Water"],
     "names": {
       "fr": "Phogleur",
       "en": "Sealeo",
@@ -3642,6 +4006,7 @@
   {
     "id": 365,
     "gen": 3,
+    "types": ["Ice", "Water"],
     "names": {
       "fr": "Kaimorse",
       "en": "Walrein",
@@ -3652,6 +4017,7 @@
   {
     "id": 366,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Coquiperl",
       "en": "Clamperl",
@@ -3662,6 +4028,7 @@
   {
     "id": 367,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Serpang",
       "en": "Huntail",
@@ -3672,6 +4039,7 @@
   {
     "id": 368,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Rosabyss",
       "en": "Gorebyss",
@@ -3682,6 +4050,7 @@
   {
     "id": 369,
     "gen": 3,
+    "types": ["Water", "Rock"],
     "names": {
       "fr": "Relicanth",
       "en": "Relicanth",
@@ -3692,6 +4061,7 @@
   {
     "id": 370,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Lovdisc",
       "en": "Luvdisc",
@@ -3702,6 +4072,7 @@
   {
     "id": 371,
     "gen": 3,
+    "types": ["Dragon"],
     "names": {
       "fr": "Draby",
       "en": "Bagon",
@@ -3712,6 +4083,7 @@
   {
     "id": 372,
     "gen": 3,
+    "types": ["Dragon"],
     "names": {
       "fr": "Drackhaus",
       "en": "Shelgon",
@@ -3722,6 +4094,7 @@
   {
     "id": 373,
     "gen": 3,
+    "types": ["Dragon", "Flying"],
     "names": {
       "fr": "Drattak",
       "en": "Salamence",
@@ -3732,6 +4105,7 @@
   {
     "id": 374,
     "gen": 3,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Terhal",
       "en": "Beldum",
@@ -3742,6 +4116,7 @@
   {
     "id": 375,
     "gen": 3,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Métang",
       "en": "Metang",
@@ -3752,6 +4127,7 @@
   {
     "id": 376,
     "gen": 3,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Métalosse",
       "en": "Metagross",
@@ -3762,6 +4138,7 @@
   {
     "id": 377,
     "gen": 3,
+    "types": ["Rock"],
     "names": {
       "fr": "Regirock",
       "en": "Regirock",
@@ -3772,6 +4149,7 @@
   {
     "id": 378,
     "gen": 3,
+    "types": ["Ice"],
     "names": {
       "fr": "Regice",
       "en": "Regice",
@@ -3782,6 +4160,7 @@
   {
     "id": 379,
     "gen": 3,
+    "types": ["Steel"],
     "names": {
       "fr": "Registeel",
       "en": "Registeel",
@@ -3792,6 +4171,7 @@
   {
     "id": 380,
     "gen": 3,
+    "types": ["Dragon", "Psychic"],
     "names": {
       "fr": "Latias",
       "en": "Latias",
@@ -3802,6 +4182,7 @@
   {
     "id": 381,
     "gen": 3,
+    "types": ["Dragon", "Psychic"],
     "names": {
       "fr": "Latios",
       "en": "Latios",
@@ -3812,6 +4193,7 @@
   {
     "id": 382,
     "gen": 3,
+    "types": ["Water"],
     "names": {
       "fr": "Kyogre",
       "en": "Kyogre",
@@ -3822,6 +4204,7 @@
   {
     "id": 383,
     "gen": 3,
+    "types": ["Ground"],
     "names": {
       "fr": "Groudon",
       "en": "Groudon",
@@ -3832,6 +4215,7 @@
   {
     "id": 384,
     "gen": 3,
+    "types": ["Dragon", "Flying"],
     "names": {
       "fr": "Rayquaza",
       "en": "Rayquaza",
@@ -3842,6 +4226,7 @@
   {
     "id": 385,
     "gen": 3,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Jirachi",
       "en": "Jirachi",
@@ -3852,6 +4237,7 @@
   {
     "id": 386,
     "gen": 3,
+    "types": ["Psychic"],
     "names": {
       "fr": "Deoxys",
       "en": "Deoxys",
@@ -3862,6 +4248,7 @@
   {
     "id": 387,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Tortipouss",
       "en": "Turtwig",
@@ -3872,6 +4259,7 @@
   {
     "id": 388,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Boskara",
       "en": "Grotle",
@@ -3882,6 +4270,7 @@
   {
     "id": 389,
     "gen": 4,
+    "types": ["Grass", "Ground"],
     "names": {
       "fr": "Torterra",
       "en": "Torterra",
@@ -3892,6 +4281,7 @@
   {
     "id": 390,
     "gen": 4,
+    "types": ["Fire"],
     "names": {
       "fr": "Ouisticram",
       "en": "Chimchar",
@@ -3902,6 +4292,7 @@
   {
     "id": 391,
     "gen": 4,
+    "types": ["Fire", "Fighting"],
     "names": {
       "fr": "Chimpenfeu",
       "en": "Monferno",
@@ -3912,6 +4303,7 @@
   {
     "id": 392,
     "gen": 4,
+    "types": ["Fire", "Fighting"],
     "names": {
       "fr": "Simiabraz",
       "en": "Infernape",
@@ -3922,6 +4314,7 @@
   {
     "id": 393,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Tiplouf",
       "en": "Piplup",
@@ -3932,6 +4325,7 @@
   {
     "id": 394,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Prinplouf",
       "en": "Prinplup",
@@ -3942,6 +4336,7 @@
   {
     "id": 395,
     "gen": 4,
+    "types": ["Water", "Steel"],
     "names": {
       "fr": "Pingoléon",
       "en": "Empoleon",
@@ -3952,6 +4347,7 @@
   {
     "id": 396,
     "gen": 4,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Étourmi",
       "en": "Starly",
@@ -3962,6 +4358,7 @@
   {
     "id": 397,
     "gen": 4,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Étourvol",
       "en": "Staravia",
@@ -3972,6 +4369,7 @@
   {
     "id": 398,
     "gen": 4,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Étouraptor",
       "en": "Staraptor",
@@ -3982,6 +4380,7 @@
   {
     "id": 399,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Keunotor",
       "en": "Bidoof",
@@ -3992,6 +4391,7 @@
   {
     "id": 400,
     "gen": 4,
+    "types": ["Normal", "Water"],
     "names": {
       "fr": "Castorno",
       "en": "Bibarel",
@@ -4002,6 +4402,7 @@
   {
     "id": 401,
     "gen": 4,
+    "types": ["Bug"],
     "names": {
       "fr": "Crikzik",
       "en": "Kricketot",
@@ -4012,6 +4413,7 @@
   {
     "id": 402,
     "gen": 4,
+    "types": ["Bug"],
     "names": {
       "fr": "Mélokrik",
       "en": "Kricketune",
@@ -4022,6 +4424,7 @@
   {
     "id": 403,
     "gen": 4,
+    "types": ["Electric"],
     "names": {
       "fr": "Lixy",
       "en": "Shinx",
@@ -4032,6 +4435,7 @@
   {
     "id": 404,
     "gen": 4,
+    "types": ["Electric"],
     "names": {
       "fr": "Luxio",
       "en": "Luxio",
@@ -4042,6 +4446,7 @@
   {
     "id": 405,
     "gen": 4,
+    "types": ["Electric"],
     "names": {
       "fr": "Luxray",
       "en": "Luxray",
@@ -4052,6 +4457,7 @@
   {
     "id": 406,
     "gen": 4,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Rozbouton",
       "en": "Budew",
@@ -4062,6 +4468,7 @@
   {
     "id": 407,
     "gen": 4,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Roserade",
       "en": "Roserade",
@@ -4072,6 +4479,7 @@
   {
     "id": 408,
     "gen": 4,
+    "types": ["Rock"],
     "names": {
       "fr": "Kranidos",
       "en": "Cranidos",
@@ -4082,6 +4490,7 @@
   {
     "id": 409,
     "gen": 4,
+    "types": ["Rock"],
     "names": {
       "fr": "Charkos",
       "en": "Rampardos",
@@ -4092,6 +4501,7 @@
   {
     "id": 410,
     "gen": 4,
+    "types": ["Rock", "Steel"],
     "names": {
       "fr": "Dinoclier",
       "en": "Shieldon",
@@ -4102,6 +4512,7 @@
   {
     "id": 411,
     "gen": 4,
+    "types": ["Rock", "Steel"],
     "names": {
       "fr": "Bastiodon",
       "en": "Bastiodon",
@@ -4112,6 +4523,7 @@
   {
     "id": 412,
     "gen": 4,
+    "types": ["Bug"],
     "names": {
       "fr": "Cheniti",
       "en": "Burmy",
@@ -4122,6 +4534,7 @@
   {
     "id": 413,
     "gen": 4,
+    "types": ["Bug", "Grass"],
     "names": {
       "fr": "Cheniselle",
       "en": "Wormadam",
@@ -4132,6 +4545,7 @@
   {
     "id": 414,
     "gen": 4,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Papilord",
       "en": "Mothim",
@@ -4142,6 +4556,7 @@
   {
     "id": 415,
     "gen": 4,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Apitrini",
       "en": "Combee",
@@ -4152,6 +4567,7 @@
   {
     "id": 416,
     "gen": 4,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Apireine",
       "en": "Vespiquen",
@@ -4162,6 +4578,7 @@
   {
     "id": 417,
     "gen": 4,
+    "types": ["Electric"],
     "names": {
       "fr": "Pachirisu",
       "en": "Pachirisu",
@@ -4172,6 +4589,7 @@
   {
     "id": 418,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Mustébouée",
       "en": "Buizel",
@@ -4182,6 +4600,7 @@
   {
     "id": 419,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Mustéflott",
       "en": "Floatzel",
@@ -4192,6 +4611,7 @@
   {
     "id": 420,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Ceribou",
       "en": "Cherubi",
@@ -4202,6 +4622,7 @@
   {
     "id": 421,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Ceriflor",
       "en": "Cherrim",
@@ -4212,6 +4633,7 @@
   {
     "id": 422,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Sancoki",
       "en": "Shellos",
@@ -4222,6 +4644,7 @@
   {
     "id": 423,
     "gen": 4,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Tritosor",
       "en": "Gastrodon",
@@ -4232,6 +4655,7 @@
   {
     "id": 424,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Capidextre",
       "en": "Ambipom",
@@ -4242,6 +4666,7 @@
   {
     "id": 425,
     "gen": 4,
+    "types": ["Ghost", "Flying"],
     "names": {
       "fr": "Baudrive",
       "en": "Drifloon",
@@ -4252,6 +4677,7 @@
   {
     "id": 426,
     "gen": 4,
+    "types": ["Ghost", "Flying"],
     "names": {
       "fr": "Grodrive",
       "en": "Drifblim",
@@ -4262,6 +4688,7 @@
   {
     "id": 427,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Laporeille",
       "en": "Buneary",
@@ -4272,6 +4699,7 @@
   {
     "id": 428,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Lockpin",
       "en": "Lopunny",
@@ -4282,6 +4710,7 @@
   {
     "id": 429,
     "gen": 4,
+    "types": ["Ghost"],
     "names": {
       "fr": "Magirêve",
       "en": "Mismagius",
@@ -4292,6 +4721,7 @@
   {
     "id": 430,
     "gen": 4,
+    "types": ["Dark", "Flying"],
     "names": {
       "fr": "Corboss",
       "en": "Honchkrow",
@@ -4302,6 +4732,7 @@
   {
     "id": 431,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Chaglam",
       "en": "Glameow",
@@ -4312,6 +4743,7 @@
   {
     "id": 432,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Chaffreux",
       "en": "Purugly",
@@ -4322,6 +4754,7 @@
   {
     "id": 433,
     "gen": 4,
+    "types": ["Psychic"],
     "names": {
       "fr": "Korillon",
       "en": "Chingling",
@@ -4332,6 +4765,7 @@
   {
     "id": 434,
     "gen": 4,
+    "types": ["Poison", "Dark"],
     "names": {
       "fr": "Moufouette",
       "en": "Stunky",
@@ -4342,6 +4776,7 @@
   {
     "id": 435,
     "gen": 4,
+    "types": ["Poison", "Dark"],
     "names": {
       "fr": "Moufflair",
       "en": "Skuntank",
@@ -4352,6 +4787,7 @@
   {
     "id": 436,
     "gen": 4,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Archéomire",
       "en": "Bronzor",
@@ -4362,6 +4798,7 @@
   {
     "id": 437,
     "gen": 4,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Archéodong",
       "en": "Bronzong",
@@ -4372,6 +4809,7 @@
   {
     "id": 438,
     "gen": 4,
+    "types": ["Rock"],
     "names": {
       "fr": "Manzaï",
       "en": "Bonsly",
@@ -4382,6 +4820,7 @@
   {
     "id": 439,
     "gen": 4,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "Mime Jr.",
       "en": "Mime Jr.",
@@ -4392,6 +4831,7 @@
   {
     "id": 440,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Ptiravi",
       "en": "Happiny",
@@ -4402,6 +4842,7 @@
   {
     "id": 441,
     "gen": 4,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Pijako",
       "en": "Chatot",
@@ -4412,6 +4853,7 @@
   {
     "id": 442,
     "gen": 4,
+    "types": ["Ghost", "Dark"],
     "names": {
       "fr": "Spiritomb",
       "en": "Spiritomb",
@@ -4422,6 +4864,7 @@
   {
     "id": 443,
     "gen": 4,
+    "types": ["Dragon", "Ground"],
     "names": {
       "fr": "Griknot",
       "en": "Gible",
@@ -4432,6 +4875,7 @@
   {
     "id": 444,
     "gen": 4,
+    "types": ["Dragon", "Ground"],
     "names": {
       "fr": "Carmache",
       "en": "Gabite",
@@ -4442,6 +4886,7 @@
   {
     "id": 445,
     "gen": 4,
+    "types": ["Dragon", "Ground"],
     "names": {
       "fr": "Carchacrok",
       "en": "Garchomp",
@@ -4452,6 +4897,7 @@
   {
     "id": 446,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Goinfrex",
       "en": "Munchlax",
@@ -4462,6 +4908,7 @@
   {
     "id": 447,
     "gen": 4,
+    "types": ["Fighting"],
     "names": {
       "fr": "Riolu",
       "en": "Riolu",
@@ -4472,6 +4919,7 @@
   {
     "id": 448,
     "gen": 4,
+    "types": ["Fighting", "Steel"],
     "names": {
       "fr": "Lucario",
       "en": "Lucario",
@@ -4482,6 +4930,7 @@
   {
     "id": 449,
     "gen": 4,
+    "types": ["Ground"],
     "names": {
       "fr": "Hippopotas",
       "en": "Hippopotas",
@@ -4492,6 +4941,7 @@
   {
     "id": 450,
     "gen": 4,
+    "types": ["Ground"],
     "names": {
       "fr": "Hippodocus",
       "en": "Hippowdon",
@@ -4502,6 +4952,7 @@
   {
     "id": 451,
     "gen": 4,
+    "types": ["Poison", "Bug"],
     "names": {
       "fr": "Rapion",
       "en": "Skorupi",
@@ -4512,6 +4963,7 @@
   {
     "id": 452,
     "gen": 4,
+    "types": ["Poison", "Dark"],
     "names": {
       "fr": "Drascore",
       "en": "Drapion",
@@ -4522,6 +4974,7 @@
   {
     "id": 453,
     "gen": 4,
+    "types": ["Poison", "Fighting"],
     "names": {
       "fr": "Cradopaud",
       "en": "Croagunk",
@@ -4532,6 +4985,7 @@
   {
     "id": 454,
     "gen": 4,
+    "types": ["Poison", "Fighting"],
     "names": {
       "fr": "Coatox",
       "en": "Toxicroak",
@@ -4542,6 +4996,7 @@
   {
     "id": 455,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Vortente",
       "en": "Carnivine",
@@ -4552,6 +5007,7 @@
   {
     "id": 456,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Écayon",
       "en": "Finneon",
@@ -4562,6 +5018,7 @@
   {
     "id": 457,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Luminéon",
       "en": "Lumineon",
@@ -4572,6 +5029,7 @@
   {
     "id": 458,
     "gen": 4,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Babimanta",
       "en": "Mantyke",
@@ -4582,6 +5040,7 @@
   {
     "id": 459,
     "gen": 4,
+    "types": ["Grass", "Ice"],
     "names": {
       "fr": "Blizzi",
       "en": "Snover",
@@ -4592,6 +5051,7 @@
   {
     "id": 460,
     "gen": 4,
+    "types": ["Grass", "Ice"],
     "names": {
       "fr": "Blizzaroi",
       "en": "Abomasnow",
@@ -4602,6 +5062,7 @@
   {
     "id": 461,
     "gen": 4,
+    "types": ["Dark", "Ice"],
     "names": {
       "fr": "Dimoret",
       "en": "Weavile",
@@ -4612,6 +5073,7 @@
   {
     "id": 462,
     "gen": 4,
+    "types": ["Electric", "Steel"],
     "names": {
       "fr": "Magnézone",
       "en": "Magnezone",
@@ -4622,6 +5084,7 @@
   {
     "id": 463,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Coudlangue",
       "en": "Lickilicky",
@@ -4632,6 +5095,7 @@
   {
     "id": 464,
     "gen": 4,
+    "types": ["Ground", "Rock"],
     "names": {
       "fr": "Rhinastoc",
       "en": "Rhyperior",
@@ -4642,6 +5106,7 @@
   {
     "id": 465,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Bouldeneu",
       "en": "Tangrowth",
@@ -4652,6 +5117,7 @@
   {
     "id": 466,
     "gen": 4,
+    "types": ["Electric"],
     "names": {
       "fr": "Élekable",
       "en": "Electivire",
@@ -4662,6 +5128,7 @@
   {
     "id": 467,
     "gen": 4,
+    "types": ["Fire"],
     "names": {
       "fr": "Maganon",
       "en": "Magmortar",
@@ -4672,6 +5139,7 @@
   {
     "id": 468,
     "gen": 4,
+    "types": ["Fairy", "Flying"],
     "names": {
       "fr": "Togekiss",
       "en": "Togekiss",
@@ -4682,6 +5150,7 @@
   {
     "id": 469,
     "gen": 4,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Yanmega",
       "en": "Yanmega",
@@ -4692,6 +5161,7 @@
   {
     "id": 470,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Phyllali",
       "en": "Leafeon",
@@ -4702,6 +5172,7 @@
   {
     "id": 471,
     "gen": 4,
+    "types": ["Ice"],
     "names": {
       "fr": "Givrali",
       "en": "Glaceon",
@@ -4712,6 +5183,7 @@
   {
     "id": 472,
     "gen": 4,
+    "types": ["Ground", "Flying"],
     "names": {
       "fr": "Scorvol",
       "en": "Gliscor",
@@ -4722,6 +5194,7 @@
   {
     "id": 473,
     "gen": 4,
+    "types": ["Ice", "Ground"],
     "names": {
       "fr": "Mammochon",
       "en": "Mamoswine",
@@ -4732,6 +5205,7 @@
   {
     "id": 474,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Porygon-Z",
       "en": "Porygon-Z",
@@ -4742,6 +5216,7 @@
   {
     "id": 475,
     "gen": 4,
+    "types": ["Psychic", "Fighting"],
     "names": {
       "fr": "Gallame",
       "en": "Gallade",
@@ -4752,6 +5227,7 @@
   {
     "id": 476,
     "gen": 4,
+    "types": ["Rock", "Steel"],
     "names": {
       "fr": "Tarinorme",
       "en": "Probopass",
@@ -4762,6 +5238,7 @@
   {
     "id": 477,
     "gen": 4,
+    "types": ["Ghost"],
     "names": {
       "fr": "Noctunoir",
       "en": "Dusknoir",
@@ -4772,6 +5249,7 @@
   {
     "id": 478,
     "gen": 4,
+    "types": ["Ice", "Ghost"],
     "names": {
       "fr": "Momartik",
       "en": "Froslass",
@@ -4782,6 +5260,7 @@
   {
     "id": 479,
     "gen": 4,
+    "types": ["Electric", "Ghost"],
     "names": {
       "fr": "Motisma",
       "en": "Rotom",
@@ -4792,6 +5271,7 @@
   {
     "id": 480,
     "gen": 4,
+    "types": ["Psychic"],
     "names": {
       "fr": "Créhelf",
       "en": "Uxie",
@@ -4802,6 +5282,7 @@
   {
     "id": 481,
     "gen": 4,
+    "types": ["Psychic"],
     "names": {
       "fr": "Créfollet",
       "en": "Mesprit",
@@ -4812,6 +5293,7 @@
   {
     "id": 482,
     "gen": 4,
+    "types": ["Psychic"],
     "names": {
       "fr": "Créfadet",
       "en": "Azelf",
@@ -4822,6 +5304,7 @@
   {
     "id": 483,
     "gen": 4,
+    "types": ["Steel", "Dragon"],
     "names": {
       "fr": "Dialga",
       "en": "Dialga",
@@ -4832,6 +5315,7 @@
   {
     "id": 484,
     "gen": 4,
+    "types": ["Water", "Dragon"],
     "names": {
       "fr": "Palkia",
       "en": "Palkia",
@@ -4842,6 +5326,7 @@
   {
     "id": 485,
     "gen": 4,
+    "types": ["Fire", "Steel"],
     "names": {
       "fr": "Heatran",
       "en": "Heatran",
@@ -4852,6 +5337,7 @@
   {
     "id": 486,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Regigigas",
       "en": "Regigigas",
@@ -4862,6 +5348,7 @@
   {
     "id": 487,
     "gen": 4,
+    "types": ["Ghost", "Dragon"],
     "names": {
       "fr": "Giratina",
       "en": "Giratina",
@@ -4872,6 +5359,7 @@
   {
     "id": 488,
     "gen": 4,
+    "types": ["Psychic"],
     "names": {
       "fr": "Cresselia",
       "en": "Cresselia",
@@ -4882,6 +5370,7 @@
   {
     "id": 489,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Phione",
       "en": "Phione",
@@ -4892,6 +5381,7 @@
   {
     "id": 490,
     "gen": 4,
+    "types": ["Water"],
     "names": {
       "fr": "Manaphy",
       "en": "Manaphy",
@@ -4902,6 +5392,7 @@
   {
     "id": 491,
     "gen": 4,
+    "types": ["Dark"],
     "names": {
       "fr": "Darkrai",
       "en": "Darkrai",
@@ -4912,6 +5403,7 @@
   {
     "id": 492,
     "gen": 4,
+    "types": ["Grass"],
     "names": {
       "fr": "Shaymin",
       "en": "Shaymin",
@@ -4922,6 +5414,7 @@
   {
     "id": 493,
     "gen": 4,
+    "types": ["Normal"],
     "names": {
       "fr": "Arceus",
       "en": "Arceus",
@@ -4932,6 +5425,7 @@
   {
     "id": 494,
     "gen": 5,
+    "types": ["Psychic", "Fire"],
     "names": {
       "fr": "Victini",
       "en": "Victini",
@@ -4942,6 +5436,7 @@
   {
     "id": 495,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Vipélierre",
       "en": "Snivy",
@@ -4952,6 +5447,7 @@
   {
     "id": 496,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Lianaja",
       "en": "Servine",
@@ -4962,6 +5458,7 @@
   {
     "id": 497,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Majaspic",
       "en": "Serperior",
@@ -4972,6 +5469,7 @@
   {
     "id": 498,
     "gen": 5,
+    "types": ["Fire"],
     "names": {
       "fr": "Gruikui",
       "en": "Tepig",
@@ -4982,6 +5480,7 @@
   {
     "id": 499,
     "gen": 5,
+    "types": ["Fire", "Fighting"],
     "names": {
       "fr": "Grotichon",
       "en": "Pignite",
@@ -4992,6 +5491,7 @@
   {
     "id": 500,
     "gen": 5,
+    "types": ["Fire", "Fighting"],
     "names": {
       "fr": "Roitiflam",
       "en": "Emboar",
@@ -5002,6 +5502,7 @@
   {
     "id": 501,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Moustillon",
       "en": "Oshawott",
@@ -5012,6 +5513,7 @@
   {
     "id": 502,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Mateloutre",
       "en": "Dewott",
@@ -5022,6 +5524,7 @@
   {
     "id": 503,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Clamiral",
       "en": "Samurott",
@@ -5032,6 +5535,7 @@
   {
     "id": 504,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Ratentif",
       "en": "Patrat",
@@ -5042,6 +5546,7 @@
   {
     "id": 505,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Miradar",
       "en": "Watchog",
@@ -5052,6 +5557,7 @@
   {
     "id": 506,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Ponchiot",
       "en": "Lillipup",
@@ -5062,6 +5568,7 @@
   {
     "id": 507,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Ponchien",
       "en": "Herdier",
@@ -5072,6 +5579,7 @@
   {
     "id": 508,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Mastouffe",
       "en": "Stoutland",
@@ -5082,6 +5590,7 @@
   {
     "id": 509,
     "gen": 5,
+    "types": ["Dark"],
     "names": {
       "fr": "Chacripan",
       "en": "Purrloin",
@@ -5092,6 +5601,7 @@
   {
     "id": 510,
     "gen": 5,
+    "types": ["Dark"],
     "names": {
       "fr": "Léopardus",
       "en": "Liepard",
@@ -5102,6 +5612,7 @@
   {
     "id": 511,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Feuillajou",
       "en": "Pansage",
@@ -5112,6 +5623,7 @@
   {
     "id": 512,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Feuiloutan",
       "en": "Simisage",
@@ -5122,6 +5634,7 @@
   {
     "id": 513,
     "gen": 5,
+    "types": ["Fire"],
     "names": {
       "fr": "Flamajou",
       "en": "Pansear",
@@ -5132,6 +5645,7 @@
   {
     "id": 514,
     "gen": 5,
+    "types": ["Fire"],
     "names": {
       "fr": "Flamoutan",
       "en": "Simisear",
@@ -5142,6 +5656,7 @@
   {
     "id": 515,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Flotajou",
       "en": "Panpour",
@@ -5152,6 +5667,7 @@
   {
     "id": 516,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Flotoutan",
       "en": "Simipour",
@@ -5162,6 +5678,7 @@
   {
     "id": 517,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Munna",
       "en": "Munna",
@@ -5172,6 +5689,7 @@
   {
     "id": 518,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Mushana",
       "en": "Musharna",
@@ -5182,6 +5700,7 @@
   {
     "id": 519,
     "gen": 5,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Poichigeon",
       "en": "Pidove",
@@ -5192,6 +5711,7 @@
   {
     "id": 520,
     "gen": 5,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Colombeau",
       "en": "Tranquill",
@@ -5202,6 +5722,7 @@
   {
     "id": 521,
     "gen": 5,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Déflaisan",
       "en": "Unfezant",
@@ -5212,6 +5733,7 @@
   {
     "id": 522,
     "gen": 5,
+    "types": ["Electric"],
     "names": {
       "fr": "Zébibron",
       "en": "Blitzle",
@@ -5222,6 +5744,7 @@
   {
     "id": 523,
     "gen": 5,
+    "types": ["Electric"],
     "names": {
       "fr": "Zéblitz",
       "en": "Zebstrika",
@@ -5232,6 +5755,7 @@
   {
     "id": 524,
     "gen": 5,
+    "types": ["Rock"],
     "names": {
       "fr": "Nodulithe",
       "en": "Roggenrola",
@@ -5242,6 +5766,7 @@
   {
     "id": 525,
     "gen": 5,
+    "types": ["Rock"],
     "names": {
       "fr": "Géolithe",
       "en": "Boldore",
@@ -5252,6 +5777,7 @@
   {
     "id": 526,
     "gen": 5,
+    "types": ["Rock"],
     "names": {
       "fr": "Gigalithe",
       "en": "Gigalith",
@@ -5262,6 +5788,7 @@
   {
     "id": 527,
     "gen": 5,
+    "types": ["Psychic", "Flying"],
     "names": {
       "fr": "Chovsourir",
       "en": "Woobat",
@@ -5272,6 +5799,7 @@
   {
     "id": 528,
     "gen": 5,
+    "types": ["Psychic", "Flying"],
     "names": {
       "fr": "Rhinolove",
       "en": "Swoobat",
@@ -5282,6 +5810,7 @@
   {
     "id": 529,
     "gen": 5,
+    "types": ["Ground"],
     "names": {
       "fr": "Rototaupe",
       "en": "Drilbur",
@@ -5292,6 +5821,7 @@
   {
     "id": 530,
     "gen": 5,
+    "types": ["Ground", "Steel"],
     "names": {
       "fr": "Minotaupe",
       "en": "Excadrill",
@@ -5302,6 +5832,7 @@
   {
     "id": 531,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Nanméouïe",
       "en": "Audino",
@@ -5312,6 +5843,7 @@
   {
     "id": 532,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Charpenti",
       "en": "Timburr",
@@ -5322,6 +5854,7 @@
   {
     "id": 533,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Ouvrifier",
       "en": "Gurdurr",
@@ -5332,6 +5865,7 @@
   {
     "id": 534,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Bétochef",
       "en": "Conkeldurr",
@@ -5342,6 +5876,7 @@
   {
     "id": 535,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Tritonde",
       "en": "Tympole",
@@ -5352,6 +5887,7 @@
   {
     "id": 536,
     "gen": 5,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Batracné",
       "en": "Palpitoad",
@@ -5362,6 +5898,7 @@
   {
     "id": 537,
     "gen": 5,
+    "types": ["Water", "Ground"],
     "names": {
       "fr": "Crapustule",
       "en": "Seismitoad",
@@ -5372,6 +5909,7 @@
   {
     "id": 538,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Judokrak",
       "en": "Throh",
@@ -5382,6 +5920,7 @@
   {
     "id": 539,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Karaclée",
       "en": "Sawk",
@@ -5392,6 +5931,7 @@
   {
     "id": 540,
     "gen": 5,
+    "types": ["Bug", "Grass"],
     "names": {
       "fr": "Larveyette",
       "en": "Sewaddle",
@@ -5402,6 +5942,7 @@
   {
     "id": 541,
     "gen": 5,
+    "types": ["Bug", "Grass"],
     "names": {
       "fr": "Couverdure",
       "en": "Swadloon",
@@ -5412,6 +5953,7 @@
   {
     "id": 542,
     "gen": 5,
+    "types": ["Bug", "Grass"],
     "names": {
       "fr": "Manternel",
       "en": "Leavanny",
@@ -5422,6 +5964,7 @@
   {
     "id": 543,
     "gen": 5,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Venipatte",
       "en": "Venipede",
@@ -5432,6 +5975,7 @@
   {
     "id": 544,
     "gen": 5,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Scobolide",
       "en": "Whirlipede",
@@ -5442,6 +5986,7 @@
   {
     "id": 545,
     "gen": 5,
+    "types": ["Bug", "Poison"],
     "names": {
       "fr": "Brutapode",
       "en": "Scolipede",
@@ -5452,6 +5997,7 @@
   {
     "id": 546,
     "gen": 5,
+    "types": ["Grass", "Fairy"],
     "names": {
       "fr": "Doudouvet",
       "en": "Cottonee",
@@ -5462,6 +6008,7 @@
   {
     "id": 547,
     "gen": 5,
+    "types": ["Grass", "Fairy"],
     "names": {
       "fr": "Farfaduvet",
       "en": "Whimsicott",
@@ -5472,6 +6019,7 @@
   {
     "id": 548,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Chlorobule",
       "en": "Petilil",
@@ -5482,6 +6030,7 @@
   {
     "id": 549,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Fragilady",
       "en": "Lilligant",
@@ -5492,6 +6041,7 @@
   {
     "id": 550,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Bargantua",
       "en": "Basculin",
@@ -5502,6 +6052,7 @@
   {
     "id": 551,
     "gen": 5,
+    "types": ["Ground", "Dark"],
     "names": {
       "fr": "Mascaïman",
       "en": "Sandile",
@@ -5512,6 +6063,7 @@
   {
     "id": 552,
     "gen": 5,
+    "types": ["Ground", "Dark"],
     "names": {
       "fr": "Escroco",
       "en": "Krokorok",
@@ -5522,6 +6074,7 @@
   {
     "id": 553,
     "gen": 5,
+    "types": ["Ground", "Dark"],
     "names": {
       "fr": "Crocorible",
       "en": "Krookodile",
@@ -5532,6 +6085,7 @@
   {
     "id": 554,
     "gen": 5,
+    "types": ["Fire"],
     "names": {
       "fr": "Darumarond",
       "en": "Darumaka",
@@ -5542,6 +6096,7 @@
   {
     "id": 555,
     "gen": 5,
+    "types": ["Fire"],
     "names": {
       "fr": "Darumacho",
       "en": "Darmanitan",
@@ -5552,6 +6107,7 @@
   {
     "id": 556,
     "gen": 5,
+    "types": ["Grass"],
     "names": {
       "fr": "Maracachi",
       "en": "Maractus",
@@ -5562,6 +6118,7 @@
   {
     "id": 557,
     "gen": 5,
+    "types": ["Bug", "Rock"],
     "names": {
       "fr": "Crabicoque",
       "en": "Dwebble",
@@ -5572,6 +6129,7 @@
   {
     "id": 558,
     "gen": 5,
+    "types": ["Bug", "Rock"],
     "names": {
       "fr": "Crabaraque",
       "en": "Crustle",
@@ -5582,6 +6140,7 @@
   {
     "id": 559,
     "gen": 5,
+    "types": ["Dark", "Fighting"],
     "names": {
       "fr": "Baggiguane",
       "en": "Scraggy",
@@ -5592,6 +6151,7 @@
   {
     "id": 560,
     "gen": 5,
+    "types": ["Dark", "Fighting"],
     "names": {
       "fr": "Baggaïd",
       "en": "Scrafty",
@@ -5602,6 +6162,7 @@
   {
     "id": 561,
     "gen": 5,
+    "types": ["Psychic", "Flying"],
     "names": {
       "fr": "Cryptéro",
       "en": "Sigilyph",
@@ -5612,6 +6173,7 @@
   {
     "id": 562,
     "gen": 5,
+    "types": ["Ghost"],
     "names": {
       "fr": "Tutafeh",
       "en": "Yamask",
@@ -5622,6 +6184,7 @@
   {
     "id": 563,
     "gen": 5,
+    "types": ["Ghost"],
     "names": {
       "fr": "Tutankafer",
       "en": "Cofagrigus",
@@ -5632,6 +6195,7 @@
   {
     "id": 564,
     "gen": 5,
+    "types": ["Water", "Rock"],
     "names": {
       "fr": "Carapagos",
       "en": "Tirtouga",
@@ -5642,6 +6206,7 @@
   {
     "id": 565,
     "gen": 5,
+    "types": ["Water", "Rock"],
     "names": {
       "fr": "Mégapagos",
       "en": "Carracosta",
@@ -5652,6 +6217,7 @@
   {
     "id": 566,
     "gen": 5,
+    "types": ["Rock", "Flying"],
     "names": {
       "fr": "Arkéapti",
       "en": "Archen",
@@ -5662,6 +6228,7 @@
   {
     "id": 567,
     "gen": 5,
+    "types": ["Rock", "Flying"],
     "names": {
       "fr": "Aéroptéryx",
       "en": "Archeops",
@@ -5672,6 +6239,7 @@
   {
     "id": 568,
     "gen": 5,
+    "types": ["Poison"],
     "names": {
       "fr": "Miamiasme",
       "en": "Trubbish",
@@ -5682,6 +6250,7 @@
   {
     "id": 569,
     "gen": 5,
+    "types": ["Poison"],
     "names": {
       "fr": "Miasmax",
       "en": "Garbodor",
@@ -5692,6 +6261,7 @@
   {
     "id": 570,
     "gen": 5,
+    "types": ["Dark"],
     "names": {
       "fr": "Zorua",
       "en": "Zorua",
@@ -5702,6 +6272,7 @@
   {
     "id": 571,
     "gen": 5,
+    "types": ["Dark"],
     "names": {
       "fr": "Zoroark",
       "en": "Zoroark",
@@ -5712,6 +6283,7 @@
   {
     "id": 572,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Chinchidou",
       "en": "Minccino",
@@ -5722,6 +6294,7 @@
   {
     "id": 573,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Pashmilla",
       "en": "Cinccino",
@@ -5732,6 +6305,7 @@
   {
     "id": 574,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Scrutella",
       "en": "Gothita",
@@ -5742,6 +6316,7 @@
   {
     "id": 575,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Mesmérella",
       "en": "Gothorita",
@@ -5752,6 +6327,7 @@
   {
     "id": 576,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Sidérella",
       "en": "Gothitelle",
@@ -5762,6 +6338,7 @@
   {
     "id": 577,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Nucléos",
       "en": "Solosis",
@@ -5772,6 +6349,7 @@
   {
     "id": 578,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Méios",
       "en": "Duosion",
@@ -5782,6 +6360,7 @@
   {
     "id": 579,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Symbios",
       "en": "Reuniclus",
@@ -5792,6 +6371,7 @@
   {
     "id": 580,
     "gen": 5,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Couaneton",
       "en": "Ducklett",
@@ -5802,6 +6382,7 @@
   {
     "id": 581,
     "gen": 5,
+    "types": ["Water", "Flying"],
     "names": {
       "fr": "Lakmécygne",
       "en": "Swanna",
@@ -5812,6 +6393,7 @@
   {
     "id": 582,
     "gen": 5,
+    "types": ["Ice"],
     "names": {
       "fr": "Sorbébé",
       "en": "Vanillite",
@@ -5822,6 +6404,7 @@
   {
     "id": 583,
     "gen": 5,
+    "types": ["Ice"],
     "names": {
       "fr": "Sorboul",
       "en": "Vanillish",
@@ -5832,6 +6415,7 @@
   {
     "id": 584,
     "gen": 5,
+    "types": ["Ice"],
     "names": {
       "fr": "Sorbouboul",
       "en": "Vanilluxe",
@@ -5842,6 +6426,7 @@
   {
     "id": 585,
     "gen": 5,
+    "types": ["Normal", "Grass"],
     "names": {
       "fr": "Vivaldaim",
       "en": "Deerling",
@@ -5852,6 +6437,7 @@
   {
     "id": 586,
     "gen": 5,
+    "types": ["Normal", "Grass"],
     "names": {
       "fr": "Haydaim",
       "en": "Sawsbuck",
@@ -5862,6 +6448,7 @@
   {
     "id": 587,
     "gen": 5,
+    "types": ["Electric", "Flying"],
     "names": {
       "fr": "Emolga",
       "en": "Emolga",
@@ -5872,6 +6459,7 @@
   {
     "id": 588,
     "gen": 5,
+    "types": ["Bug"],
     "names": {
       "fr": "Carabing",
       "en": "Karrablast",
@@ -5882,6 +6470,7 @@
   {
     "id": 589,
     "gen": 5,
+    "types": ["Bug", "Steel"],
     "names": {
       "fr": "Lançargot",
       "en": "Escavalier",
@@ -5892,6 +6481,7 @@
   {
     "id": 590,
     "gen": 5,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Trompignon",
       "en": "Foongus",
@@ -5902,6 +6492,7 @@
   {
     "id": 591,
     "gen": 5,
+    "types": ["Grass", "Poison"],
     "names": {
       "fr": "Gaulet",
       "en": "Amoonguss",
@@ -5912,6 +6503,7 @@
   {
     "id": 592,
     "gen": 5,
+    "types": ["Water", "Ghost"],
     "names": {
       "fr": "Viskuse",
       "en": "Frillish",
@@ -5922,6 +6514,7 @@
   {
     "id": 593,
     "gen": 5,
+    "types": ["Water", "Ghost"],
     "names": {
       "fr": "Moyade",
       "en": "Jellicent",
@@ -5932,6 +6525,7 @@
   {
     "id": 594,
     "gen": 5,
+    "types": ["Water"],
     "names": {
       "fr": "Mamanbo",
       "en": "Alomomola",
@@ -5942,6 +6536,7 @@
   {
     "id": 595,
     "gen": 5,
+    "types": ["Bug", "Electric"],
     "names": {
       "fr": "Statitik",
       "en": "Joltik",
@@ -5952,6 +6547,7 @@
   {
     "id": 596,
     "gen": 5,
+    "types": ["Bug", "Electric"],
     "names": {
       "fr": "Mygavolt",
       "en": "Galvantula",
@@ -5962,6 +6558,7 @@
   {
     "id": 597,
     "gen": 5,
+    "types": ["Grass", "Steel"],
     "names": {
       "fr": "Grindur",
       "en": "Ferroseed",
@@ -5972,6 +6569,7 @@
   {
     "id": 598,
     "gen": 5,
+    "types": ["Grass", "Steel"],
     "names": {
       "fr": "Noacier",
       "en": "Ferrothorn",
@@ -5982,6 +6580,7 @@
   {
     "id": 599,
     "gen": 5,
+    "types": ["Steel"],
     "names": {
       "fr": "Tic",
       "en": "Klink",
@@ -5992,6 +6591,7 @@
   {
     "id": 600,
     "gen": 5,
+    "types": ["Steel"],
     "names": {
       "fr": "Clic",
       "en": "Klang",
@@ -6002,6 +6602,7 @@
   {
     "id": 601,
     "gen": 5,
+    "types": ["Steel"],
     "names": {
       "fr": "Cliticlic",
       "en": "Klinklang",
@@ -6012,6 +6613,7 @@
   {
     "id": 602,
     "gen": 5,
+    "types": ["Electric"],
     "names": {
       "fr": "Anchwatt",
       "en": "Tynamo",
@@ -6022,6 +6624,7 @@
   {
     "id": 603,
     "gen": 5,
+    "types": ["Electric"],
     "names": {
       "fr": "Lampéroie",
       "en": "Eelektrik",
@@ -6032,6 +6635,7 @@
   {
     "id": 604,
     "gen": 5,
+    "types": ["Electric"],
     "names": {
       "fr": "Ohmassacre",
       "en": "Eelektross",
@@ -6042,6 +6646,7 @@
   {
     "id": 605,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Lewsor",
       "en": "Elgyem",
@@ -6052,6 +6657,7 @@
   {
     "id": 606,
     "gen": 5,
+    "types": ["Psychic"],
     "names": {
       "fr": "Neitram",
       "en": "Beheeyem",
@@ -6062,6 +6668,7 @@
   {
     "id": 607,
     "gen": 5,
+    "types": ["Ghost", "Fire"],
     "names": {
       "fr": "Funécire",
       "en": "Litwick",
@@ -6072,6 +6679,7 @@
   {
     "id": 608,
     "gen": 5,
+    "types": ["Ghost", "Fire"],
     "names": {
       "fr": "Mélancolux",
       "en": "Lampent",
@@ -6082,6 +6690,7 @@
   {
     "id": 609,
     "gen": 5,
+    "types": ["Ghost", "Fire"],
     "names": {
       "fr": "Lugulabre",
       "en": "Chandelure",
@@ -6092,6 +6701,7 @@
   {
     "id": 610,
     "gen": 5,
+    "types": ["Dragon"],
     "names": {
       "fr": "Coupenotte",
       "en": "Axew",
@@ -6102,6 +6712,7 @@
   {
     "id": 611,
     "gen": 5,
+    "types": ["Dragon"],
     "names": {
       "fr": "Incisache",
       "en": "Fraxure",
@@ -6112,6 +6723,7 @@
   {
     "id": 612,
     "gen": 5,
+    "types": ["Dragon"],
     "names": {
       "fr": "Tranchodon",
       "en": "Haxorus",
@@ -6122,6 +6734,7 @@
   {
     "id": 613,
     "gen": 5,
+    "types": ["Ice"],
     "names": {
       "fr": "Polarhume",
       "en": "Cubchoo",
@@ -6132,6 +6745,7 @@
   {
     "id": 614,
     "gen": 5,
+    "types": ["Ice"],
     "names": {
       "fr": "Polagriffe",
       "en": "Beartic",
@@ -6142,6 +6756,7 @@
   {
     "id": 615,
     "gen": 5,
+    "types": ["Ice"],
     "names": {
       "fr": "Hexagel",
       "en": "Cryogonal",
@@ -6152,6 +6767,7 @@
   {
     "id": 616,
     "gen": 5,
+    "types": ["Bug"],
     "names": {
       "fr": "Escargaume",
       "en": "Shelmet",
@@ -6162,6 +6778,7 @@
   {
     "id": 617,
     "gen": 5,
+    "types": ["Bug"],
     "names": {
       "fr": "Limaspeed",
       "en": "Accelgor",
@@ -6172,6 +6789,7 @@
   {
     "id": 618,
     "gen": 5,
+    "types": ["Ground", "Electric"],
     "names": {
       "fr": "Limonde",
       "en": "Stunfisk",
@@ -6182,6 +6800,7 @@
   {
     "id": 619,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Kungfouine",
       "en": "Mienfoo",
@@ -6192,6 +6811,7 @@
   {
     "id": 620,
     "gen": 5,
+    "types": ["Fighting"],
     "names": {
       "fr": "Shaofouine",
       "en": "Mienshao",
@@ -6202,6 +6822,7 @@
   {
     "id": 621,
     "gen": 5,
+    "types": ["Dragon"],
     "names": {
       "fr": "Drakkarmin",
       "en": "Druddigon",
@@ -6212,6 +6833,7 @@
   {
     "id": 622,
     "gen": 5,
+    "types": ["Ground", "Ghost"],
     "names": {
       "fr": "Gringolem",
       "en": "Golett",
@@ -6222,6 +6844,7 @@
   {
     "id": 623,
     "gen": 5,
+    "types": ["Ground", "Ghost"],
     "names": {
       "fr": "Golemastoc",
       "en": "Golurk",
@@ -6232,6 +6855,7 @@
   {
     "id": 624,
     "gen": 5,
+    "types": ["Dark", "Steel"],
     "names": {
       "fr": "Scalpion",
       "en": "Pawniard",
@@ -6242,6 +6866,7 @@
   {
     "id": 625,
     "gen": 5,
+    "types": ["Dark", "Steel"],
     "names": {
       "fr": "Scalproie",
       "en": "Bisharp",
@@ -6252,6 +6877,7 @@
   {
     "id": 626,
     "gen": 5,
+    "types": ["Normal"],
     "names": {
       "fr": "Frison",
       "en": "Bouffalant",
@@ -6262,6 +6888,7 @@
   {
     "id": 627,
     "gen": 5,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Furaiglon",
       "en": "Rufflet",
@@ -6272,6 +6899,7 @@
   {
     "id": 628,
     "gen": 5,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Gueriaigle",
       "en": "Braviary",
@@ -6282,6 +6910,7 @@
   {
     "id": 629,
     "gen": 5,
+    "types": ["Dark", "Flying"],
     "names": {
       "fr": "Vostourno",
       "en": "Vullaby",
@@ -6292,6 +6921,7 @@
   {
     "id": 630,
     "gen": 5,
+    "types": ["Dark", "Flying"],
     "names": {
       "fr": "Vaututrice",
       "en": "Mandibuzz",
@@ -6302,6 +6932,7 @@
   {
     "id": 631,
     "gen": 5,
+    "types": ["Fire"],
     "names": {
       "fr": "Aflamanoir",
       "en": "Heatmor",
@@ -6312,6 +6943,7 @@
   {
     "id": 632,
     "gen": 5,
+    "types": ["Bug", "Steel"],
     "names": {
       "fr": "Fermite",
       "en": "Durant",
@@ -6322,6 +6954,7 @@
   {
     "id": 633,
     "gen": 5,
+    "types": ["Dark", "Dragon"],
     "names": {
       "fr": "Solochi",
       "en": "Deino",
@@ -6332,6 +6965,7 @@
   {
     "id": 634,
     "gen": 5,
+    "types": ["Dark", "Dragon"],
     "names": {
       "fr": "Diamat",
       "en": "Zweilous",
@@ -6342,6 +6976,7 @@
   {
     "id": 635,
     "gen": 5,
+    "types": ["Dark", "Dragon"],
     "names": {
       "fr": "Trioxhydre",
       "en": "Hydreigon",
@@ -6352,6 +6987,7 @@
   {
     "id": 636,
     "gen": 5,
+    "types": ["Bug", "Fire"],
     "names": {
       "fr": "Pyronille",
       "en": "Larvesta",
@@ -6362,6 +6998,7 @@
   {
     "id": 637,
     "gen": 5,
+    "types": ["Bug", "Fire"],
     "names": {
       "fr": "Pyrax",
       "en": "Volcarona",
@@ -6372,6 +7009,7 @@
   {
     "id": 638,
     "gen": 5,
+    "types": ["Steel", "Fighting"],
     "names": {
       "fr": "Cobaltium",
       "en": "Cobalion",
@@ -6382,6 +7020,7 @@
   {
     "id": 639,
     "gen": 5,
+    "types": ["Rock", "Fighting"],
     "names": {
       "fr": "Terrakium",
       "en": "Terrakion",
@@ -6392,6 +7031,7 @@
   {
     "id": 640,
     "gen": 5,
+    "types": ["Grass", "Fighting"],
     "names": {
       "fr": "Viridium",
       "en": "Virizion",
@@ -6402,6 +7042,7 @@
   {
     "id": 641,
     "gen": 5,
+    "types": ["Flying"],
     "names": {
       "fr": "Boréas",
       "en": "Tornadus",
@@ -6412,6 +7053,7 @@
   {
     "id": 642,
     "gen": 5,
+    "types": ["Electric", "Flying"],
     "names": {
       "fr": "Fulguris",
       "en": "Thundurus",
@@ -6422,6 +7064,7 @@
   {
     "id": 643,
     "gen": 5,
+    "types": ["Dragon", "Fire"],
     "names": {
       "fr": "Reshiram",
       "en": "Reshiram",
@@ -6432,6 +7075,7 @@
   {
     "id": 644,
     "gen": 5,
+    "types": ["Dragon", "Electric"],
     "names": {
       "fr": "Zekrom",
       "en": "Zekrom",
@@ -6442,6 +7086,7 @@
   {
     "id": 645,
     "gen": 5,
+    "types": ["Ground", "Flying"],
     "names": {
       "fr": "Démétéros",
       "en": "Landorus",
@@ -6452,6 +7097,7 @@
   {
     "id": 646,
     "gen": 5,
+    "types": ["Dragon", "Ice"],
     "names": {
       "fr": "Kyurem",
       "en": "Kyurem",
@@ -6462,6 +7108,7 @@
   {
     "id": 647,
     "gen": 5,
+    "types": ["Water", "Fighting"],
     "names": {
       "fr": "Keldeo",
       "en": "Keldeo",
@@ -6472,6 +7119,7 @@
   {
     "id": 648,
     "gen": 5,
+    "types": ["Normal", "Psychic"],
     "names": {
       "fr": "Meloetta",
       "en": "Meloetta",
@@ -6482,6 +7130,7 @@
   {
     "id": 649,
     "gen": 5,
+    "types": ["Bug", "Steel"],
     "names": {
       "fr": "Genesect",
       "en": "Genesect",
@@ -6492,6 +7141,7 @@
   {
     "id": 650,
     "gen": 6,
+    "types": ["Grass"],
     "names": {
       "fr": "Marisson",
       "en": "Chespin",
@@ -6502,6 +7152,7 @@
   {
     "id": 651,
     "gen": 6,
+    "types": ["Grass"],
     "names": {
       "fr": "Boguérisse",
       "en": "Quilladin",
@@ -6512,6 +7163,7 @@
   {
     "id": 652,
     "gen": 6,
+    "types": ["Grass", "Fighting"],
     "names": {
       "fr": "Blindépique",
       "en": "Chesnaught",
@@ -6522,6 +7174,7 @@
   {
     "id": 653,
     "gen": 6,
+    "types": ["Fire"],
     "names": {
       "fr": "Feunnec",
       "en": "Fennekin",
@@ -6532,6 +7185,7 @@
   {
     "id": 654,
     "gen": 6,
+    "types": ["Fire"],
     "names": {
       "fr": "Roussil",
       "en": "Braixen",
@@ -6542,6 +7196,7 @@
   {
     "id": 655,
     "gen": 6,
+    "types": ["Fire", "Psychic"],
     "names": {
       "fr": "Goupelin",
       "en": "Delphox",
@@ -6552,6 +7207,7 @@
   {
     "id": 656,
     "gen": 6,
+    "types": ["Water"],
     "names": {
       "fr": "Grenousse",
       "en": "Froakie",
@@ -6562,6 +7218,7 @@
   {
     "id": 657,
     "gen": 6,
+    "types": ["Water"],
     "names": {
       "fr": "Croâporal",
       "en": "Frogadier",
@@ -6572,6 +7229,7 @@
   {
     "id": 658,
     "gen": 6,
+    "types": ["Water", "Dark"],
     "names": {
       "fr": "Amphinobi",
       "en": "Greninja",
@@ -6582,6 +7240,7 @@
   {
     "id": 659,
     "gen": 6,
+    "types": ["Normal"],
     "names": {
       "fr": "Sapereau",
       "en": "Bunnelby",
@@ -6592,6 +7251,7 @@
   {
     "id": 660,
     "gen": 6,
+    "types": ["Normal", "Ground"],
     "names": {
       "fr": "Excavarenne",
       "en": "Diggersby",
@@ -6602,6 +7262,7 @@
   {
     "id": 661,
     "gen": 6,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Passerouge",
       "en": "Fletchling",
@@ -6612,6 +7273,7 @@
   {
     "id": 662,
     "gen": 6,
+    "types": ["Fire", "Flying"],
     "names": {
       "fr": "Braisillon",
       "en": "Fletchinder",
@@ -6622,6 +7284,7 @@
   {
     "id": 663,
     "gen": 6,
+    "types": ["Fire", "Flying"],
     "names": {
       "fr": "Flambusard",
       "en": "Talonflame",
@@ -6632,6 +7295,7 @@
   {
     "id": 664,
     "gen": 6,
+    "types": ["Bug"],
     "names": {
       "fr": "Lépidonille",
       "en": "Scatterbug",
@@ -6642,6 +7306,7 @@
   {
     "id": 665,
     "gen": 6,
+    "types": ["Bug"],
     "names": {
       "fr": "Pérégrain",
       "en": "Spewpa",
@@ -6652,6 +7317,7 @@
   {
     "id": 666,
     "gen": 6,
+    "types": ["Bug", "Flying"],
     "names": {
       "fr": "Prismillon",
       "en": "Vivillon",
@@ -6662,6 +7328,7 @@
   {
     "id": 667,
     "gen": 6,
+    "types": ["Fire", "Normal"],
     "names": {
       "fr": "Hélionceau",
       "en": "Litleo",
@@ -6672,6 +7339,7 @@
   {
     "id": 668,
     "gen": 6,
+    "types": ["Fire", "Normal"],
     "names": {
       "fr": "Némélios",
       "en": "Pyroar",
@@ -6682,6 +7350,7 @@
   {
     "id": 669,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Flabébé",
       "en": "Flabébé",
@@ -6692,6 +7361,7 @@
   {
     "id": 670,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Floette",
       "en": "Floette",
@@ -6702,6 +7372,7 @@
   {
     "id": 671,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Florges",
       "en": "Florges",
@@ -6712,6 +7383,7 @@
   {
     "id": 672,
     "gen": 6,
+    "types": ["Grass"],
     "names": {
       "fr": "Cabriolaine",
       "en": "Skiddo",
@@ -6722,6 +7394,7 @@
   {
     "id": 673,
     "gen": 6,
+    "types": ["Grass"],
     "names": {
       "fr": "Chevroum",
       "en": "Gogoat",
@@ -6732,6 +7405,7 @@
   {
     "id": 674,
     "gen": 6,
+    "types": ["Fighting"],
     "names": {
       "fr": "Pandespiègle",
       "en": "Pancham",
@@ -6742,6 +7416,7 @@
   {
     "id": 675,
     "gen": 6,
+    "types": ["Fighting", "Dark"],
     "names": {
       "fr": "Pandarbare",
       "en": "Pangoro",
@@ -6752,6 +7427,7 @@
   {
     "id": 676,
     "gen": 6,
+    "types": ["Normal"],
     "names": {
       "fr": "Couafarel",
       "en": "Furfrou",
@@ -6762,6 +7438,7 @@
   {
     "id": 677,
     "gen": 6,
+    "types": ["Psychic"],
     "names": {
       "fr": "Psystigri",
       "en": "Espurr",
@@ -6772,6 +7449,7 @@
   {
     "id": 678,
     "gen": 6,
+    "types": ["Psychic"],
     "names": {
       "fr": "Mistigrix",
       "en": "Meowstic",
@@ -6782,6 +7460,7 @@
   {
     "id": 679,
     "gen": 6,
+    "types": ["Steel", "Ghost"],
     "names": {
       "fr": "Monorpale",
       "en": "Honedge",
@@ -6792,6 +7471,7 @@
   {
     "id": 680,
     "gen": 6,
+    "types": ["Steel", "Ghost"],
     "names": {
       "fr": "Dimoclès",
       "en": "Doublade",
@@ -6802,6 +7482,7 @@
   {
     "id": 681,
     "gen": 6,
+    "types": ["Steel", "Ghost"],
     "names": {
       "fr": "Exagide",
       "en": "Aegislash",
@@ -6812,6 +7493,7 @@
   {
     "id": 682,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Fluvetin",
       "en": "Spritzee",
@@ -6822,6 +7504,7 @@
   {
     "id": 683,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Cocotine",
       "en": "Aromatisse",
@@ -6832,6 +7515,7 @@
   {
     "id": 684,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Sucroquin",
       "en": "Swirlix",
@@ -6842,6 +7526,7 @@
   {
     "id": 685,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Cupcanaille",
       "en": "Slurpuff",
@@ -6852,6 +7537,7 @@
   {
     "id": 686,
     "gen": 6,
+    "types": ["Dark", "Psychic"],
     "names": {
       "fr": "Sepiatop",
       "en": "Inkay",
@@ -6862,6 +7548,7 @@
   {
     "id": 687,
     "gen": 6,
+    "types": ["Dark", "Psychic"],
     "names": {
       "fr": "Sepiatroce",
       "en": "Malamar",
@@ -6872,6 +7559,7 @@
   {
     "id": 688,
     "gen": 6,
+    "types": ["Rock", "Water"],
     "names": {
       "fr": "Opermine",
       "en": "Binacle",
@@ -6882,6 +7570,7 @@
   {
     "id": 689,
     "gen": 6,
+    "types": ["Rock", "Water"],
     "names": {
       "fr": "Golgopathe",
       "en": "Barbaracle",
@@ -6892,6 +7581,7 @@
   {
     "id": 690,
     "gen": 6,
+    "types": ["Poison", "Water"],
     "names": {
       "fr": "Venalgue",
       "en": "Skrelp",
@@ -6902,6 +7592,7 @@
   {
     "id": 691,
     "gen": 6,
+    "types": ["Poison", "Dragon"],
     "names": {
       "fr": "Kravarech",
       "en": "Dragalge",
@@ -6912,6 +7603,7 @@
   {
     "id": 692,
     "gen": 6,
+    "types": ["Water"],
     "names": {
       "fr": "Flingouste",
       "en": "Clauncher",
@@ -6922,6 +7614,7 @@
   {
     "id": 693,
     "gen": 6,
+    "types": ["Water"],
     "names": {
       "fr": "Gamblast",
       "en": "Clawitzer",
@@ -6932,6 +7625,7 @@
   {
     "id": 694,
     "gen": 6,
+    "types": ["Electric", "Normal"],
     "names": {
       "fr": "Galvaran",
       "en": "Helioptile",
@@ -6942,6 +7636,7 @@
   {
     "id": 695,
     "gen": 6,
+    "types": ["Electric", "Normal"],
     "names": {
       "fr": "Iguolta",
       "en": "Heliolisk",
@@ -6952,6 +7647,7 @@
   {
     "id": 696,
     "gen": 6,
+    "types": ["Rock", "Dragon"],
     "names": {
       "fr": "Ptyranidur",
       "en": "Tyrunt",
@@ -6962,6 +7658,7 @@
   {
     "id": 697,
     "gen": 6,
+    "types": ["Rock", "Dragon"],
     "names": {
       "fr": "Rexillius",
       "en": "Tyrantrum",
@@ -6972,6 +7669,7 @@
   {
     "id": 698,
     "gen": 6,
+    "types": ["Rock", "Ice"],
     "names": {
       "fr": "Amagara",
       "en": "Amaura",
@@ -6982,6 +7680,7 @@
   {
     "id": 699,
     "gen": 6,
+    "types": ["Rock", "Ice"],
     "names": {
       "fr": "Dragmara",
       "en": "Aurorus",
@@ -6992,6 +7691,7 @@
   {
     "id": 700,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Nymphali",
       "en": "Sylveon",
@@ -7002,6 +7702,7 @@
   {
     "id": 701,
     "gen": 6,
+    "types": ["Fighting", "Flying"],
     "names": {
       "fr": "Brutalibré",
       "en": "Hawlucha",
@@ -7012,6 +7713,7 @@
   {
     "id": 702,
     "gen": 6,
+    "types": ["Electric", "Fairy"],
     "names": {
       "fr": "Dedenne",
       "en": "Dedenne",
@@ -7022,6 +7724,7 @@
   {
     "id": 703,
     "gen": 6,
+    "types": ["Rock", "Fairy"],
     "names": {
       "fr": "Strassie",
       "en": "Carbink",
@@ -7032,6 +7735,7 @@
   {
     "id": 704,
     "gen": 6,
+    "types": ["Dragon"],
     "names": {
       "fr": "Mucuscule",
       "en": "Goomy",
@@ -7042,6 +7746,7 @@
   {
     "id": 705,
     "gen": 6,
+    "types": ["Dragon"],
     "names": {
       "fr": "Colimucus",
       "en": "Sliggoo",
@@ -7052,6 +7757,7 @@
   {
     "id": 706,
     "gen": 6,
+    "types": ["Dragon"],
     "names": {
       "fr": "Muplodocus",
       "en": "Goodra",
@@ -7062,6 +7768,7 @@
   {
     "id": 707,
     "gen": 6,
+    "types": ["Steel", "Fairy"],
     "names": {
       "fr": "Trousselin",
       "en": "Klefki",
@@ -7072,6 +7779,7 @@
   {
     "id": 708,
     "gen": 6,
+    "types": ["Ghost", "Grass"],
     "names": {
       "fr": "Brocélôme",
       "en": "Phantump",
@@ -7082,6 +7790,7 @@
   {
     "id": 709,
     "gen": 6,
+    "types": ["Ghost", "Grass"],
     "names": {
       "fr": "Desséliande",
       "en": "Trevenant",
@@ -7092,6 +7801,7 @@
   {
     "id": 710,
     "gen": 6,
+    "types": ["Ghost", "Grass"],
     "names": {
       "fr": "Pitrouille",
       "en": "Pumpkaboo",
@@ -7102,6 +7812,7 @@
   {
     "id": 711,
     "gen": 6,
+    "types": ["Ghost", "Grass"],
     "names": {
       "fr": "Banshitrouye",
       "en": "Gourgeist",
@@ -7112,6 +7823,7 @@
   {
     "id": 712,
     "gen": 6,
+    "types": ["Ice"],
     "names": {
       "fr": "Grelaçon",
       "en": "Bergmite",
@@ -7122,6 +7834,7 @@
   {
     "id": 713,
     "gen": 6,
+    "types": ["Ice"],
     "names": {
       "fr": "Séracrawl",
       "en": "Avalugg",
@@ -7132,6 +7845,7 @@
   {
     "id": 714,
     "gen": 6,
+    "types": ["Flying", "Dragon"],
     "names": {
       "fr": "Sonistrelle",
       "en": "Noibat",
@@ -7142,6 +7856,7 @@
   {
     "id": 715,
     "gen": 6,
+    "types": ["Flying", "Dragon"],
     "names": {
       "fr": "Bruyverne",
       "en": "Noivern",
@@ -7152,6 +7867,7 @@
   {
     "id": 716,
     "gen": 6,
+    "types": ["Fairy"],
     "names": {
       "fr": "Xerneas",
       "en": "Xerneas",
@@ -7162,6 +7878,7 @@
   {
     "id": 717,
     "gen": 6,
+    "types": ["Dark", "Flying"],
     "names": {
       "fr": "Yveltal",
       "en": "Yveltal",
@@ -7172,6 +7889,7 @@
   {
     "id": 718,
     "gen": 6,
+    "types": ["Dragon", "Ground"],
     "names": {
       "fr": "Zygarde",
       "en": "Zygarde",
@@ -7182,6 +7900,7 @@
   {
     "id": 719,
     "gen": 6,
+    "types": ["Rock", "Fairy"],
     "names": {
       "fr": "Diancie",
       "en": "Diancie",
@@ -7192,6 +7911,7 @@
   {
     "id": 720,
     "gen": 6,
+    "types": ["Psychic", "Ghost"],
     "names": {
       "fr": "Hoopa",
       "en": "Hoopa",
@@ -7202,6 +7922,7 @@
   {
     "id": 721,
     "gen": 6,
+    "types": ["Fire", "Water"],
     "names": {
       "fr": "Volcanion",
       "en": "Volcanion",
@@ -7212,6 +7933,7 @@
   {
     "id": 722,
     "gen": 7,
+    "types": ["Grass", "Flying"],
     "names": {
       "fr": "Brindibou",
       "en": "Rowlet",
@@ -7222,6 +7944,7 @@
   {
     "id": 723,
     "gen": 7,
+    "types": ["Grass", "Flying"],
     "names": {
       "fr": "Efflèche",
       "en": "Dartrix",
@@ -7232,6 +7955,7 @@
   {
     "id": 724,
     "gen": 7,
+    "types": ["Grass", "Ghost"],
     "names": {
       "fr": "Archéduc",
       "en": "Decidueye",
@@ -7242,6 +7966,7 @@
   {
     "id": 725,
     "gen": 7,
+    "types": ["Fire"],
     "names": {
       "fr": "Flamiaou",
       "en": "Litten",
@@ -7252,6 +7977,7 @@
   {
     "id": 726,
     "gen": 7,
+    "types": ["Fire"],
     "names": {
       "fr": "Matoufeu",
       "en": "Torracat",
@@ -7262,6 +7988,7 @@
   {
     "id": 727,
     "gen": 7,
+    "types": ["Fire", "Dark"],
     "names": {
       "fr": "Félinferno",
       "en": "Incineroar",
@@ -7272,6 +7999,7 @@
   {
     "id": 728,
     "gen": 7,
+    "types": ["Water"],
     "names": {
       "fr": "Otaquin",
       "en": "Popplio",
@@ -7282,6 +8010,7 @@
   {
     "id": 729,
     "gen": 7,
+    "types": ["Water"],
     "names": {
       "fr": "Otarlette",
       "en": "Brionne",
@@ -7292,6 +8021,7 @@
   {
     "id": 730,
     "gen": 7,
+    "types": ["Water", "Fairy"],
     "names": {
       "fr": "Oratoria",
       "en": "Primarina",
@@ -7302,6 +8032,7 @@
   {
     "id": 731,
     "gen": 7,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Picassaut",
       "en": "Pikipek",
@@ -7312,6 +8043,7 @@
   {
     "id": 732,
     "gen": 7,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Piclairon",
       "en": "Trumbeak",
@@ -7322,6 +8054,7 @@
   {
     "id": 733,
     "gen": 7,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Bazoucan",
       "en": "Toucannon",
@@ -7332,6 +8065,7 @@
   {
     "id": 734,
     "gen": 7,
+    "types": ["Normal"],
     "names": {
       "fr": "Manglouton",
       "en": "Yungoos",
@@ -7342,6 +8076,7 @@
   {
     "id": 735,
     "gen": 7,
+    "types": ["Normal"],
     "names": {
       "fr": "Argouste",
       "en": "Gumshoos",
@@ -7352,6 +8087,7 @@
   {
     "id": 736,
     "gen": 7,
+    "types": ["Bug"],
     "names": {
       "fr": "Larvibule",
       "en": "Grubbin",
@@ -7362,6 +8098,7 @@
   {
     "id": 737,
     "gen": 7,
+    "types": ["Bug", "Electric"],
     "names": {
       "fr": "Chrysapile",
       "en": "Charjabug",
@@ -7372,6 +8109,7 @@
   {
     "id": 738,
     "gen": 7,
+    "types": ["Bug", "Electric"],
     "names": {
       "fr": "Lucanon",
       "en": "Vikavolt",
@@ -7382,6 +8120,7 @@
   {
     "id": 739,
     "gen": 7,
+    "types": ["Fighting"],
     "names": {
       "fr": "Crabagarre",
       "en": "Crabrawler",
@@ -7392,6 +8131,7 @@
   {
     "id": 740,
     "gen": 7,
+    "types": ["Fighting", "Ice"],
     "names": {
       "fr": "Crabominable",
       "en": "Crabominable",
@@ -7402,6 +8142,7 @@
   {
     "id": 741,
     "gen": 7,
+    "types": ["Fire", "Flying"],
     "names": {
       "fr": "Plumeline",
       "en": "Oricorio",
@@ -7412,6 +8153,7 @@
   {
     "id": 742,
     "gen": 7,
+    "types": ["Bug", "Fairy"],
     "names": {
       "fr": "Bombydou",
       "en": "Cutiefly",
@@ -7422,6 +8164,7 @@
   {
     "id": 743,
     "gen": 7,
+    "types": ["Bug", "Fairy"],
     "names": {
       "fr": "Rubombelle",
       "en": "Ribombee",
@@ -7432,6 +8175,7 @@
   {
     "id": 744,
     "gen": 7,
+    "types": ["Rock"],
     "names": {
       "fr": "Rocabot",
       "en": "Rockruff",
@@ -7442,6 +8186,7 @@
   {
     "id": 745,
     "gen": 7,
+    "types": ["Rock"],
     "names": {
       "fr": "Lougaroc",
       "en": "Lycanroc",
@@ -7452,6 +8197,7 @@
   {
     "id": 746,
     "gen": 7,
+    "types": ["Water"],
     "names": {
       "fr": "Froussardine",
       "en": "Wishiwashi",
@@ -7462,6 +8208,7 @@
   {
     "id": 747,
     "gen": 7,
+    "types": ["Poison", "Water"],
     "names": {
       "fr": "Vorastérie",
       "en": "Mareanie",
@@ -7472,6 +8219,7 @@
   {
     "id": 748,
     "gen": 7,
+    "types": ["Poison", "Water"],
     "names": {
       "fr": "Prédastérie",
       "en": "Toxapex",
@@ -7482,6 +8230,7 @@
   {
     "id": 749,
     "gen": 7,
+    "types": ["Ground"],
     "names": {
       "fr": "Tiboudet",
       "en": "Mudbray",
@@ -7492,6 +8241,7 @@
   {
     "id": 750,
     "gen": 7,
+    "types": ["Ground"],
     "names": {
       "fr": "Bourrinos",
       "en": "Mudsdale",
@@ -7502,6 +8252,7 @@
   {
     "id": 751,
     "gen": 7,
+    "types": ["Water", "Bug"],
     "names": {
       "fr": "Araqua",
       "en": "Dewpider",
@@ -7512,6 +8263,7 @@
   {
     "id": 752,
     "gen": 7,
+    "types": ["Water", "Bug"],
     "names": {
       "fr": "Tarenbulle",
       "en": "Araquanid",
@@ -7522,6 +8274,7 @@
   {
     "id": 753,
     "gen": 7,
+    "types": ["Grass"],
     "names": {
       "fr": "Mimantis",
       "en": "Fomantis",
@@ -7532,6 +8285,7 @@
   {
     "id": 754,
     "gen": 7,
+    "types": ["Grass"],
     "names": {
       "fr": "Floramantis",
       "en": "Lurantis",
@@ -7542,6 +8296,7 @@
   {
     "id": 755,
     "gen": 7,
+    "types": ["Grass", "Fairy"],
     "names": {
       "fr": "Spododo",
       "en": "Morelull",
@@ -7552,6 +8307,7 @@
   {
     "id": 756,
     "gen": 7,
+    "types": ["Grass", "Fairy"],
     "names": {
       "fr": "Lampignon",
       "en": "Shiinotic",
@@ -7562,6 +8318,7 @@
   {
     "id": 757,
     "gen": 7,
+    "types": ["Poison", "Fire"],
     "names": {
       "fr": "Tritox",
       "en": "Salandit",
@@ -7572,6 +8329,7 @@
   {
     "id": 758,
     "gen": 7,
+    "types": ["Poison", "Fire"],
     "names": {
       "fr": "Malamandre",
       "en": "Salazzle",
@@ -7582,6 +8340,7 @@
   {
     "id": 759,
     "gen": 7,
+    "types": ["Normal", "Fighting"],
     "names": {
       "fr": "Nounourson",
       "en": "Stufful",
@@ -7592,6 +8351,7 @@
   {
     "id": 760,
     "gen": 7,
+    "types": ["Normal", "Fighting"],
     "names": {
       "fr": "Chelours",
       "en": "Bewear",
@@ -7602,6 +8362,7 @@
   {
     "id": 761,
     "gen": 7,
+    "types": ["Grass"],
     "names": {
       "fr": "Croquine",
       "en": "Bounsweet",
@@ -7612,6 +8373,7 @@
   {
     "id": 762,
     "gen": 7,
+    "types": ["Grass"],
     "names": {
       "fr": "Candine",
       "en": "Steenee",
@@ -7622,6 +8384,7 @@
   {
     "id": 763,
     "gen": 7,
+    "types": ["Grass"],
     "names": {
       "fr": "Sucreine",
       "en": "Tsareena",
@@ -7632,6 +8395,7 @@
   {
     "id": 764,
     "gen": 7,
+    "types": ["Fairy"],
     "names": {
       "fr": "Guérilande",
       "en": "Comfey",
@@ -7642,6 +8406,7 @@
   {
     "id": 765,
     "gen": 7,
+    "types": ["Normal", "Psychic"],
     "names": {
       "fr": "Gouroutan",
       "en": "Oranguru",
@@ -7652,6 +8417,7 @@
   {
     "id": 766,
     "gen": 7,
+    "types": ["Fighting"],
     "names": {
       "fr": "Quartermac",
       "en": "Passimian",
@@ -7662,6 +8428,7 @@
   {
     "id": 767,
     "gen": 7,
+    "types": ["Bug", "Water"],
     "names": {
       "fr": "Sovkipou",
       "en": "Wimpod",
@@ -7672,6 +8439,7 @@
   {
     "id": 768,
     "gen": 7,
+    "types": ["Bug", "Water"],
     "names": {
       "fr": "Sarmuraï",
       "en": "Golisopod",
@@ -7682,6 +8450,7 @@
   {
     "id": 769,
     "gen": 7,
+    "types": ["Ghost", "Ground"],
     "names": {
       "fr": "Bacabouh",
       "en": "Sandygast",
@@ -7692,6 +8461,7 @@
   {
     "id": 770,
     "gen": 7,
+    "types": ["Ghost", "Ground"],
     "names": {
       "fr": "Trépassable",
       "en": "Palossand",
@@ -7702,6 +8472,7 @@
   {
     "id": 771,
     "gen": 7,
+    "types": ["Water"],
     "names": {
       "fr": "Concombaffe",
       "en": "Pyukumuku",
@@ -7712,6 +8483,7 @@
   {
     "id": 772,
     "gen": 7,
+    "types": ["Normal"],
     "names": {
       "fr": "Type:0",
       "en": "Type: Null",
@@ -7722,6 +8494,7 @@
   {
     "id": 773,
     "gen": 7,
+    "types": ["Normal"],
     "names": {
       "fr": "Silvallié",
       "en": "Silvally",
@@ -7732,6 +8505,7 @@
   {
     "id": 774,
     "gen": 7,
+    "types": ["Rock", "Flying"],
     "names": {
       "fr": "Météno",
       "en": "Minior",
@@ -7742,6 +8516,7 @@
   {
     "id": 775,
     "gen": 7,
+    "types": ["Normal"],
     "names": {
       "fr": "Dodoala",
       "en": "Komala",
@@ -7752,6 +8527,7 @@
   {
     "id": 776,
     "gen": 7,
+    "types": ["Fire", "Dragon"],
     "names": {
       "fr": "Boumata",
       "en": "Turtonator",
@@ -7762,6 +8538,7 @@
   {
     "id": 777,
     "gen": 7,
+    "types": ["Electric", "Steel"],
     "names": {
       "fr": "Togedemaru",
       "en": "Togedemaru",
@@ -7772,6 +8549,7 @@
   {
     "id": 778,
     "gen": 7,
+    "types": ["Ghost", "Fairy"],
     "names": {
       "fr": "Mimiqui",
       "en": "Mimikyu",
@@ -7782,6 +8560,7 @@
   {
     "id": 779,
     "gen": 7,
+    "types": ["Water", "Psychic"],
     "names": {
       "fr": "Denticrisse",
       "en": "Bruxish",
@@ -7792,6 +8571,7 @@
   {
     "id": 780,
     "gen": 7,
+    "types": ["Normal", "Dragon"],
     "names": {
       "fr": "Draïeul",
       "en": "Drampa",
@@ -7802,6 +8582,7 @@
   {
     "id": 781,
     "gen": 7,
+    "types": ["Ghost", "Grass"],
     "names": {
       "fr": "Sinistrail",
       "en": "Dhelmise",
@@ -7812,6 +8593,7 @@
   {
     "id": 782,
     "gen": 7,
+    "types": ["Dragon"],
     "names": {
       "fr": "Bébécaille",
       "en": "Jangmo-o",
@@ -7822,6 +8604,7 @@
   {
     "id": 783,
     "gen": 7,
+    "types": ["Dragon", "Fighting"],
     "names": {
       "fr": "Écaïd",
       "en": "Hakamo-o",
@@ -7832,6 +8615,7 @@
   {
     "id": 784,
     "gen": 7,
+    "types": ["Dragon", "Fighting"],
     "names": {
       "fr": "Ékaïser",
       "en": "Kommo-o",
@@ -7842,6 +8626,7 @@
   {
     "id": 785,
     "gen": 7,
+    "types": ["Electric", "Fairy"],
     "names": {
       "fr": "Tokorico",
       "en": "Tapu Koko",
@@ -7852,6 +8637,7 @@
   {
     "id": 786,
     "gen": 7,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "Tokopiyon",
       "en": "Tapu Lele",
@@ -7862,6 +8648,7 @@
   {
     "id": 787,
     "gen": 7,
+    "types": ["Grass", "Fairy"],
     "names": {
       "fr": "Tokotoro",
       "en": "Tapu Bulu",
@@ -7872,6 +8659,7 @@
   {
     "id": 788,
     "gen": 7,
+    "types": ["Water", "Fairy"],
     "names": {
       "fr": "Tokopisco",
       "en": "Tapu Fini",
@@ -7882,6 +8670,7 @@
   {
     "id": 789,
     "gen": 7,
+    "types": ["Psychic"],
     "names": {
       "fr": "Cosmog",
       "en": "Cosmog",
@@ -7892,6 +8681,7 @@
   {
     "id": 790,
     "gen": 7,
+    "types": ["Psychic"],
     "names": {
       "fr": "Cosmovum",
       "en": "Cosmoem",
@@ -7902,6 +8692,7 @@
   {
     "id": 791,
     "gen": 7,
+    "types": ["Psychic", "Steel"],
     "names": {
       "fr": "Solgaleo",
       "en": "Solgaleo",
@@ -7912,6 +8703,7 @@
   {
     "id": 792,
     "gen": 7,
+    "types": ["Psychic", "Ghost"],
     "names": {
       "fr": "Lunala",
       "en": "Lunala",
@@ -7922,6 +8714,7 @@
   {
     "id": 793,
     "gen": 7,
+    "types": ["Rock", "Poison"],
     "names": {
       "fr": "Zéroïd",
       "en": "Nihilego",
@@ -7932,6 +8725,7 @@
   {
     "id": 794,
     "gen": 7,
+    "types": ["Bug", "Fighting"],
     "names": {
       "fr": "Mouscoto",
       "en": "Buzzwole",
@@ -7942,6 +8736,7 @@
   {
     "id": 795,
     "gen": 7,
+    "types": ["Bug", "Fighting"],
     "names": {
       "fr": "Cancrelove",
       "en": "Pheromosa",
@@ -7952,6 +8747,7 @@
   {
     "id": 796,
     "gen": 7,
+    "types": ["Electric"],
     "names": {
       "fr": "Câblifère",
       "en": "Xurkitree",
@@ -7962,6 +8758,7 @@
   {
     "id": 797,
     "gen": 7,
+    "types": ["Steel", "Flying"],
     "names": {
       "fr": "Bamboiselle",
       "en": "Celesteela",
@@ -7972,6 +8769,7 @@
   {
     "id": 798,
     "gen": 7,
+    "types": ["Grass", "Steel"],
     "names": {
       "fr": "Katagami",
       "en": "Kartana",
@@ -7982,6 +8780,7 @@
   {
     "id": 799,
     "gen": 7,
+    "types": ["Dark", "Dragon"],
     "names": {
       "fr": "Engloutyran",
       "en": "Guzzlord",
@@ -7992,6 +8791,7 @@
   {
     "id": 800,
     "gen": 7,
+    "types": ["Psychic"],
     "names": {
       "fr": "Necrozma",
       "en": "Necrozma",
@@ -8002,6 +8802,7 @@
   {
     "id": 801,
     "gen": 7,
+    "types": ["Steel", "Fairy"],
     "names": {
       "fr": "Magearna",
       "en": "Magearna",
@@ -8012,6 +8813,7 @@
   {
     "id": 802,
     "gen": 7,
+    "types": ["Fighting", "Ghost"],
     "names": {
       "fr": "Marshadow",
       "en": "Marshadow",
@@ -8022,6 +8824,7 @@
   {
     "id": 803,
     "gen": 7,
+    "types": ["Poison"],
     "names": {
       "fr": "Vémini",
       "en": "Poipole",
@@ -8032,6 +8835,7 @@
   {
     "id": 804,
     "gen": 7,
+    "types": ["Poison", "Dragon"],
     "names": {
       "fr": "Mandrillon",
       "en": "Naganadel",
@@ -8042,6 +8846,7 @@
   {
     "id": 805,
     "gen": 7,
+    "types": ["Rock", "Steel"],
     "names": {
       "fr": "Ama-Ama",
       "en": "Stakataka",
@@ -8052,6 +8857,7 @@
   {
     "id": 806,
     "gen": 7,
+    "types": ["Fire", "Ghost"],
     "names": {
       "fr": "Pierroteknik",
       "en": "Blacephalon",
@@ -8062,6 +8868,7 @@
   {
     "id": 807,
     "gen": 7,
+    "types": ["Electric"],
     "names": {
       "fr": "Zeraora",
       "en": "Zeraora",
@@ -8072,6 +8879,7 @@
   {
     "id": 808,
     "gen": 7,
+    "types": ["Steel"],
     "names": {
       "fr": "Meltan",
       "en": "Meltan",
@@ -8082,6 +8890,7 @@
   {
     "id": 809,
     "gen": 7,
+    "types": ["Steel"],
     "names": {
       "fr": "Melmetal",
       "en": "Melmetal",
@@ -8092,6 +8901,7 @@
   {
     "id": 810,
     "gen": 8,
+    "types": ["Grass"],
     "names": {
       "fr": "Ouistempo",
       "en": "Grookey",
@@ -8102,6 +8912,7 @@
   {
     "id": 811,
     "gen": 8,
+    "types": ["Grass"],
     "names": {
       "fr": "Badabouin",
       "en": "Thwackey",
@@ -8112,6 +8923,7 @@
   {
     "id": 812,
     "gen": 8,
+    "types": ["Grass"],
     "names": {
       "fr": "Gorythmic",
       "en": "Rillaboom",
@@ -8122,6 +8934,7 @@
   {
     "id": 813,
     "gen": 8,
+    "types": ["Fire"],
     "names": {
       "fr": "Flambino",
       "en": "Scorbunny",
@@ -8132,6 +8945,7 @@
   {
     "id": 814,
     "gen": 8,
+    "types": ["Fire"],
     "names": {
       "fr": "Lapyro",
       "en": "Raboot",
@@ -8142,6 +8956,7 @@
   {
     "id": 815,
     "gen": 8,
+    "types": ["Fire"],
     "names": {
       "fr": "Pyrobut",
       "en": "Cinderace",
@@ -8152,6 +8967,7 @@
   {
     "id": 816,
     "gen": 8,
+    "types": ["Water"],
     "names": {
       "fr": "Larméléon",
       "en": "Sobble",
@@ -8162,6 +8978,7 @@
   {
     "id": 817,
     "gen": 8,
+    "types": ["Water"],
     "names": {
       "fr": "Arrozard",
       "en": "Drizzile",
@@ -8172,6 +8989,7 @@
   {
     "id": 818,
     "gen": 8,
+    "types": ["Water"],
     "names": {
       "fr": "Lézargus",
       "en": "Inteleon",
@@ -8182,6 +9000,7 @@
   {
     "id": 819,
     "gen": 8,
+    "types": ["Normal"],
     "names": {
       "fr": "Rongourmand",
       "en": "Skwovet",
@@ -8192,6 +9011,7 @@
   {
     "id": 820,
     "gen": 8,
+    "types": ["Normal"],
     "names": {
       "fr": "Rongrigou",
       "en": "Greedent",
@@ -8202,6 +9022,7 @@
   {
     "id": 821,
     "gen": 8,
+    "types": ["Flying"],
     "names": {
       "fr": "Minisange",
       "en": "Rookidee",
@@ -8212,6 +9033,7 @@
   {
     "id": 822,
     "gen": 8,
+    "types": ["Flying"],
     "names": {
       "fr": "Bleuseille",
       "en": "Corvisquire",
@@ -8222,6 +9044,7 @@
   {
     "id": 823,
     "gen": 8,
+    "types": ["Flying", "Steel"],
     "names": {
       "fr": "Corvaillus",
       "en": "Corviknight",
@@ -8232,6 +9055,7 @@
   {
     "id": 824,
     "gen": 8,
+    "types": ["Bug"],
     "names": {
       "fr": "Larvadar",
       "en": "Blipbug",
@@ -8242,6 +9066,7 @@
   {
     "id": 825,
     "gen": 8,
+    "types": ["Bug", "Psychic"],
     "names": {
       "fr": "Coléodôme",
       "en": "Dottler",
@@ -8252,6 +9077,7 @@
   {
     "id": 826,
     "gen": 8,
+    "types": ["Bug", "Psychic"],
     "names": {
       "fr": "Astronelle",
       "en": "Orbeetle",
@@ -8262,6 +9088,7 @@
   {
     "id": 827,
     "gen": 8,
+    "types": ["Dark"],
     "names": {
       "fr": "Goupilou",
       "en": "Nickit",
@@ -8272,6 +9099,7 @@
   {
     "id": 828,
     "gen": 8,
+    "types": ["Dark"],
     "names": {
       "fr": "Roublenard",
       "en": "Thievul",
@@ -8282,6 +9110,7 @@
   {
     "id": 829,
     "gen": 8,
+    "types": ["Grass"],
     "names": {
       "fr": "Tournicoton",
       "en": "Gossifleur",
@@ -8292,6 +9121,7 @@
   {
     "id": 830,
     "gen": 8,
+    "types": ["Grass"],
     "names": {
       "fr": "Blancoton",
       "en": "Eldegoss",
@@ -8302,6 +9132,7 @@
   {
     "id": 831,
     "gen": 8,
+    "types": ["Normal"],
     "names": {
       "fr": "Moumouton",
       "en": "Wooloo",
@@ -8312,6 +9143,7 @@
   {
     "id": 832,
     "gen": 8,
+    "types": ["Normal"],
     "names": {
       "fr": "Moumouflon",
       "en": "Dubwool",
@@ -8322,6 +9154,7 @@
   {
     "id": 833,
     "gen": 8,
+    "types": ["Water"],
     "names": {
       "fr": "Khélocrok",
       "en": "Chewtle",
@@ -8332,6 +9165,7 @@
   {
     "id": 834,
     "gen": 8,
+    "types": ["Water", "Rock"],
     "names": {
       "fr": "Torgamord",
       "en": "Drednaw",
@@ -8342,6 +9176,7 @@
   {
     "id": 835,
     "gen": 8,
+    "types": ["Electric"],
     "names": {
       "fr": "Voltoutou",
       "en": "Yamper",
@@ -8352,6 +9187,7 @@
   {
     "id": 836,
     "gen": 8,
+    "types": ["Electric"],
     "names": {
       "fr": "Fulgudog",
       "en": "Boltund",
@@ -8362,6 +9198,7 @@
   {
     "id": 837,
     "gen": 8,
+    "types": ["Rock"],
     "names": {
       "fr": "Charbi",
       "en": "Rolycoly",
@@ -8372,6 +9209,7 @@
   {
     "id": 838,
     "gen": 8,
+    "types": ["Rock", "Fire"],
     "names": {
       "fr": "Wagomine",
       "en": "Carkol",
@@ -8382,6 +9220,7 @@
   {
     "id": 839,
     "gen": 8,
+    "types": ["Rock", "Fire"],
     "names": {
       "fr": "Monthracite",
       "en": "Coalossal",
@@ -8392,6 +9231,7 @@
   {
     "id": 840,
     "gen": 8,
+    "types": ["Grass", "Dragon"],
     "names": {
       "fr": "Verpom",
       "en": "Applin",
@@ -8402,6 +9242,7 @@
   {
     "id": 841,
     "gen": 8,
+    "types": ["Grass", "Dragon"],
     "names": {
       "fr": "Pomdrapi",
       "en": "Flapple",
@@ -8412,6 +9253,7 @@
   {
     "id": 842,
     "gen": 8,
+    "types": ["Grass", "Dragon"],
     "names": {
       "fr": "Dratatin",
       "en": "Appletun",
@@ -8422,6 +9264,7 @@
   {
     "id": 843,
     "gen": 8,
+    "types": ["Ground"],
     "names": {
       "fr": "Dunaja",
       "en": "Silicobra",
@@ -8432,6 +9275,7 @@
   {
     "id": 844,
     "gen": 8,
+    "types": ["Ground"],
     "names": {
       "fr": "Dunaconda",
       "en": "Sandaconda",
@@ -8442,6 +9286,7 @@
   {
     "id": 845,
     "gen": 8,
+    "types": ["Flying", "Water"],
     "names": {
       "fr": "Nigosier",
       "en": "Cramorant",
@@ -8452,6 +9297,7 @@
   {
     "id": 846,
     "gen": 8,
+    "types": ["Water"],
     "names": {
       "fr": "Embrochet",
       "en": "Arrokuda",
@@ -8462,6 +9308,7 @@
   {
     "id": 847,
     "gen": 8,
+    "types": ["Water"],
     "names": {
       "fr": "Hastacuda",
       "en": "Barraskewda",
@@ -8472,6 +9319,7 @@
   {
     "id": 848,
     "gen": 8,
+    "types": ["Electric", "Poison"],
     "names": {
       "fr": "Toxizap",
       "en": "Toxel",
@@ -8482,6 +9330,7 @@
   {
     "id": 849,
     "gen": 8,
+    "types": ["Electric", "Poison"],
     "names": {
       "fr": "Salarsen",
       "en": "Toxtricity",
@@ -8492,6 +9341,7 @@
   {
     "id": 850,
     "gen": 8,
+    "types": ["Fire", "Bug"],
     "names": {
       "fr": "Grillepattes",
       "en": "Sizzlipede",
@@ -8502,6 +9352,7 @@
   {
     "id": 851,
     "gen": 8,
+    "types": ["Fire", "Bug"],
     "names": {
       "fr": "Scolocendre",
       "en": "Centiskorch",
@@ -8512,6 +9363,7 @@
   {
     "id": 852,
     "gen": 8,
+    "types": ["Fighting"],
     "names": {
       "fr": "Poulpaf",
       "en": "Clobbopus",
@@ -8522,6 +9374,7 @@
   {
     "id": 853,
     "gen": 8,
+    "types": ["Fighting"],
     "names": {
       "fr": "Krakos",
       "en": "Grapploct",
@@ -8532,6 +9385,7 @@
   {
     "id": 854,
     "gen": 8,
+    "types": ["Ghost"],
     "names": {
       "fr": "Théffroi",
       "en": "Sinistea",
@@ -8542,6 +9396,7 @@
   {
     "id": 855,
     "gen": 8,
+    "types": ["Ghost"],
     "names": {
       "fr": "Polthégeist",
       "en": "Polteageist",
@@ -8552,6 +9407,7 @@
   {
     "id": 856,
     "gen": 8,
+    "types": ["Psychic"],
     "names": {
       "fr": "Bibichut",
       "en": "Hatenna",
@@ -8562,6 +9418,7 @@
   {
     "id": 857,
     "gen": 8,
+    "types": ["Psychic"],
     "names": {
       "fr": "Chapotus",
       "en": "Hattrem",
@@ -8572,6 +9429,7 @@
   {
     "id": 858,
     "gen": 8,
+    "types": ["Psychic", "Fairy"],
     "names": {
       "fr": "Sorcilence",
       "en": "Hatterene",
@@ -8582,6 +9440,7 @@
   {
     "id": 859,
     "gen": 8,
+    "types": ["Dark", "Fairy"],
     "names": {
       "fr": "Grimalin",
       "en": "Impidimp",
@@ -8592,6 +9451,7 @@
   {
     "id": 860,
     "gen": 8,
+    "types": ["Dark", "Fairy"],
     "names": {
       "fr": "Fourbelin",
       "en": "Morgrem",
@@ -8602,6 +9462,7 @@
   {
     "id": 861,
     "gen": 8,
+    "types": ["Dark", "Fairy"],
     "names": {
       "fr": "Angoliath",
       "en": "Grimmsnarl",
@@ -8612,6 +9473,7 @@
   {
     "id": 862,
     "gen": 8,
+    "types": ["Dark", "Normal"],
     "names": {
       "fr": "Ixon",
       "en": "Obstagoon",
@@ -8622,6 +9484,7 @@
   {
     "id": 863,
     "gen": 8,
+    "types": ["Steel"],
     "names": {
       "fr": "Berserkatt",
       "en": "Perrserker",
@@ -8632,6 +9495,7 @@
   {
     "id": 864,
     "gen": 8,
+    "types": ["Ghost"],
     "names": {
       "fr": "Corayôme",
       "en": "Cursola",
@@ -8642,6 +9506,7 @@
   {
     "id": 865,
     "gen": 8,
+    "types": ["Fighting"],
     "names": {
       "fr": "Palarticho",
       "en": "Sirfetch'd",
@@ -8652,6 +9517,7 @@
   {
     "id": 866,
     "gen": 8,
+    "types": ["Ice", "Psychic"],
     "names": {
       "fr": "M. Glaquette",
       "en": "Mr. Rime",
@@ -8662,6 +9528,7 @@
   {
     "id": 867,
     "gen": 8,
+    "types": ["Ground", "Ghost"],
     "names": {
       "fr": "Tutétékri",
       "en": "Runerigus",
@@ -8672,6 +9539,7 @@
   {
     "id": 868,
     "gen": 8,
+    "types": ["Fairy"],
     "names": {
       "fr": "Crèmy",
       "en": "Milcery",
@@ -8682,6 +9550,7 @@
   {
     "id": 869,
     "gen": 8,
+    "types": ["Fairy"],
     "names": {
       "fr": "Charmilly",
       "en": "Alcremie",
@@ -8692,6 +9561,7 @@
   {
     "id": 870,
     "gen": 8,
+    "types": ["Fighting"],
     "names": {
       "fr": "Hexadron",
       "en": "Falinks",
@@ -8702,6 +9572,7 @@
   {
     "id": 871,
     "gen": 8,
+    "types": ["Electric"],
     "names": {
       "fr": "Wattapik",
       "en": "Pincurchin",
@@ -8712,6 +9583,7 @@
   {
     "id": 872,
     "gen": 8,
+    "types": ["Ice", "Bug"],
     "names": {
       "fr": "Frissonille",
       "en": "Snom",
@@ -8722,6 +9594,7 @@
   {
     "id": 873,
     "gen": 8,
+    "types": ["Ice", "Bug"],
     "names": {
       "fr": "Beldeneige",
       "en": "Frosmoth",
@@ -8732,6 +9605,7 @@
   {
     "id": 874,
     "gen": 8,
+    "types": ["Rock"],
     "names": {
       "fr": "Dolman",
       "en": "Stonjourner",
@@ -8742,6 +9616,7 @@
   {
     "id": 875,
     "gen": 8,
+    "types": ["Ice"],
     "names": {
       "fr": "Bekaglaçon",
       "en": "Eiscue",
@@ -8752,6 +9627,7 @@
   {
     "id": 876,
     "gen": 8,
+    "types": ["Psychic", "Normal"],
     "names": {
       "fr": "Wimessir",
       "en": "Indeedee",
@@ -8762,6 +9638,7 @@
   {
     "id": 877,
     "gen": 8,
+    "types": ["Electric", "Dark"],
     "names": {
       "fr": "Morpeko",
       "en": "Morpeko",
@@ -8772,6 +9649,7 @@
   {
     "id": 878,
     "gen": 8,
+    "types": ["Steel"],
     "names": {
       "fr": "Charibari",
       "en": "Cufant",
@@ -8782,6 +9660,7 @@
   {
     "id": 879,
     "gen": 8,
+    "types": ["Steel"],
     "names": {
       "fr": "Pachyradjah",
       "en": "Copperajah",
@@ -8792,6 +9671,7 @@
   {
     "id": 880,
     "gen": 8,
+    "types": ["Electric", "Dragon"],
     "names": {
       "fr": "Galvagon",
       "en": "Dracozolt",
@@ -8802,6 +9682,7 @@
   {
     "id": 881,
     "gen": 8,
+    "types": ["Electric", "Ice"],
     "names": {
       "fr": "Galvagla",
       "en": "Arctozolt",
@@ -8812,6 +9693,7 @@
   {
     "id": 882,
     "gen": 8,
+    "types": ["Water", "Dragon"],
     "names": {
       "fr": "Hydragon",
       "en": "Dracovish",
@@ -8822,6 +9704,7 @@
   {
     "id": 883,
     "gen": 8,
+    "types": ["Water", "Ice"],
     "names": {
       "fr": "Hydragla",
       "en": "Arctovish",
@@ -8832,6 +9715,7 @@
   {
     "id": 884,
     "gen": 8,
+    "types": ["Steel", "Dragon"],
     "names": {
       "fr": "Duralugon",
       "en": "Duraludon",
@@ -8842,6 +9726,7 @@
   {
     "id": 885,
     "gen": 8,
+    "types": ["Dragon", "Ghost"],
     "names": {
       "fr": "Fantyrm",
       "en": "Dreepy",
@@ -8852,6 +9737,7 @@
   {
     "id": 886,
     "gen": 8,
+    "types": ["Dragon", "Ghost"],
     "names": {
       "fr": "Dispareptil",
       "en": "Drakloak",
@@ -8862,6 +9748,7 @@
   {
     "id": 887,
     "gen": 8,
+    "types": ["Dragon", "Ghost"],
     "names": {
       "fr": "Lanssorien",
       "en": "Dragapult",
@@ -8872,6 +9759,7 @@
   {
     "id": 888,
     "gen": 8,
+    "types": ["Fairy"],
     "names": {
       "fr": "Zacian",
       "en": "Zacian",
@@ -8882,6 +9770,7 @@
   {
     "id": 889,
     "gen": 8,
+    "types": ["Fighting"],
     "names": {
       "fr": "Zamazenta",
       "en": "Zamazenta",
@@ -8892,6 +9781,7 @@
   {
     "id": 890,
     "gen": 8,
+    "types": ["Poison", "Dragon"],
     "names": {
       "fr": "Éthernatos",
       "en": "Eternatus",
@@ -8902,6 +9792,7 @@
   {
     "id": 891,
     "gen": 8,
+    "types": ["Fighting"],
     "names": {
       "fr": "Wushours",
       "en": "Kubfu",
@@ -8912,6 +9803,7 @@
   {
     "id": 892,
     "gen": 8,
+    "types": ["Fighting", "Dark"],
     "names": {
       "fr": "Shifours",
       "en": "Urshifu",
@@ -8922,6 +9814,7 @@
   {
     "id": 893,
     "gen": 8,
+    "types": ["Dark", "Grass"],
     "names": {
       "fr": "Zarude",
       "en": "Zarude",
@@ -8932,6 +9825,7 @@
   {
     "id": 894,
     "gen": 8,
+    "types": ["Electric"],
     "names": {
       "fr": "Regieleki",
       "en": "Regieleki",
@@ -8942,6 +9836,7 @@
   {
     "id": 895,
     "gen": 8,
+    "types": ["Dragon"],
     "names": {
       "fr": "Regidrago",
       "en": "Regidrago",
@@ -8952,6 +9847,7 @@
   {
     "id": 896,
     "gen": 8,
+    "types": ["Ice"],
     "names": {
       "fr": "Blizzeval",
       "en": "Glastrier",
@@ -8962,6 +9858,7 @@
   {
     "id": 897,
     "gen": 8,
+    "types": ["Ghost"],
     "names": {
       "fr": "Spectreval",
       "en": "Spectrier",
@@ -8972,6 +9869,7 @@
   {
     "id": 898,
     "gen": 8,
+    "types": ["Psychic", "Grass"],
     "names": {
       "fr": "Sylveroy",
       "en": "Calyrex",
@@ -8982,6 +9880,7 @@
   {
     "id": 899,
     "gen": 8,
+    "types": ["Normal", "Psychic"],
     "names": {
       "fr": "Cerbyllin",
       "en": "Wyrdeer",
@@ -8992,6 +9891,7 @@
   {
     "id": 900,
     "gen": 8,
+    "types": ["Bug", "Rock"],
     "names": {
       "fr": "Hachécateur",
       "en": "Kleavor",
@@ -9002,6 +9902,7 @@
   {
     "id": 901,
     "gen": 8,
+    "types": ["Ground", "Normal"],
     "names": {
       "fr": "Ursaking",
       "en": "Ursaluna",
@@ -9012,6 +9913,7 @@
   {
     "id": 902,
     "gen": 8,
+    "types": ["Water", "Ghost"],
     "names": {
       "fr": "Paragruel",
       "en": "Basculegion",
@@ -9022,6 +9924,7 @@
   {
     "id": 903,
     "gen": 8,
+    "types": ["Fighting", "Poison"],
     "names": {
       "fr": "Farfurex",
       "en": "Sneasler",
@@ -9032,6 +9935,7 @@
   {
     "id": 904,
     "gen": 8,
+    "types": ["Dark", "Poison"],
     "names": {
       "fr": "Qwilpik",
       "en": "Overqwil",
@@ -9042,6 +9946,7 @@
   {
     "id": 905,
     "gen": 8,
+    "types": ["Fairy", "Flying"],
     "names": {
       "fr": "Amovénus",
       "en": "Enamorus",
@@ -9052,6 +9957,7 @@
   {
     "id": 906,
     "gen": 9,
+    "types": ["Grass"],
     "names": {
       "fr": "Poussacha",
       "en": "Sprigatito",
@@ -9062,6 +9968,7 @@
   {
     "id": 907,
     "gen": 9,
+    "types": ["Grass"],
     "names": {
       "fr": "Matourgeon",
       "en": "Floragato",
@@ -9072,6 +9979,7 @@
   {
     "id": 908,
     "gen": 9,
+    "types": ["Grass", "Dark"],
     "names": {
       "fr": "Miascarade",
       "en": "Meowscarada",
@@ -9082,6 +9990,7 @@
   {
     "id": 909,
     "gen": 9,
+    "types": ["Fire"],
     "names": {
       "fr": "Chochodile",
       "en": "Fuecoco",
@@ -9092,6 +10001,7 @@
   {
     "id": 910,
     "gen": 9,
+    "types": ["Fire"],
     "names": {
       "fr": "Crocogril",
       "en": "Crocalor",
@@ -9102,6 +10012,7 @@
   {
     "id": 911,
     "gen": 9,
+    "types": ["Fire", "Ghost"],
     "names": {
       "fr": "Flâmigator",
       "en": "Skeledirge",
@@ -9112,6 +10023,7 @@
   {
     "id": 912,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Coiffeton",
       "en": "Quaxly",
@@ -9122,6 +10034,7 @@
   {
     "id": 913,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Canarbello",
       "en": "Quaxwell",
@@ -9132,6 +10045,7 @@
   {
     "id": 914,
     "gen": 9,
+    "types": ["Water", "Fighting"],
     "names": {
       "fr": "Palmaval",
       "en": "Quaquaval",
@@ -9142,6 +10056,7 @@
   {
     "id": 915,
     "gen": 9,
+    "types": ["Normal"],
     "names": {
       "fr": "Gourmelet",
       "en": "Lechonk",
@@ -9152,6 +10067,7 @@
   {
     "id": 916,
     "gen": 9,
+    "types": ["Normal"],
     "names": {
       "fr": "Fragroin",
       "en": "Oinkologne",
@@ -9162,6 +10078,7 @@
   {
     "id": 917,
     "gen": 9,
+    "types": ["Bug"],
     "names": {
       "fr": "Tissenboule",
       "en": "Tarountula",
@@ -9172,6 +10089,7 @@
   {
     "id": 918,
     "gen": 9,
+    "types": ["Bug"],
     "names": {
       "fr": "Filentrappe",
       "en": "Spidops",
@@ -9182,6 +10100,7 @@
   {
     "id": 919,
     "gen": 9,
+    "types": ["Bug"],
     "names": {
       "fr": "Lilliterelle",
       "en": "Nymble",
@@ -9192,6 +10111,7 @@
   {
     "id": 920,
     "gen": 9,
+    "types": ["Bug", "Dark"],
     "names": {
       "fr": "Gambex",
       "en": "Lokix",
@@ -9202,6 +10122,7 @@
   {
     "id": 921,
     "gen": 9,
+    "types": ["Electric"],
     "names": {
       "fr": "Pohm",
       "en": "Pawmi",
@@ -9212,6 +10133,7 @@
   {
     "id": 922,
     "gen": 9,
+    "types": ["Electric", "Fighting"],
     "names": {
       "fr": "Pohmotte",
       "en": "Pawmo",
@@ -9222,6 +10144,7 @@
   {
     "id": 923,
     "gen": 9,
+    "types": ["Electric", "Fighting"],
     "names": {
       "fr": "Pohmarmotte",
       "en": "Pawmot",
@@ -9232,6 +10155,7 @@
   {
     "id": 924,
     "gen": 9,
+    "types": ["Normal"],
     "names": {
       "fr": "Compagnol",
       "en": "Tandemaus",
@@ -9242,6 +10166,7 @@
   {
     "id": 925,
     "gen": 9,
+    "types": ["Normal"],
     "names": {
       "fr": "Famignol",
       "en": "Maushold",
@@ -9252,6 +10177,7 @@
   {
     "id": 926,
     "gen": 9,
+    "types": ["Fairy"],
     "names": {
       "fr": "Pâtachiot",
       "en": "Fidough",
@@ -9262,6 +10188,7 @@
   {
     "id": 927,
     "gen": 9,
+    "types": ["Fairy"],
     "names": {
       "fr": "Briochien",
       "en": "Dachsbun",
@@ -9272,6 +10199,7 @@
   {
     "id": 928,
     "gen": 9,
+    "types": ["Grass", "Normal"],
     "names": {
       "fr": "Olivini",
       "en": "Smoliv",
@@ -9282,6 +10210,7 @@
   {
     "id": 929,
     "gen": 9,
+    "types": ["Grass", "Normal"],
     "names": {
       "fr": "Olivado",
       "en": "Dolliv",
@@ -9292,6 +10221,7 @@
   {
     "id": 930,
     "gen": 9,
+    "types": ["Grass", "Normal"],
     "names": {
       "fr": "Arboliva",
       "en": "Arboliva",
@@ -9302,6 +10232,7 @@
   {
     "id": 931,
     "gen": 9,
+    "types": ["Normal", "Flying"],
     "names": {
       "fr": "Tapatoès",
       "en": "Squawkabilly",
@@ -9312,6 +10243,7 @@
   {
     "id": 932,
     "gen": 9,
+    "types": ["Rock"],
     "names": {
       "fr": "Selutin",
       "en": "Nacli",
@@ -9322,6 +10254,7 @@
   {
     "id": 933,
     "gen": 9,
+    "types": ["Rock"],
     "names": {
       "fr": "Amassel",
       "en": "Naclstack",
@@ -9332,6 +10265,7 @@
   {
     "id": 934,
     "gen": 9,
+    "types": ["Rock"],
     "names": {
       "fr": "Gigansel",
       "en": "Garganacl",
@@ -9342,6 +10276,7 @@
   {
     "id": 935,
     "gen": 9,
+    "types": ["Fire"],
     "names": {
       "fr": "Charbambin",
       "en": "Charcadet",
@@ -9352,6 +10287,7 @@
   {
     "id": 936,
     "gen": 9,
+    "types": ["Fire", "Psychic"],
     "names": {
       "fr": "Carmadura",
       "en": "Armarouge",
@@ -9362,6 +10298,7 @@
   {
     "id": 937,
     "gen": 9,
+    "types": ["Fire", "Ghost"],
     "names": {
       "fr": "Malvalame",
       "en": "Ceruledge",
@@ -9372,6 +10309,7 @@
   {
     "id": 938,
     "gen": 9,
+    "types": ["Electric"],
     "names": {
       "fr": "Têtampoule",
       "en": "Tadbulb",
@@ -9382,6 +10320,7 @@
   {
     "id": 939,
     "gen": 9,
+    "types": ["Electric"],
     "names": {
       "fr": "Ampibidou",
       "en": "Bellibolt",
@@ -9392,6 +10331,7 @@
   {
     "id": 940,
     "gen": 9,
+    "types": ["Electric", "Flying"],
     "names": {
       "fr": "Zapétrel",
       "en": "Wattrel",
@@ -9402,6 +10342,7 @@
   {
     "id": 941,
     "gen": 9,
+    "types": ["Electric", "Flying"],
     "names": {
       "fr": "Fulgulairo",
       "en": "Kilowattrel",
@@ -9412,6 +10353,7 @@
   {
     "id": 942,
     "gen": 9,
+    "types": ["Dark"],
     "names": {
       "fr": "Grondogue",
       "en": "Maschiff",
@@ -9422,6 +10364,7 @@
   {
     "id": 943,
     "gen": 9,
+    "types": ["Dark"],
     "names": {
       "fr": "Dogrino",
       "en": "Mabosstiff",
@@ -9432,6 +10375,7 @@
   {
     "id": 944,
     "gen": 9,
+    "types": ["Poison", "Normal"],
     "names": {
       "fr": "Gribouraigne",
       "en": "Shroodle",
@@ -9442,6 +10386,7 @@
   {
     "id": 945,
     "gen": 9,
+    "types": ["Poison", "Normal"],
     "names": {
       "fr": "Tag-Tag",
       "en": "Grafaiai",
@@ -9452,6 +10397,7 @@
   {
     "id": 946,
     "gen": 9,
+    "types": ["Grass", "Ghost"],
     "names": {
       "fr": "Virovent",
       "en": "Bramblin",
@@ -9462,6 +10408,7 @@
   {
     "id": 947,
     "gen": 9,
+    "types": ["Grass", "Ghost"],
     "names": {
       "fr": "Virevorreur",
       "en": "Brambleghast",
@@ -9472,6 +10419,7 @@
   {
     "id": 948,
     "gen": 9,
+    "types": ["Ground", "Grass"],
     "names": {
       "fr": "Terracool",
       "en": "Toedscool",
@@ -9482,6 +10430,7 @@
   {
     "id": 949,
     "gen": 9,
+    "types": ["Ground", "Grass"],
     "names": {
       "fr": "Terracruel",
       "en": "Toedscruel",
@@ -9492,6 +10441,7 @@
   {
     "id": 950,
     "gen": 9,
+    "types": ["Rock"],
     "names": {
       "fr": "Craparoi",
       "en": "Klawf",
@@ -9502,6 +10452,7 @@
   {
     "id": 951,
     "gen": 9,
+    "types": ["Grass"],
     "names": {
       "fr": "Pimito",
       "en": "Capsakid",
@@ -9512,6 +10463,7 @@
   {
     "id": 952,
     "gen": 9,
+    "types": ["Grass", "Fire"],
     "names": {
       "fr": "Scovilain",
       "en": "Scovillain",
@@ -9522,6 +10474,7 @@
   {
     "id": 953,
     "gen": 9,
+    "types": ["Bug"],
     "names": {
       "fr": "Léboulérou",
       "en": "Rellor",
@@ -9532,6 +10485,7 @@
   {
     "id": 954,
     "gen": 9,
+    "types": ["Bug", "Psychic"],
     "names": {
       "fr": "Bérasca",
       "en": "Rabsca",
@@ -9542,6 +10496,7 @@
   {
     "id": 955,
     "gen": 9,
+    "types": ["Psychic"],
     "names": {
       "fr": "Flotillon",
       "en": "Flittle",
@@ -9552,6 +10507,7 @@
   {
     "id": 956,
     "gen": 9,
+    "types": ["Psychic"],
     "names": {
       "fr": "Cléopsytra",
       "en": "Espathra",
@@ -9562,6 +10518,7 @@
   {
     "id": 957,
     "gen": 9,
+    "types": ["Fairy", "Steel"],
     "names": {
       "fr": "Forgerette",
       "en": "Tinkatink",
@@ -9572,6 +10529,7 @@
   {
     "id": 958,
     "gen": 9,
+    "types": ["Fairy", "Steel"],
     "names": {
       "fr": "Forgella",
       "en": "Tinkatuff",
@@ -9582,6 +10540,7 @@
   {
     "id": 959,
     "gen": 9,
+    "types": ["Fairy", "Steel"],
     "names": {
       "fr": "Forgelina",
       "en": "Tinkaton",
@@ -9592,6 +10551,7 @@
   {
     "id": 960,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Taupikeau",
       "en": "Wiglett",
@@ -9602,6 +10562,7 @@
   {
     "id": 961,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Triopikeau",
       "en": "Wugtrio",
@@ -9612,6 +10573,7 @@
   {
     "id": 962,
     "gen": 9,
+    "types": ["Flying", "Dark"],
     "names": {
       "fr": "Lestombaile",
       "en": "Bombirdier",
@@ -9622,6 +10584,7 @@
   {
     "id": 963,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Dofin",
       "en": "Finizen",
@@ -9632,6 +10595,7 @@
   {
     "id": 964,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Superdofin",
       "en": "Palafin",
@@ -9642,6 +10606,7 @@
   {
     "id": 965,
     "gen": 9,
+    "types": ["Steel", "Poison"],
     "names": {
       "fr": "Vrombi",
       "en": "Varoom",
@@ -9652,6 +10617,7 @@
   {
     "id": 966,
     "gen": 9,
+    "types": ["Steel", "Poison"],
     "names": {
       "fr": "Vrombotor",
       "en": "Revavroom",
@@ -9662,6 +10628,7 @@
   {
     "id": 967,
     "gen": 9,
+    "types": ["Dragon", "Normal"],
     "names": {
       "fr": "Motorizard",
       "en": "Cyclizar",
@@ -9672,6 +10639,7 @@
   {
     "id": 968,
     "gen": 9,
+    "types": ["Steel"],
     "names": {
       "fr": "Ferdeter",
       "en": "Orthworm",
@@ -9682,6 +10650,7 @@
   {
     "id": 969,
     "gen": 9,
+    "types": ["Rock", "Poison"],
     "names": {
       "fr": "Germéclat",
       "en": "Glimmet",
@@ -9692,6 +10661,7 @@
   {
     "id": 970,
     "gen": 9,
+    "types": ["Rock", "Poison"],
     "names": {
       "fr": "Floréclat",
       "en": "Glimmora",
@@ -9702,6 +10672,7 @@
   {
     "id": 971,
     "gen": 9,
+    "types": ["Ghost"],
     "names": {
       "fr": "Toutombe",
       "en": "Greavard",
@@ -9712,6 +10683,7 @@
   {
     "id": 972,
     "gen": 9,
+    "types": ["Ghost"],
     "names": {
       "fr": "Tomberro",
       "en": "Houndstone",
@@ -9722,6 +10694,7 @@
   {
     "id": 973,
     "gen": 9,
+    "types": ["Flying", "Fighting"],
     "names": {
       "fr": "Flamenroule",
       "en": "Flamigo",
@@ -9732,6 +10705,7 @@
   {
     "id": 974,
     "gen": 9,
+    "types": ["Ice"],
     "names": {
       "fr": "Piétacé",
       "en": "Cetoddle",
@@ -9742,6 +10716,7 @@
   {
     "id": 975,
     "gen": 9,
+    "types": ["Ice"],
     "names": {
       "fr": "Balbalèze",
       "en": "Cetitan",
@@ -9752,6 +10727,7 @@
   {
     "id": 976,
     "gen": 9,
+    "types": ["Water", "Psychic"],
     "names": {
       "fr": "Délestin",
       "en": "Veluza",
@@ -9762,6 +10738,7 @@
   {
     "id": 977,
     "gen": 9,
+    "types": ["Water"],
     "names": {
       "fr": "Oyacata",
       "en": "Dondozo",
@@ -9772,6 +10749,7 @@
   {
     "id": 978,
     "gen": 9,
+    "types": ["Dragon", "Water"],
     "names": {
       "fr": "Nigirigon",
       "en": "Tatsugiri",
@@ -9782,6 +10760,7 @@
   {
     "id": 979,
     "gen": 9,
+    "types": ["Fighting", "Ghost"],
     "names": {
       "fr": "Courrousinge",
       "en": "Annihilape",
@@ -9792,6 +10771,7 @@
   {
     "id": 980,
     "gen": 9,
+    "types": ["Poison", "Ground"],
     "names": {
       "fr": "Terraiste",
       "en": "Clodsire",
@@ -9802,6 +10782,7 @@
   {
     "id": 981,
     "gen": 9,
+    "types": ["Normal", "Psychic"],
     "names": {
       "fr": "Farigiraf",
       "en": "Farigiraf",
@@ -9812,6 +10793,7 @@
   {
     "id": 982,
     "gen": 9,
+    "types": ["Normal"],
     "names": {
       "fr": "Deusolourdo",
       "en": "Dudunsparce",
@@ -9822,6 +10804,7 @@
   {
     "id": 983,
     "gen": 9,
+    "types": ["Dark", "Steel"],
     "names": {
       "fr": "Scalpereur",
       "en": "Kingambit",
@@ -9832,6 +10815,7 @@
   {
     "id": 984,
     "gen": 9,
+    "types": ["Ground", "Fighting"],
     "names": {
       "fr": "Fort-Ivoire",
       "en": "Great Tusk",
@@ -9842,6 +10826,7 @@
   {
     "id": 985,
     "gen": 9,
+    "types": ["Fairy", "Psychic"],
     "names": {
       "fr": "Hurle-Queue",
       "en": "Scream Tail",
@@ -9852,6 +10837,7 @@
   {
     "id": 986,
     "gen": 9,
+    "types": ["Grass", "Dark"],
     "names": {
       "fr": "Fongus-Furie",
       "en": "Brute Bonnet",
@@ -9862,6 +10848,7 @@
   {
     "id": 987,
     "gen": 9,
+    "types": ["Ghost", "Fairy"],
     "names": {
       "fr": "Flotte-Mèche",
       "en": "Flutter Mane",
@@ -9872,6 +10859,7 @@
   {
     "id": 988,
     "gen": 9,
+    "types": ["Bug", "Fighting"],
     "names": {
       "fr": "Rampe-Ailes",
       "en": "Slither Wing",
@@ -9882,6 +10870,7 @@
   {
     "id": 989,
     "gen": 9,
+    "types": ["Electric", "Ground"],
     "names": {
       "fr": "Pelage-Sablé",
       "en": "Sandy Shocks",
@@ -9892,6 +10881,7 @@
   {
     "id": 990,
     "gen": 9,
+    "types": ["Ground", "Steel"],
     "names": {
       "fr": "Roue-de-Fer",
       "en": "Iron Treads",
@@ -9902,6 +10892,7 @@
   {
     "id": 991,
     "gen": 9,
+    "types": ["Ice", "Water"],
     "names": {
       "fr": "Hotte-de-Fer",
       "en": "Iron Bundle",
@@ -9912,6 +10903,7 @@
   {
     "id": 992,
     "gen": 9,
+    "types": ["Fighting", "Electric"],
     "names": {
       "fr": "Paume-de-Fer",
       "en": "Iron Hands",
@@ -9922,6 +10914,7 @@
   {
     "id": 993,
     "gen": 9,
+    "types": ["Dark", "Flying"],
     "names": {
       "fr": "Têtes-de-Fer",
       "en": "Iron Jugulis",
@@ -9932,6 +10925,7 @@
   {
     "id": 994,
     "gen": 9,
+    "types": ["Fire", "Poison"],
     "names": {
       "fr": "Mite-de-Fer",
       "en": "Iron Moth",
@@ -9942,6 +10936,7 @@
   {
     "id": 995,
     "gen": 9,
+    "types": ["Rock", "Electric"],
     "names": {
       "fr": "Épine-de-Fer",
       "en": "Iron Thorns",
@@ -9952,6 +10947,7 @@
   {
     "id": 996,
     "gen": 9,
+    "types": ["Dragon", "Ice"],
     "names": {
       "fr": "Frigodo",
       "en": "Frigibax",
@@ -9962,6 +10958,7 @@
   {
     "id": 997,
     "gen": 9,
+    "types": ["Dragon", "Ice"],
     "names": {
       "fr": "Cryodo",
       "en": "Arctibax",
@@ -9972,6 +10969,7 @@
   {
     "id": 998,
     "gen": 9,
+    "types": ["Dragon", "Ice"],
     "names": {
       "fr": "Glaivodo",
       "en": "Baxcalibur",
@@ -9982,6 +10980,7 @@
   {
     "id": 999,
     "gen": 9,
+    "types": ["Ghost"],
     "names": {
       "fr": "Mordudor",
       "en": "Gimmighoul",
@@ -9992,6 +10991,7 @@
   {
     "id": 1000,
     "gen": 9,
+    "types": ["Steel", "Ghost"],
     "names": {
       "fr": "Gromago",
       "en": "Gholdengo",
@@ -10002,6 +11002,7 @@
   {
     "id": 1001,
     "gen": 9,
+    "types": ["Dark", "Grass"],
     "names": {
       "fr": "Chongjian",
       "en": "Wo-Chien",
@@ -10012,6 +11013,7 @@
   {
     "id": 1002,
     "gen": 9,
+    "types": ["Dark", "Ice"],
     "names": {
       "fr": "Baojian",
       "en": "Chien-Pao",
@@ -10022,6 +11024,7 @@
   {
     "id": 1003,
     "gen": 9,
+    "types": ["Dark", "Ground"],
     "names": {
       "fr": "Dinglu",
       "en": "Ting-Lu",
@@ -10032,6 +11035,7 @@
   {
     "id": 1004,
     "gen": 9,
+    "types": ["Dark", "Fire"],
     "names": {
       "fr": "Yuyu",
       "en": "Chi-Yu",
@@ -10042,6 +11046,7 @@
   {
     "id": 1005,
     "gen": 9,
+    "types": ["Dragon", "Dark"],
     "names": {
       "fr": "Rugit-Lune",
       "en": "Roaring Moon",
@@ -10052,6 +11057,7 @@
   {
     "id": 1006,
     "gen": 9,
+    "types": ["Fairy", "Fighting"],
     "names": {
       "fr": "Garde-de-Fer",
       "en": "Iron Valiant",
@@ -10062,6 +11068,7 @@
   {
     "id": 1007,
     "gen": 9,
+    "types": ["Fighting", "Dragon"],
     "names": {
       "fr": "Koraidon",
       "en": "Koraidon",
@@ -10072,6 +11079,7 @@
   {
     "id": 1008,
     "gen": 9,
+    "types": ["Electric", "Dragon"],
     "names": {
       "fr": "Miraidon",
       "en": "Miraidon",
@@ -10082,6 +11090,7 @@
   {
     "id": 1009,
     "gen": 9,
+    "types": ["Water", "Dragon"],
     "names": {
       "fr": "Serpente-Eau",
       "en": "Walking Wake",
@@ -10092,6 +11101,7 @@
   {
     "id": 1010,
     "gen": 9,
+    "types": ["Grass", "Psychic"],
     "names": {
       "fr": "Vert-de-Fer",
       "en": "Iron Leaves",
@@ -10102,6 +11112,7 @@
   {
     "id": 1011,
     "gen": 9,
+    "types": ["Grass", "Dragon"],
     "names": {
       "fr": "Pomdramour",
       "en": "Dipplin",
@@ -10112,6 +11123,7 @@
   {
     "id": 1012,
     "gen": 9,
+    "types": ["Grass", "Ghost"],
     "names": {
       "fr": "Poltchageist",
       "en": "Poltchageist",
@@ -10122,6 +11134,7 @@
   {
     "id": 1013,
     "gen": 9,
+    "types": ["Grass", "Ghost"],
     "names": {
       "fr": "Théffroyable",
       "en": "Sinistcha",
@@ -10132,6 +11145,7 @@
   {
     "id": 1014,
     "gen": 9,
+    "types": ["Poison", "Fighting"],
     "names": {
       "fr": "Félicanis",
       "en": "Okidogi",
@@ -10142,6 +11156,7 @@
   {
     "id": 1015,
     "gen": 9,
+    "types": ["Poison", "Psychic"],
     "names": {
       "fr": "Fortusimia",
       "en": "Munkidori",
@@ -10152,6 +11167,7 @@
   {
     "id": 1016,
     "gen": 9,
+    "types": ["Poison", "Fairy"],
     "names": {
       "fr": "Favianos",
       "en": "Fezandipiti",
@@ -10162,6 +11178,7 @@
   {
     "id": 1017,
     "gen": 9,
+    "types": ["Grass"],
     "names": {
       "fr": "Ogerpon",
       "en": "Ogerpon",
@@ -10172,6 +11189,7 @@
   {
     "id": 1018,
     "gen": 9,
+    "types": ["Steel", "Dragon"],
     "names": {
       "fr": "Pondralugon",
       "en": "Archaludon",
@@ -10182,6 +11200,7 @@
   {
     "id": 1019,
     "gen": 9,
+    "types": ["Grass", "Dragon"],
     "names": {
       "fr": "Pomdorochi",
       "en": "Hydrapple",
@@ -10192,6 +11211,7 @@
   {
     "id": 1020,
     "gen": 9,
+    "types": ["Fire", "Dragon"],
     "names": {
       "fr": "Feu-Perçant",
       "en": "Gouging Fire",
@@ -10202,6 +11222,7 @@
   {
     "id": 1021,
     "gen": 9,
+    "types": ["Electric", "Dragon"],
     "names": {
       "fr": "Ire-Foudre",
       "en": "Raging Bolt",
@@ -10212,6 +11233,7 @@
   {
     "id": 1022,
     "gen": 9,
+    "types": ["Rock", "Psychic"],
     "names": {
       "fr": "Roc-de-Fer",
       "en": "Iron Boulder",
@@ -10222,6 +11244,7 @@
   {
     "id": 1023,
     "gen": 9,
+    "types": ["Steel", "Psychic"],
     "names": {
       "fr": "Chef-de-Fer",
       "en": "Iron Crown",
@@ -10232,6 +11255,7 @@
   {
     "id": 1024,
     "gen": 9,
+    "types": ["Normal"],
     "names": {
       "fr": "Terapagos",
       "en": "Terapagos",
@@ -10242,6 +11266,7 @@
   {
     "id": 1025,
     "gen": 9,
+    "types": ["Poison", "Ghost"],
     "names": {
       "fr": "Pêchaminus",
       "en": "Pecharunt",

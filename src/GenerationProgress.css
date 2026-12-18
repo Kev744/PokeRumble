@@ -77,12 +77,16 @@
 
 /* Image styling for each generation */
 .containerGen img {
-    height: 80%;
+    height: 73%;
+    object-fit: contain;
     width: 100%;                  /* Makes images fully responsive */
 }
 
 /* Container for each generation */
 .containerGen {
+    box-sizing: border-box;
+    text-decoration: none;
+    font: inherit;
     height: 350px;
     width: 275px;
     display: flex;                /* Aligns image and text horizontally */

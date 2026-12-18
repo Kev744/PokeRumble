@@ -1,38 +1,23 @@
 <?php
-header("Content-Type: application/json");
+header('Content-Type: application/json; charset=utf-8');
+header('Cache-Control: no-store');
 
-$path = __DIR__ . "/dataHistory.json";
-
-/**
- * Reads JSON file safely.
- */
-function readMyFile($path) {
-    return file_exists($path) ? json_decode(file_get_contents($path), true) : [];
+$path = __DIR__ . '/dataHistory.json';
+$history = is_file($path) ? json_decode(file_get_contents($path), true) : [];
+if (!is_array($history) || !$history) {
+    http_response_code(503);
+    echo json_encode(['error' => 'No missions available']);
+    return;
 }
 
-$dataHistory = readMyFile($path);
-
-// Ensure $dataHistory is an array
-if (!is_array($dataHistory)) {
-    $dataHistory = [];
+// The router passes the optional day as "/123". Older clients use ?day=123.
+$routeDay = ltrim((string) ($day ?? ''), '/');
+$requested = $routeDay !== '' ? $routeDay : ($_GET['day'] ?? count($history) - 1);
+$index = filter_var($requested, FILTER_VALIDATE_INT, ['options' => ['min_range' => 0]]);
+if ($index === false || !isset($history[$index])) {
+    http_response_code(404);
+    echo json_encode(['error' => 'Invalid day ID']);
+    return;
 }
 
-if (isset($_GET['day'])) {
-    $day = intval($_GET['day']);
-
-    if ($day < 0 || $day >= count($dataHistory)) {
-        echo json_encode(["error" => "Invalid day ID"], JSON_UNESCAPED_UNICODE);
-        exit;
-    }
-
-    echo json_encode(["message" => $dataHistory[$day]], JSON_UNESCAPED_UNICODE);
-    exit;
-}
-
-// Default response: return the last entry
-$lastEntry = end($dataHistory);
-echo json_encode([
-    "message" => $lastEntry ?: "No data available",
-    "day" => count($dataHistory) - 1
-], JSON_UNESCAPED_UNICODE);
-?>
+echo json_encode(['day' => $index, 'message' => $history[$index]]);

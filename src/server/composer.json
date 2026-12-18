@@ -1,9 +1,8 @@
 {
   "name": "pokemonserver/1.0.0",
-  "description": "A project using JWT and other PHP libraries",
+  "description": "PHP handlers for the Pokémon quiz and daily missions",
   "type": "project",
   "require": {
-    "firebase/php-jwt": "^5.0",
     "php": ">=7.3.0"
   },
   "autoload": {

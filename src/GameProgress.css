@@ -1,0 +1,82 @@
+.game-progress, .game-progress-count, .progress-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.game-progress, .progress-actions {
+    flex-wrap: wrap;
+    row-gap: 8px;
+}
+
+.game-progress {
+    margin: 0 10px 16px;
+    color: #1a2e5e;
+    font-weight: bold;
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.game-progress progress {
+    width: min(42vw, 175px);
+    height: 12px;
+    accent-color: #304dad;
+}
+
+.game-progress .delete-progress, .progress-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid currentColor;
+    border-radius: 20px;
+    background: white;
+    color: #263d77;
+    font: bold 0.875rem Arial, sans-serif;
+    cursor: pointer;
+}
+
+.game-progress .delete-progress, .progress-actions .delete-progress {
+    color: #ad2031;
+}
+
+.game-progress .delete-progress:disabled {
+    background: #f5f6fa;
+    color: #626b7e;
+    border-color: #bac2cf;
+    cursor: not-allowed;
+}
+
+.progress-actions button:hover {
+    background: #edf2ff;
+}
+
+.game-progress .delete-progress:enabled:hover, .progress-actions .delete-progress {
+    background: #ad2031;
+    color: white;
+}
+
+.progress-actions .delete-progress:hover {
+    background: #871324;
+}
+
+.progress-confirmation {
+    width: min(80vw, 360px);
+    padding: 20px;
+    border: 2px solid #263d77;
+    border-radius: 20px;
+    color: #1a2e5e;
+    text-align: center;
+}
+
+.progress-confirmation::backdrop {
+    background: #12214380;
+}
+
+.progress-confirmation p {
+    margin: 0 0 18px;
+    font-weight: bold;
+    line-height: 1.4;
+}

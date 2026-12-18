@@ -1,30 +1,26 @@
 {
   "name": "pokemon-quiz",
-  "version": "0.1.2",
-  "private": true,
+  "version": "1.1.0",
   "proxy" : "http://localhost:8000",
   "dependencies": {
-    "@babel/plugin-proposal-private-property-in-object": "7.20.5",
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "detect-browser": "^5.3.0",
     "encrypt-storage": "^2.13.3",
-    "express": "^4.21.1",
-    "js-cookie": "^3.0.5",
-    "node-schedule": "^2.1.1",
+    "js-cookie": "3.0.7",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-helmet": "^6.1.0",
     "react-router-dom": "^6.26.2",
-    "react-scripts": "5.0.1",
-    "react-social-icons": "^6.22.0",
-    "react-twitter-embed": "^4.0.4",
-    "web-vitals": "^2.1.4"
+    "react-social-icons": "^6.22.0"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "7.20.5",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "postbuild": "node scripts/copy-page-files.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

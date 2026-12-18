@@ -1,44 +1,71 @@
 <?php
+header('Content-Type: application/json; charset=utf-8');
+header('Cache-Control: no-store');
 
-function readMyFile($file) {
-    return json_decode(file_get_contents($file), true) ?? [] ;
+if (!isset($mode) || !in_array($mode, ['nm', 'md'], true)) {
+    http_response_code(400);
+    echo json_encode(['error' => 'Unknown game']);
+    return;
 }
 
-function writeMyFile($path, $data): void
-{
-    file_put_contents($path, json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE), LOCK_EX);
+$agent = $_SERVER['HTTP_USER_AGENT'] ?? '';
+if ($agent === '' || preg_match('~bot|crawl|spider~i', $agent)) {
+    http_response_code(204);
+    return;
 }
 
-$file = 'info_protocol';
+// Count returning browsers per game without keeping an IP address list.
+$date = gmdate('Y-m-d');
+$cookie = 'quiz_visit_' . $mode;
+$firstVisit = ($_COOKIE[$cookie] ?? '') !== $date;
+$file = fopen(__DIR__ . '/countClicks.json', 'c+');
+if (!$file || !flock($file, LOCK_EX)) {
+    http_response_code(503);
+    echo json_encode(['error' => 'Counter unavailable']);
+    return;
+}
 
-$ip_arr = unserialize(file_get_contents($file));
-
-$data = readMyFile(__DIR__. "/countClicks.json");
-
-$date = date("Y-m-d");
-
-if(!(empty($_SERVER['HTTP_USER_AGENT']) and preg_match('~(bot|crawl)~i', $_SERVER['HTTP_USER_AGENT']))) {
-
-    $ip = $_SERVER['REMOTE_ADDR'];
-
-
-    if (array_key_exists($date, $data) and array_key_exists('new', $data[$date])) {
-        $data[$date] += 1;
-    } else {
-        $data[$date] = 1;
-        $ip_arr = [];
-        file_put_contents($file,serialize($ip_arr));
-        $data[$date][$mode]['new'] = 0;
+try {
+    $raw = stream_get_contents($file);
+    $counts = $raw === '' ? [] : json_decode($raw, true);
+    if (!is_array($counts)) {
+        http_response_code(503);
+        echo json_encode(['error' => 'Invalid counter data']);
+        return;
     }
 
-    if(!array_key_exists($ip, $ip_arr)) {
-        $data[$date][$mode]['new'] += 1;
+    $entry = $counts[$date] ?? [];
+    if (!is_array($entry)) {
+        $entry = ['total' => (int) $entry];
     }
-
-    writeMyFile(__DIR__."/countClicks.json", $data);
-
+    $entry['total'] = (int) ($entry['total'] ?? 0) + 1;
+    $entry[$mode] = [
+        'total' => (int) ($entry[$mode]['total'] ?? 0) + 1,
+        'new' => (int) ($entry[$mode]['new'] ?? 0) + (int) $firstVisit
+    ];
+    $counts[$date] = $entry;
+    $json = json_encode($counts, JSON_THROW_ON_ERROR);
+    rewind($file);
+    if (fwrite($file, $json) !== strlen($json) || !ftruncate($file, strlen($json))) {
+        http_response_code(503);
+        echo json_encode(['error' => 'Counter write failed']);
+        return;
+    }
+    fflush($file);
+} finally {
+    flock($file, LOCK_UN);
+    fclose($file);
 }
 
-echo json_encode($data, JSON_PRETTY_PRINT);
+if ($firstVisit) {
+    setcookie($cookie, $date, [
+        'expires' => strtotime('tomorrow UTC'),
+        'path' => '/server/countClicks/',
+        'secure' => true,
+        'httponly' => true,
+        'samesite' => 'Lax'
+    ]);
+}
+echo json_encode(['total' => $entry[$mode]['total']]);
 
 
