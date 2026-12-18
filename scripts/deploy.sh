@@ -8,7 +8,7 @@ cd "$(dirname "$0")/.."
 : "${SFTP_KNOWN_HOSTS:?Missing SFTP_KNOWN_HOSTS}"
 
 for file in build/{index.html,index.php,.htaccess,pages.json,asset-manifest.json,static/media/FbLogo.png,favicon.ico,robots.txt,sitemap.xml} \
-            src/server/{pokemon.json}; do
+            src/server/pokemon.json; do
   if [[ ! -s "$file" ]]; then
     echo "Missing or empty deployment file: $file" >&2
     exit 1
