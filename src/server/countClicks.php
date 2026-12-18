@@ -2,7 +2,7 @@
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 
-if (!isset($mode) || !in_array($mode, ['nm', 'md'], true)) {
+if (!isset($mode) || !in_array($mode, ['nm', 'md', 'ty', 'ge'], true)) {
     http_response_code(400);
     echo json_encode(['error' => 'Unknown game']);
     return;

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams } from "react-router-dom";
 import QuizImage from "./QuizImage";
 import Pokemon from "./data/pokemon.json";
 import pages from "./data/pages.json";
@@ -12,17 +12,20 @@ import "./MissionDay.css";
 const byId = new Map(Pokemon.map(pokemon => [pokemon.id, pokemon]));
 
 async function loadDay(day) {
-    const response = await fetch(day == null ? "/server/daily-mission" : `/server/daily-mission?day=${day}`);
+    const response = await fetch(day == null ? "/server/daily-mission" : `/server/daily-mission/${day}`);
     if (!response.ok) throw new Error("Mission unavailable");
     const data = await response.json();
-    if (!Array.isArray(data.message) || !data.message.length) throw new Error("Empty mission");
+    if (!Array.isArray(data.message) || data.message.length !== 9) throw new Error("Incomplete mission");
     const questions = data.message.map(id => byId.get(id));
     if (questions.some(item => !item)) throw new Error("Unknown Pokémon");
     return { day: data.day ?? day, questions };
 }
 
 export default function MissionDay({ lang }) {
-    const { id } = useParams();
+    const { id: routeDay } = useParams();
+    const { search } = useLocation();
+    const query = new URLSearchParams(search);
+    const id = routeDay ?? query.get("id_day") ?? query.get("day") ?? undefined;
     const navigate = useNavigate();
     const [latest, setLatest] = useState(null);
     const [mission, setMission] = useState(null);

@@ -10,9 +10,9 @@ if (!is_array($history) || !$history) {
     return;
 }
 
-// The router passes the optional day as "/123". Older clients use ?day=123.
+// Prefer the day in the path, including day zero, over legacy query links.
 $routeDay = ltrim((string) ($day ?? ''), '/');
-$requested = $routeDay !== '' ? $routeDay : ($_GET['day'] ?? count($history) - 1);
+$requested = $routeDay !== '' ? $routeDay : ($_GET['id_day'] ?? $_GET['day'] ?? count($history) - 1);
 $index = filter_var($requested, FILTER_VALIDATE_INT, ['options' => ['min_range' => 0]]);
 if ($index === false || !isset($history[$index])) {
     http_response_code(404);

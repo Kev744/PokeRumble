@@ -9,14 +9,13 @@ if (strpos($path, '/server/') === 0) {
     $router = new Router();
 
     $router->mount('/server', function() use ($router) {
-        $router->get('/daily-mission(/\d+)?', function ($id) {
-            $day = $id;
-            include './server/missionDay.php';
+        $router->get('/daily-mission(/\d+)?', function ($day = null) {
+            require __DIR__ . '/server/missionDay.php';
         });
 
         $router->get('/countClicks/(\w+)', function ($mode) {
             $mode = strtolower($mode);
-            include './server/countClicks.php';
+            require __DIR__ . '/server/countClicks.php';
         });
     });
 
@@ -74,10 +73,12 @@ if ($key === null) {
     return;
 }
 
-$pokemon_length = count(json_decode(file_get_contents(__DIR__ . '/pokemon.json'), true));
+$pokemon_length = count(json_decode(file_get_contents(__DIR__ . '/server/pokemon.json'), true));
 $metadata = $pages[$key][$lang] ?? $pages[$key]['en'];
-$title = str_replace('{pokemonNbUser}', $slug, $metadata['title']);
-$title = str_replace('{pokemonCount}', $pokemon_length, $metadata['title']);
+$title = strtr($metadata['title'], [
+    '{pokemonNbUser}' => $slug,
+    '{pokemonCount}' => $pokemon_length
+]);
 $url = 'https://www.pokerumble.com/' . $lang . rtrim($route, '/');
 
 header('Content-Type: text/html; charset=UTF-8');

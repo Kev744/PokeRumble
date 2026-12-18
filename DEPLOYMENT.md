@@ -35,11 +35,16 @@ Commit the workflow, upload script, package files and all sources needed by
 the build, including `scripts/copy-page-files.js`, `src/data/pages.json` and
 `.htaccess`. Keep credentials out of the repository and the React build.
 
-[The upload script](scripts/deploy.sh) checks for the existing
-`/www/server/vendor/autoload.php` and `/www/server/token.php` before uploading.
-Both stay server-managed. It uploads assets first, then the selected PHP files,
-the Pokémon dataset and the site entry points. It never deletes remote files
-or uploads counters, records, mission history or `info_protocol`.
+[The upload script](scripts/deploy.sh) enters `www/` from the SFTP login
+directory and checks for `server/vendor/autoload.php`. It uploads the built
+JavaScript and CSS, leaving existing icons and media on the server.
+
+The script uploads `countClicks.php` and `missionDay.php` from `src/server/` to
+`server/` and publishes `public/index.php` as `index.php` directly from source.
+The counter needs write access to `server/countClicks.json`. Daily missions
+read the existing `server/dataHistory.json` on OVH. Deployment
+never uploads either local copy of `countClicks.json`, deletes remote files,
+or replaces Composer dependencies, tokens, records or mission history.
 
 Uploads replace files in place. If a transfer stops midway, check the failed
 step and rerun the workflow after resolving the error. Old hashed assets remain
