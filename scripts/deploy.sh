@@ -7,8 +7,8 @@ cd "$(dirname "$0")/.."
 : "${SFTP_PASSWORD:?Missing SFTP_PASSWORD}"
 : "${SFTP_KNOWN_HOSTS:?Missing SFTP_KNOWN_HOSTS}"
 
-for file in build/{index.html,.htaccess,pages.json,asset-manifest.json,favicon.ico,robots.txt,sitemap.xml} \
-            public/index.php src/server/{countClicks.php,missionDay.php,pokemon.json}; do
+for file in build/{index.html,index.php,.htaccess,pages.json,asset-manifest.json,static/media/FbLogo.png,favicon.ico,robots.txt,sitemap.xml} \
+            src/server/pokemon.json; do
   if [[ ! -s "$file" ]]; then
     echo "Missing or empty deployment file: $file" >&2
     exit 1
@@ -34,22 +34,18 @@ sftp -P "${SFTP_PORT:-22}" \
   -oPreferredAuthentications=password,keyboard-interactive \
   -oStrictHostKeyChecking=yes -oUserKnownHostsFile="$tmp/known_hosts" \
   -oConnectTimeout=20 -b - "$SFTP_USERNAME@$SFTP_HOST" <<'SFTP'
-cd www/
+cd /www
 ls server/vendor/autoload.php
--mkdir static
-cd static
 put -R build/static/js
 put -R build/static/css
-cd ..
+# put -R build/icons
 put build/favicon.ico
 put build/robots.txt
 put build/sitemap.xml
 put src/server/pokemon.json server/pokemon.json
-put src/server/countClicks.php server/countClicks.php
-put src/server/missionDay.php server/missionDay.php
 put build/asset-manifest.json
 put build/pages.json
 put build/index.html
-put public/index.php index.php
+put build/index.php
 put build/.htaccess
 SFTP
