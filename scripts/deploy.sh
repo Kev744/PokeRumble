@@ -36,8 +36,8 @@ sftp -P "${SFTP_PORT:-22}" \
   -oConnectTimeout=20 -b - "$SFTP_USERNAME@$SFTP_HOST" <<'SFTP'
 cd www/
 ls server/vendor/autoload.php
-put build/static/js
-put build/static/css
+put -R build/static/js
+put -R build/static/css
 # put -R build/icons
 put build/favicon.ico
 put build/robots.txt
