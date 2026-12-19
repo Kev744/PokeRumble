@@ -34,7 +34,7 @@ sftp -P "${SFTP_PORT:-22}" \
   -oPreferredAuthentications=password,keyboard-interactive \
   -oStrictHostKeyChecking=yes -oUserKnownHostsFile="$tmp/known_hosts" \
   -oConnectTimeout=20 -b - "$SFTP_USERNAME@$SFTP_HOST" <<'SFTP'
-cd /www
+cd www/
 ls server/vendor/autoload.php
 put -R build/static/js
 put -R build/static/css
