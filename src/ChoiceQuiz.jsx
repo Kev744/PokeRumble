@@ -67,7 +67,7 @@ export default function ChoiceQuiz({ lang, quiz, labelFor, renderIcon }) {
         if (selected !== answer) remaining.push(current);
         setReady(remaining[0] === current);
         setRound(startRound(remaining, quiz));
-        const canonicalName = quiz.storageKey.replace('pokemon', '').substring(0, 2);
+        const canonicalName = quiz?.storageKey?.replace('pokemon', '').toLowerCase().substring(0, 2) ?? "nm";
         fetch(`/server/countClicks/${canonicalName}`).catch(() => {});
     }
 
